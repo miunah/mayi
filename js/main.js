@@ -166,7 +166,9 @@
       if (!val) return;
       if (val.includes('<a ')) {
         KAOMOJI_RE.lastIndex = 0;
-        el.innerHTML = val.replace(KAOMOJI_RE, '<span class="kaomoji">$1</span>');
+        el.innerHTML = val
+          .replace(KAOMOJI_RE, '<span class="kaomoji">$1</span>')
+          .replace(/\n/g, '<br>');
       } else {
         setTextWithKaomoji(el, val);
       }
