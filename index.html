@@ -63,7 +63,7 @@
         "url": "https://mayinab.com/",
         "applicationCategory": "EducationalApplication",
         "applicationSubCategory": "Study & Spaced Repetition",
-        "operatingSystem": "Web, Android, Windows, Linux, iOS, macOS",
+        "operatingSystem": "Web",
         "softwareVersion": "1.0.26",
         "isAccessibleForFree": true,
         "description": "Offline-first chat-style study app with FSRS-5 spaced repetition, BYOK AI copilot (OpenAI, Gemini, Claude, DeepSeek, Groq, OpenRouter, Ollama) & AI Prompt Bridge, Scribble drawing engine, SQLite FTS5 search, curated Content Packs, Web App at app.mayinab.com, and Mayinab Cloud auto-sync (500 MB free, with optional Basic 5 GB and Pro 50 GB storage plans).",
@@ -97,8 +97,7 @@
           "@type": "Person",
           "name": "Miuna Hamasaki",
           "url": "https://cth.jp/"
-        },
-        "downloadUrl": "https://mayinab.com/#download"
+        }
       },
       {
         "@type": "FAQPage",
@@ -114,10 +113,10 @@
           },
           {
             "@type": "Question",
-            "name": "Can I use Mayinab in my browser without installing (or on iPhone/Mac)?",
+            "name": "Can I use Mayinab directly in my browser without installing anything?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes! Mayinab has a free Web version at https://app.mayinab.com/ that runs directly in modern browsers with zero installation and no mandatory account."
+              "text": "Yes! Mayinab runs directly in modern browsers at https://app.mayinab.com/ with zero installation and no mandatory account."
             }
           },
           {
@@ -177,11 +176,10 @@
           <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
           <li><a href="blog/" data-i18n="nav.blog">Blog</a></li>
           <li class="nav-cta-mobile-item">
-            <a href="https://app.mayinab.com/" target="_blank" rel="noopener noreferrer" class="nav-web-cta nav-cta-mobile">
+            <a href="https://app.mayinab.com/" target="_blank" rel="noopener noreferrer" class="nav-cta nav-cta-mobile">
               <svg class="lucide lucide-globe" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
               <span data-i18n="nav.webApp">Open Web App</span>
             </a>
-            <a href="#download" class="nav-cta nav-cta-mobile" data-i18n="nav.download">Download Free</a>
           </li>
         </ul>
 
@@ -190,11 +188,10 @@
             <button type="button" class="lang-btn active" aria-pressed="true" aria-label="English">EN</button>
             <button type="button" class="lang-btn" aria-pressed="false" aria-label="Português">PT</button>
           </div>
-          <a href="https://app.mayinab.com/" target="_blank" rel="noopener noreferrer" class="nav-web-cta nav-cta-desktop">
+          <a href="https://app.mayinab.com/" target="_blank" rel="noopener noreferrer" class="nav-cta nav-cta-desktop">
             <svg class="lucide lucide-globe" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
-            <span data-i18n="nav.webAppShort">Web App</span>
+            <span data-i18n="nav.webApp">Open Web App</span>
           </a>
-          <a href="#download" class="nav-cta nav-cta-desktop" data-i18n="nav.download">Download Free</a>
           <button type="button" class="nav-mobile-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
               <line x1="3" y1="6" x2="21" y2="6"/>
@@ -227,42 +224,25 @@
           </p>
 
           <div class="hero-cta-group">
-            <a href="#download" class="btn btn-primary btn-lg" id="heroPrimaryCta">
-              <svg class="cta-icon-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                <polyline points="7 10 12 15 17 10"/>
-                <line x1="12" y1="15" x2="12" y2="3"/>
-              </svg>
+            <a href="https://app.mayinab.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg is-web-cta" id="heroPrimaryCta">
               <svg class="cta-icon-web" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <circle cx="12" cy="12" r="10"/>
                 <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/>
                 <path d="M2 12h20"/>
               </svg>
-              <span id="heroPrimaryCtaLabel" data-i18n="hero.ctaPrimary">Download Free</span>
-            </a>
-            <a href="https://app.mayinab.com/" target="_blank" rel="noopener noreferrer" class="btn btn-web btn-lg is-web-cta" id="heroSecondaryCta">
-              <svg class="cta-icon-web" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="12" r="10"/>
-                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/>
-                <path d="M2 12h20"/>
-              </svg>
-              <svg class="cta-icon-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                <polyline points="7 10 12 15 17 10"/>
-                <line x1="12" y1="15" x2="12" y2="3"/>
-              </svg>
-              <span id="heroSecondaryCtaLabel" data-i18n="hero.ctaWeb">Open Web App</span>
+              <span id="heroPrimaryCtaLabel" data-i18n="hero.ctaWeb">Open Web App</span>
               <svg class="cta-icon-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M7 7h10v10"/>
                 <path d="M7 17 17 7"/>
               </svg>
             </a>
+            <a href="#showcase" class="btn btn-secondary btn-lg" id="heroSecondaryCta">
+              <span id="heroSecondaryCtaLabel" data-i18n="hero.ctaSecondary">Interactive Tour</span>
+            </a>
           </div>
 
           <p class="hero-sub-platforms">
-            <a href="#download" data-i18n="hero.subPlatforms">Free on Web, Android, Windows &amp; Linux · Native iOS &amp; macOS waitlist</a>
-            <span class="hero-sub-sep" aria-hidden="true">·</span>
-            <a href="#showcase" data-i18n="hero.subTour">Interactive Tour ↓</a>
+            <a href="https://app.mayinab.com/" target="_blank" rel="noopener noreferrer" data-i18n="hero.subPlatforms">Instant access in your browser · Zero installation required</a>
           </p>
 
           <div class="trust-strip" role="list">
@@ -290,7 +270,7 @@
             <div class="desktop-window" id="heroDesktopWindow">
               <div class="window-chrome">
                 <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-                <span class="window-title">Mayinab · Desktop &amp; Web Workspace</span>
+                <span class="window-title">Mayinab · Web Workspace</span>
                 <div class="window-chrome-actions">
                   <a href="https://app.mayinab.com/" target="_blank" rel="noopener noreferrer" class="window-try-btn" data-i18n="hero.tryLive">Try live ↗</a>
                   <button type="button" class="window-zoom-btn" id="heroZoomBtn" data-i18n="hero.zoom">⤢ Zoom</button>
@@ -352,8 +332,7 @@
             <p data-i18n="contrast.solution.desc">Every subject is a chat. Every note is a rich message (text, flashcard, Cloze, image, audio, video, checklist, or file), all tucked safely offline on your device.</p>
           </div>
           <div class="solution-banner-actions">
-            <a href="https://app.mayinab.com/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost-dark" data-i18n="contrast.solution.ctaWeb">Open Web App ↗</a>
-            <a href="#download" class="btn btn-secondary" data-i18n="contrast.solution.cta">Download Free →</a>
+            <a href="https://app.mayinab.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="contrast.solution.ctaWeb">Open Web App ↗</a>
           </div>
         </div>
       </div>
@@ -646,7 +625,7 @@
               <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="cap.g6.1">Recursive nested folders + Subjects → Topics with unlimited depth</span></li>
               <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="cap.g6.2">Discord-style desktop sidebar (filter, keyboard nav, drag &amp; drop)</span></li>
               <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="cap.g6.3">Command Palette (Ctrl+K / ⌘K) + SQLite FTS5 global search</span></li>
-              <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="cap.g6.4">Inbox for rapid capture &amp; Android/iOS share-sheet receiving</span></li>
+              <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="cap.g6.4">Inbox for rapid capture of quick thoughts &amp; study notes</span></li>
               <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="cap.g6.5">30-day Recycle Bin (soft delete, restore &amp; auto orphan cleanup)</span></li>
               <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="cap.g6.6">Material 3 Light/Dark + custom themes &amp; per-screen wallpapers</span></li>
               <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="cap.g6.7">Resizable desktop split-view + Pomodoro timer + EN/PT interface</span></li>
@@ -764,30 +743,29 @@
       </div>
     </section>
 
-    <!-- ═══════════════ DOWNLOAD HUB ═══════════════ -->
+    <!-- ═══════════════ WEB ACCESS HUB ═══════════════ -->
     <section class="section" id="download">
       <div class="container">
         <div class="section-header reveal">
           <div class="eyebrow" data-i18n="dl.eyebrow">Start in 30 Seconds (ﾉ´ヮ`)ﾉ*:･ﾟ✧</div>
-          <h2 class="section-title" data-i18n="dl.title">Use on Web or Download Mayinab for Free</h2>
+          <h2 class="section-title" data-i18n="dl.title">Use Mayinab on the Web for Free</h2>
           <p class="section-subtitle" data-i18n="dl.subtitle">
-            Launch instantly in your browser or install the native offline app. No account required to start, zero ads!
+            Launch instantly in your browser with zero installation. No account required to start, zero ads!
           </p>
         </div>
 
         <!-- Flagship Instant Web App Spotlight -->
         <article class="web-app-card reveal" data-os="web" id="webAppCard">
-          <span class="os-rec-badge" data-i18n="dl.recommended">Recommended for your device</span>
           <div class="web-app-copy">
             <div class="web-app-pill">
               <span class="live-dot" aria-hidden="true"></span>
               <span data-i18n="dl.web.badge">Web Version · Zero Install</span>
             </div>
             <h3 data-i18n="dl.web.title">Launch Mayinab right in your browser</h3>
-            <p data-i18n="dl.web.desc">Start studying in 1 click on any device, including iPhone, iPad, Mac, Chromebook, or study PCs. Local browser storage, FSRS-5 flashcards, BYOK AI, and portable .mayinab backups.</p>
+            <p data-i18n="dl.web.desc">Start studying in 1 click directly in your browser. Local browser storage, FSRS-5 flashcards, BYOK AI, Mayinab Cloud auto-sync, and portable .mayinab backups.</p>
             <div class="chip-row">
               <span class="micro-chip" data-i18n="dl.web.chip1">Instant Access</span>
-              <span class="micro-chip" data-i18n="dl.web.chip2">Works on iOS &amp; macOS</span>
+              <span class="micro-chip" data-i18n="dl.web.chip2">100% in Browser</span>
               <span class="micro-chip" data-i18n="dl.web.chip3">Zero Install</span>
               <span class="micro-chip" data-i18n="dl.web.chip4">No Account</span>
             </div>
@@ -812,79 +790,16 @@
           </div>
         </article>
 
-        <div class="native-platforms-divider reveal" role="separator">
-          <span data-i18n="dl.nativeDivider">Or install the native offline app</span>
-        </div>
-
-        <div class="download-grid">
-          <!-- Android -->
-          <div class="download-card reveal" data-os="android">
-            <span class="os-rec-badge" data-i18n="dl.recommended">Recommended for your device</span>
-            <div class="download-platform-icon" aria-hidden="true"><svg class="lucide lucide-smartphone" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg></div>
-            <h3>Android</h3>
-            <p data-i18n="dl.android.desc">Full offline app with ML Kit OCR, PDF Document Scanner, QR LAN Sync, swipe gestures &amp; notifications.</p>
-            <a href="https://play.google.com/store/apps/details?id=com.hamasaki.mayinab" class="store-badge-link" target="_blank" rel="noopener noreferrer" aria-label="Get Mayinab on Google Play">
-              <img class="lang-img store-badge-img" src="img/GetItOnGooglePlay_Badge_Web_color_English.png" data-img-en="img/GetItOnGooglePlay_Badge_Web_color_English.png" data-img-pt="img/GetItOnGooglePlay_Badge_Web_color_Portuguese-Brazil.png" alt="Get it on Google Play" width="180" height="52" loading="lazy">
-            </a>
-          </div>
-
-          <!-- Windows -->
-          <div class="download-card reveal" data-os="windows">
-            <span class="os-rec-badge" data-i18n="dl.recommended">Recommended for your device</span>
-            <div class="download-platform-icon" aria-hidden="true"><svg class="lucide lucide-app-window" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M10 4v4"/><path d="M2 8h20"/><path d="M6 4v4"/></svg></div>
-            <h3>Windows</h3>
-            <p data-i18n="dl.windows.desc">Official Microsoft Store MSIX package with split-view, Ctrl+K palette, drag &amp; drop, and local Ollama support.</p>
-            <a href="https://get.microsoft.com/installer/download/9p24b4wksr2z?referrer=appbadge" class="store-badge-link" target="_blank" rel="noopener noreferrer" aria-label="Get Mayinab from Microsoft Store">
-              <img class="lang-img store-badge-img" src="img/microsoft-store-badge-en-dark.svg" data-img-en="img/microsoft-store-badge-en-dark.svg" data-img-pt="img/microsoft-store-badge-pt-dark.svg" alt="Get it from Microsoft Store" width="160" height="52" loading="lazy">
-            </a>
-          </div>
-
-          <!-- Linux -->
-          <div class="download-card reveal" data-os="linux">
-            <span class="os-rec-badge" data-i18n="dl.recommended">Recommended for your device</span>
-            <div class="download-platform-icon" aria-hidden="true"><svg class="lucide lucide-terminal" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg></div>
-            <h3>Linux</h3>
-            <p data-i18n="dl.linux.desc">Portable x86_64 AppImage ready to run on Ubuntu, Fedora, Arch &amp; more. Full desktop power mode.</p>
-            <a href="https://download.mayinab.com/Mayinab-x86_64.AppImage" class="store-badge-link" download aria-label="Download Mayinab Linux AppImage">
-              <img class="lang-img store-badge-img" src="img/linux-appimage-badge.svg" data-img-en="img/linux-appimage-badge.svg" data-img-pt="img/linux-appimage-badge-pt.svg" alt="Download for Linux - AppImage" width="175" height="52" loading="lazy">
-            </a>
-          </div>
-        </div>
-
-        <div class="download-secondary-grid">
-          <!-- iOS & macOS Waitlist -->
-          <div class="waitlist-card reveal">
-            <h3><svg class="lucide lucide-bell" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></svg> <span data-i18n="dl.waitlist.title">Native iOS &amp; macOS Waitlist</span></h3>
-            <p data-i18n="dl.waitlist.desc">Already works today on Safari via <a href="https://app.mayinab.com/" target="_blank" rel="noopener noreferrer">app.mayinab.com</a>! Leave your email if you also want a ping when native App Store builds arrive (^_~)✧</p>
-
-            <form id="notifyForm" action="https://formspree.io/f/mjgeyrqp" method="POST" class="notify-form">
-              <div class="notify-input-row">
-                <label for="waitlistEmail" class="sr-only">Email</label>
-                <input id="waitlistEmail" type="email" name="email" required placeholder="you@email.com" class="notify-input" autocomplete="email">
-                <button type="submit" class="btn btn-primary notify-btn" data-i18n="dl.waitlist.btn">Notify Me</button>
-              </div>
-              <input type="hidden" name="platform" value="iOS & macOS">
-              <input type="text" name="_gotcha" class="honeypot" tabindex="-1" autocomplete="off">
-            </form>
-
-            <div id="notifySuccess" class="notify-success" hidden role="status">
-              <span aria-hidden="true"><svg class="lucide lucide-circle-check" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></span>
-              <span data-i18n="dl.waitlist.success">Yay, you are on the list! ヽ(◕‿◕)ノ We will email you as soon as iOS &amp; macOS launch.</span>
-            </div>
-            <p class="notify-privacy" data-i18n="dl.waitlist.privacy">Used solely for the Apple release announcement. Zero spam, ever.</p>
-          </div>
-
-          <!-- Native Languages -->
-          <div class="langs-card reveal">
-            <h3><svg class="lucide lucide-globe" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg> <span data-i18n="dl.langs.title">Native Languages</span></h3>
-            <p data-i18n="dl.langs.desc">Interface, starter templates, onboarding, and AI Assistant responses automatically match your chosen language.</p>
-            <div class="langs-pills">
-              <span class="lang-chip available"><svg class="lucide lucide-languages" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg> English <span class="lang-chip-tag" data-i18n="dl.langs.avail">Full</span></span>
-              <span class="lang-chip available"><svg class="lucide lucide-languages" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg> Português <span class="lang-chip-tag" data-i18n="dl.langs.avail">Full</span></span>
-              <span class="lang-chip"><svg class="lucide lucide-languages" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg> Español</span>
-              <span class="lang-chip"><svg class="lucide lucide-languages" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg> 日本語</span>
-              <span class="lang-chip"><svg class="lucide lucide-languages" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg> Deutsch</span>
-            </div>
+        <!-- Native Languages -->
+        <div class="langs-card reveal">
+          <h3><svg class="lucide lucide-globe" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg> <span data-i18n="dl.langs.title">Native Languages</span></h3>
+          <p data-i18n="dl.langs.desc">Interface, starter templates, onboarding, and AI Assistant responses automatically match your chosen language.</p>
+          <div class="langs-pills">
+            <span class="lang-chip available"><svg class="lucide lucide-languages" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg> English <span class="lang-chip-tag" data-i18n="dl.langs.avail">Full</span></span>
+            <span class="lang-chip available"><svg class="lucide lucide-languages" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg> Português <span class="lang-chip-tag" data-i18n="dl.langs.avail">Full</span></span>
+            <span class="lang-chip"><svg class="lucide lucide-languages" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg> Español</span>
+            <span class="lang-chip"><svg class="lucide lucide-languages" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg> 日本語</span>
+            <span class="lang-chip"><svg class="lucide lucide-languages" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg> Deutsch</span>
           </div>
         </div>
       </div>
@@ -956,13 +871,13 @@
 
           <div class="faq-item reveal">
             <button type="button" class="faq-question" aria-expanded="false">
-              <span data-i18n="faq.qWeb">Can I use Mayinab on the Web (or on iPhone/Mac) without installing?</span>
+              <span data-i18n="faq.qWeb">Can I use Mayinab directly in my browser without installing anything?</span>
               <span class="faq-chevron" aria-hidden="true">▾</span>
             </button>
             <div class="faq-answer">
               <div class="faq-answer-inner">
                 <div class="faq-answer-body" data-i18n="faq.aWeb">
-                  Yes! Open <a href="https://app.mayinab.com/" target="_blank" rel="noopener noreferrer">app.mayinab.com</a> directly in any modern browser with zero installation and no account required to start. You can sync across devices with Mayinab Cloud or export and import .mayinab packages anytime to move seamlessly between Web and native apps.
+                  Yes! Open <a href="https://app.mayinab.com/" target="_blank" rel="noopener noreferrer">app.mayinab.com</a> directly in any modern browser with zero installation and no account required to start. You can sync your studies with Mayinab Cloud or export and import portable .mayinab packages anytime.
                 </div>
               </div>
             </div>
@@ -1060,13 +975,12 @@
       <div class="container">
         <div class="cta-card reveal">
           <h2 data-i18n="cta.title">Ready to remember everything you study? o(≧▽≦)o</h2>
-          <p data-i18n="cta.desc">Try Mayinab right in your browser or download the offline app free today! Zero accounts, zero ads. Start your first study chat in under 30 seconds.</p>
+          <p data-i18n="cta.desc">Access Mayinab right in your browser for free today! No account required to start, zero ads. Start your first study chat in under 30 seconds.</p>
           <div class="cta-buttons">
             <a href="https://app.mayinab.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
               <svg class="lucide lucide-globe" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
               <span data-i18n="cta.btnWeb">Open Web App ↗</span>
             </a>
-            <a href="#download" class="btn btn-ghost-dark btn-lg" data-i18n="cta.btn1">Download Native App</a>
           </div>
         </div>
       </div>
@@ -1094,7 +1008,6 @@
             <li><a href="#showcase" data-i18n="nav.tour">Tour</a></li>
             <li><a href="#features" data-i18n="nav.features">Features</a></li>
             <li><a href="#comparison" data-i18n="nav.compare">Compare</a></li>
-            <li><a href="#download" data-i18n="footer.download">Download</a></li>
             <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
           </ul>
         </div>
@@ -1129,13 +1042,13 @@
     </div>
   </footer>
 
-  <!-- Mobile Sticky Download Pill -->
-  <div class="mobile-sticky-cta" id="mobileStickyCta" role="region" aria-label="Quick download">
+  <!-- Mobile Sticky Web Access Pill -->
+  <div class="mobile-sticky-cta" id="mobileStickyCta" role="region" aria-label="Quick access">
     <div class="mobile-sticky-label">
       <img src="app_icon.png" alt="" width="26" height="26">
       <span data-i18n="mobileSticky.text">Mayinab · Free &amp; Offline-First</span>
     </div>
-    <a href="#download" class="btn btn-primary mobile-sticky-btn" id="mobileStickyBtn" data-i18n="mobileSticky.btn">Download</a>
+    <a href="https://app.mayinab.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary mobile-sticky-btn" id="mobileStickyBtn" data-i18n="mobileSticky.btnWeb">Open Web</a>
   </div>
 
   <!-- Back to top -->
