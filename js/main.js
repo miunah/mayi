@@ -34,9 +34,17 @@
 
   const KAOMOJI_RE = /(\(ﾉ◕ヮ◕\)ﾉ\*:･ﾟ✧|\(ﾉ´ヮ`\)ﾉ\*:･ﾟ✧|ヽ\(>∀<☆\)ノ|ヽ\(◕‿◕\)ノ|o\(≧▽≦\)o|\(\^_~\)✧|\(・ω・\)ﾉ|\(´∀｀\)♡|\(´∀｀\*\)|\(☆▽☆\)|\(☆ω☆\)|\(´･ω･`\)|\(≧◡≦\)|\(｡･ω･｡\)|\(・ω・\))/g;
 
+  function appendTextWithLineBreaks(parent, str) {
+    const lines = str.split('\n');
+    for (let i = 0; i < lines.length; i++) {
+      if (i > 0) parent.appendChild(document.createElement('br'));
+      if (lines[i]) parent.appendChild(document.createTextNode(lines[i]));
+    }
+  }
+
   function setTextWithKaomoji(el, text) {
     if (!el) return;
-    if (!KAOMOJI_RE.test(text)) {
+    if (!KAOMOJI_RE.test(text) && !text.includes('\n')) {
       el.textContent = text;
       return;
     }
@@ -45,14 +53,14 @@
     let last = 0;
     let m;
     while ((m = KAOMOJI_RE.exec(text)) !== null) {
-      if (m.index > last) frag.appendChild(document.createTextNode(text.slice(last, m.index)));
+      if (m.index > last) appendTextWithLineBreaks(frag, text.slice(last, m.index));
       const span = document.createElement('span');
       span.className = 'kaomoji';
       span.textContent = m[0];
       frag.appendChild(span);
       last = m.index + m[0].length;
     }
-    if (last < text.length) frag.appendChild(document.createTextNode(text.slice(last)));
+    if (last < text.length) appendTextWithLineBreaks(frag, text.slice(last));
     el.textContent = '';
     el.appendChild(frag);
   }
