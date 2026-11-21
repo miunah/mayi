@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; base-uri 'self'; form-action 'self'; object-src 'none'">
-  <title>Política de Privacidade – Mayinab</title>
-  <meta name="description" content="Política de Privacidade do aplicativo Mayinab. 100% gratuito, offline-first em SQLite, sem contas, sem anúncios e sem rastreadores. Conformidade com LGPD e GDPR.">
+  <title>Política de Privacidade e Proteção de Dados (LGPD) – Mayinab</title>
+  <meta name="description" content="Política de Privacidade e Proteção de Dados (LGPD) do aplicativo Mayinab e do serviço Mayinab Cloud. Arquitetura Privacy-First, SQLite local, sincronização em nuvem e IA BYOK.">
   <meta name="author" content="Miuna Hamasaki">
   <meta name="robots" content="index, follow">
   <link rel="icon" type="image/png" href="../app_icon.png">
@@ -39,137 +39,244 @@
   <div data-lang="pt" class="active">
     <div class="legal-hero">
       <div class="container">
-        <h1><svg class="lucide lucide-lock" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Política de Privacidade</h1>
-        <p class="updated">Última atualização: 19 de novembro de 2026</p>
+        <h1><svg class="lucide lucide-lock" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Política de Privacidade e Proteção de Dados (LGPD) — Mayinab</h1>
+        <p class="updated"><strong>Última atualização:</strong> 21 de novembro de 2026 · <strong>Versão do Documento:</strong> 1.0</p>
       </div>
     </div>
     <div class="container">
       <div class="legal-content">
 
         <div class="highlight">
-          <strong>Resumo:</strong> O Mayinab é um projeto independente, 100% gratuito, sem fins lucrativos e <strong>offline-first</strong>. Não exigimos criação de conta, não usamos Supabase nem servidores próprios para armazenar seus dados, não coletamos telemetria e nunca exibimos anúncios. Suas notas, flashcards e mídias ficam localmente no seu dispositivo. <strong>Atenção:</strong> caso você configure voluntariamente uma chave de API externa no Assistente de IA (BYOK), as mensagens, anexos e trechos de notas enviados nessa conversa são transmitidos diretamente do seu dispositivo para os <strong>servidores do provedor de IA terceiro</strong> escolhido por você (para manter tudo 100% local, use Ollama local ou não ative APIs externas).
+          <strong>Compromisso Privacy-First do Mayinab:</strong> O Mayinab foi projetado sob o princípio de <em>Privacy by Design</em> (art. 46, § 2º da LGPD). Você pode utilizar 100% dos recursos de estudo offline (notas, flashcards FSRS-5, Oclusão de Imagem, Scribble, Grafo de Conhecimento, Importação Anki e Exportação Markdown/PDF) <strong>sem criar conta e sem enviar nenhum dado pessoal aos nossos servidores</strong>. Quando Você opta por usar o <strong>Mayinab Cloud</strong> ou o <strong>Assistente de IA</strong>, esta Política explica com total transparência técnica quais dados são tratados, onde ficam armazenados e como Você mantém controle absoluto sobre eles.
         </div>
 
-        <h2>1. Identificação da Responsável</h2>
-        <p><strong>Autora / Responsável:</strong> Miuna Hamasaki (<a href="https://cth.jp/" target="_blank" rel="noopener noreferrer">https://cth.jp/</a>)<br>
-        <strong>Nome do Aplicativo:</strong> Mayinab<br>
-        <strong>Site Oficial:</strong> <a href="https://mayinab.com/">https://mayinab.com/</a><br>
-        <strong>E-mail de suporte e privacidade:</strong> <a href="mailto:suporte@mayinab.com">suporte@mayinab.com</a><br>
-        <strong>E-mail direto da autora:</strong> <a href="mailto:i@cth.jp">i@cth.jp</a></p>
-
-        <h2>2. Legislação Aplicável</h2>
-        <p>Esta Política de Privacidade é elaborada em conformidade com:</p>
+        <h2>1. Introdução e Identificação dos Agentes de Tratamento (LGPD)</h2>
+        <p>1.1. Esta Política de Privacidade (<strong>"Política"</strong>) descreve como o aplicativo <strong>Mayinab</strong> coleta, utiliza, armazena, protege e compartilha dados pessoais, em estrita conformidade com a <strong>Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018)</strong> e com o <strong>Marco Civil da Internet (Lei nº 12.965/2014)</strong>.</p>
+        <p>1.2. <strong>Quem é a Controladora e quem é a Operadora (Art. 5º, VI e VII e Art. 41 da LGPD):</strong></p>
         <ul>
-          <li><strong>Lei Geral de Proteção de Dados (LGPD):</strong> Lei nº 13.709/2018 (Brasil)</li>
-          <li><strong>Marco Civil da Internet:</strong> Lei nº 12.965/2014 (Brasil)</li>
-          <li><strong>Código de Defesa do Consumidor:</strong> Lei nº 8.078/1990 (Brasil)</li>
-          <li><strong>GDPR:</strong> Regulamento (UE) 2016/679, quando aplicável a usuários na União Europeia</li>
-          <li><strong>Google Play Developer Program Policies</strong> (User Data Policy)</li>
-          <li><strong>Microsoft Store Policies</strong></li>
-          <li><strong>Apple App Store Review Guidelines</strong> (Seção 5.1: Privacidade)</li>
+          <li><strong>Desenvolvedora Responsável e Encarregada pelo Tratamento de Dados (DPO):</strong>
+            <ul>
+              <li><strong>Responsável:</strong> <strong>Miuna Hamasaki</strong> (<em>Mayinab</em>)</li>
+              <li><strong>Canal Oficial de Privacidade, Suporte e Atendimento a Titulares (DPO):</strong> <a href="mailto:suporte@mayinab.com"><strong>suporte@mayinab.com</strong></a></li>
+            </ul>
+          </li>
+          <li><strong>Distinção de Papéis Legais no Tratamento:</strong>
+            <ol>
+              <li><strong>No Uso 100% Offline (Sem Login no Mayinab Cloud):</strong> Todos os dados permanecem exclusivamente no dispositivo ou navegador do Usuário. Não há coleta ou tratamento de dados pessoais pelo Mayinab (aplicando-se, ainda, a exceção do art. 4º, I da LGPD para uso estritamente pessoal e acadêmico pelo próprio Usuário).</li>
+              <li><strong>Nos Dados Cadastrais, de Sessão e de Assinatura do Mayinab Cloud:</strong> A responsável identificada acima atua como <strong>Controladora</strong> dos dados mínimos de identificação da conta Google e do status da assinatura necessários para autenticar o Usuário e gerenciar sua cota de armazenamento.</li>
+              <li><strong>No Conteúdo de Estudo Sincronizado no Mayinab Cloud:</strong> Em relação às notas, flashcards, áudios, imagens e documentos sincronizados pelo Usuário em seu cofre na nuvem, o Mayinab atua exclusivamente como <strong>Operador de armazenamento passivo</strong>, processando os arquivos de forma automatizada apenas para sincronizá-los entre os dispositivos do próprio Usuário, <strong>sem jamais ler manualmente, vender, exibir anúncios ou utilizar suas notas para treinar modelos de Inteligência Artificial</strong>.</li>
+            </ol>
+          </li>
         </ul>
 
-        <h2>3. Arquitetura Offline-First e Dados no Aplicativo</h2>
-        <h3>3.1 Uso padrão (100% local)</h3>
-        <p>O Mayinab funciona inteiramente offline em banco de dados <strong>SQLite local</strong>. No uso padrão:</p>
+        <h2>2. Quais Dados Coletamos e Onde Eles Ficam Armazenados</h2>
+        <p>Para máxima transparência técnica, dividimos os dados exatamente conforme a arquitetura real do software Mayinab:</p>
+
+        <h3>2.1. Dados Armazenados Exclusivamente no Seu Dispositivo (Armazenamento Local)</h3>
+        <p>Estes dados ficam gravados no banco de dados <strong>SQLite local</strong> (nos aplicativos nativos Android, iOS, Windows, macOS e Linux) ou no <strong>SQLite WebAssembly + IndexedDB</strong> do seu navegador (na versão Web), além das preferências locais (<code>shared_preferences</code>):</p>
         <ul>
-          <li><strong>Nenhuma conta é necessária</strong> e nenhum dado pessoal é coletado ou enviado a servidores nossos</li>
-          <li>Todo o seu conteúdo (pastas, matérias, tópicos, notas, flashcards FSRS-5, desenhos do Scribble, imagens, áudios, vídeos, checklists e arquivos) permanece exclusivamente no seu dispositivo</li>
-          <li>Não utilizamos SDKs de analytics, rastreadores, cookies, telemetria de uso ou redes de anúncios</li>
-          <li>Não há planos pagos, assinaturas ou coleta de dados financeiros no aplicativo</li>
+          <li><strong>Conteúdo de Estudo:</strong> Pastas (<code>subject_folders</code>), matérias (<code>subjects</code>), tópicos (<code>topics</code>), notas (<code>notes</code> nos 7 formatos suportados), tags (<code>note_tags</code>), registros de exclusão para sincronização (<code>sync_tombstones</code>), pacotes importados (<code>imported_content_packs</code>) e desenhos vetoriais (<code>.scribble.json</code> / <code>.png</code>);</li>
+          <li><strong>Histórico e Métricas de Estudo Local:</strong> Logs de revisão de flashcards (<code>review_logs</code>), parâmetros de memória FSRS-5 (estabilidade, dificuldade, agendamentos), <em>streaks</em> (ofensivas de dias estudados) e estatísticas locais (<code>user_profiles</code>);</li>
+          <li><strong>Configurações e Personalização:</strong> Preferências de idioma, horário de lembretes locais, configurações do Pomodoro e temas visuais customizados (<code>custom_themes</code>);</li>
+          <li><strong>Chaves de API de Inteligência Artificial (Modo BYOK):</strong> Caso Você configure o Assistente de IA com sua própria chave de API (OpenAI, Gemini, Anthropic, Groq, DeepSeek, OpenRouter, etc.), <strong>sua chave é armazenada exclusivamente no cofre criptografado nativo do seu sistema operacional (<code>flutter_secure_storage</code>)</strong>. Ela <strong>nunca</strong> é salva no banco SQLite comum e <strong>jamais</strong> é enviada para o Mayinab Cloud ou incluída em backups exportados.</li>
         </ul>
 
-        <h3>3.2 Assistente de IA · BYOK (opcional, envio a servidores de terceiros)</h3>
-        <p>O Assistente de IA é totalmente opcional e funciona no modelo <strong>BYOK (Bring Your Own Key)</strong>:</p>
-        <ul>
-          <li><strong>Envio a servidores de terceiros:</strong> quando você configura uma chave de API externa (OpenAI, Google Gemini, Anthropic Claude, OpenRouter, Groq, DeepSeek ou qualquer endpoint remoto OpenAI-Compatible), os dados necessários para responder às suas solicitações (incluindo suas mensagens, anexos e trechos de notas, tópicos, flashcards ou estatísticas FSRS-5 lidos pelas ferramentas do assistente) <strong>são enviados diretamente do seu dispositivo para os servidores do provedor de IA terceiro escolhido por você</strong> (que podem estar hospedados fora do Brasil).</li>
-          <li>Nenhum servidor do Mayinab atua como intermediário e nós não temos acesso às suas conversas ou à sua chave de API.</li>
-          <li>O armazenamento, retenção e tratamento desses dados nos servidores do provedor de IA escolhido são regidos exclusivamente pela política de privacidade e pelos termos daquele terceiro. Recomendamos não enviar informações confidenciais ou sensíveis a APIs externas caso isso contrarie suas preferências de privacidade.</li>
-          <li><strong>Alternativa 100% local:</strong> quando você utiliza o <strong>Ollama local</strong>, todo o processamento ocorre na sua própria máquina, sem envio de dados para servidores de terceiros.</li>
-          <li>Sua chave de API é armazenada localmente fora do banco SQLite e <strong>nunca é incluída em backups locais ou snapshots de sincronização</strong>.</li>
-        </ul>
-
-        <h3>3.3 Sincronização Multi-Dispositivo (opcional e gratuita)</h3>
-        <p>Você pode manter seus dispositivos sincronizados por conta própria usando qualquer uma das opções gratuitas abaixo:</p>
-        <ul>
-          <li><strong>LAN Sync P2P (Wi-Fi / Tailscale):</strong> transfere dados diretamente entre seus dispositivos via HTTP na rede local ou Tailscale, protegido por PIN de 4 dígitos e pareamento por QR Code. Nenhum servidor externo participa da transferência.</li>
-          <li><strong>Auto-Sync por Pasta Monitorada:</strong> salva e mescla o arquivo <code>mayinab_sync.zip</code> em uma pasta local escolhida por você (por exemplo, sincronizada via Syncthing, OneDrive, Dropbox, iCloud ou Google Drive Desktop). O serviço de nuvem que você escolher rege a privacidade dessa pasta.</li>
-          <li><strong>Auto-Sync com Google Drive:</strong> se você conectar voluntariamente sua conta Google via Google Sign-In / OAuth2, o aplicativo solicita acesso restrito apenas à pasta privada do aplicativo (<code>appDataFolder</code>) no seu próprio Google Drive, exclusivamente para gravar e ler seus arquivos de sincronização. O Mayinab não acessa outros arquivos do seu Drive e não armazena suas credenciais em servidores próprios.</li>
-        </ul>
-
-        <h3>3.4 Recursos com acesso opcional à internet</h3>
-        <ul>
-          <li><strong>Explorar (Content Packs):</strong> ao abrir o catálogo de pacotes de estudo ou baixar um arquivo <code>.mayinab</code>, o dispositivo consulta o catálogo público e faz o download diretamente dos arquivos hospedados (por exemplo, via GitHub Releases).</li>
-          <li><strong>Player do YouTube e Previews de Link:</strong> ao reproduzir vídeos do YouTube embutidos ou carregar pré-visualizações de URLs inseridas nas suas notas, seu dispositivo faz requisições diretas aos respectivos sites (ex.: YouTube/Google), sujeitos às políticas desses terceiros.</li>
-        </ul>
-
-        <h3>3.5 OCR, Scanner de Documentos e Permissões do Dispositivo</h3>
-        <ul>
-          <li><strong>OCR e Scanner de Documentos (mobile):</strong> utiliza o Google ML Kit para reconhecimento de texto e digitalização em PDF localmente no dispositivo, sem envio dos seus documentos para os desenvolvedores do Mayinab.</li>
-          <li><strong>Câmera, Microfone e Arquivos:</strong> acessados somente quando você aciona explicitamente ações como tirar foto, escanear QR Code de LAN Sync, gravar áudio ou anexar arquivos.</li>
-          <li><strong>Notificações Locais:</strong> lembretes diários de revisão FSRS-5 e alertas de streak são agendados e disparados 100% localmente no dispositivo, sem serviços de push de terceiros.</li>
-        </ul>
-
-        <h3>3.6 Site mayinab.com (Lista de Espera e Contato)</h3>
-        <p>O site <a href="https://mayinab.com/">mayinab.com</a> é estático e <strong>não utiliza cookies de rastreamento nem analytics invasivos</strong> (armazena apenas sua preferência de idioma EN/PT no <code>localStorage</code> do navegador).</p>
+        <h3>2.2. Dados Coletados no Mayinab Cloud (Apenas se Você Fizer Login)</h3>
+        <p>Se Você optar voluntariamente por entrar no <strong>Mayinab Cloud</strong> para sincronizar seus estudos entre dispositivos, nosso banco de dados na nuvem (<strong>Cloudflare D1</strong>) e nosso armazenamento de objetos (<strong>Cloudflare R2</strong>) registram apenas o estritamente necessário (Princípio da Necessidade / Minimização — art. 6º, III da LGPD):</p>
         <table>
-          <tr><th>Canal no site</th><th>Dado fornecido</th><th>Finalidade</th><th>Base legal (LGPD)</th></tr>
-          <tr><td>Lista de espera iOS / macOS</td><td>Endereço de e-mail</td><td>Enviar aviso único quando as versões Apple forem lançadas (processado via <a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Formspree</a>)</td><td>Consentimento (Art. 7º, I)</td></tr>
-          <tr><td>Contato / Suporte por e-mail</td><td>E-mail e mensagem enviada</td><td>Responder dúvidas, feedbacks ou relatos de bugs</td><td>Consentimento / Legítimo interesse (Art. 7º, I e IX)</td></tr>
+          <thead>
+            <tr>
+              <th>Categoria</th>
+              <th>Dados Específicos Coletados</th>
+              <th>Onde é Armazenado</th>
+              <th>Finalidade Técnica</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Identidade Google OAuth 2.0</strong> (escopos mínimos <code>openid email profile</code>)</td>
+              <td>Identificador único Google (<code>sub</code> / <code>id</code>), endereço de e-mail verificado (<code>email</code>), nome de exibição (<code>name</code>), URL da foto de perfil (<code>avatar_url</code>) e versão de sessão (<code>session_version</code>).</td>
+              <td>Tabela <code>users</code> no Cloudflare D1</td>
+              <td>Autenticar sua conta, isolar seus arquivos sob o prefixo privado <code>u/&lt;userId&gt;/</code> e permitir invalidação imediata de sessão no logout.</td>
+            </tr>
+            <tr>
+              <td><strong>Cookie de Sessão Criptografado</strong></td>
+              <td>Cookie <code>mayinab_cloud_sess</code> contendo <code>uid</code>, <code>email</code>, <code>name</code>, versão de sessão (<code>sv</code>) e data de expiração (<code>exp</code> de 30 dias), selado com criptografia autenticada <strong>AES-256-GCM</strong> e flags <code>HttpOnly</code>, <code>SameSite=Lax</code> e <code>Secure</code>.</td>
+              <td>Navegador / Cliente HTTP (<code>Path=/api</code>)</td>
+              <td>Manter sua sessão ativa com segurança e autenticar o carregamento sob demanda de mídias sem expor tokens em URLs.</td>
+            </tr>
+            <tr>
+              <td><strong>Metadados de Objetos Sincronizados</strong></td>
+              <td>Chave do objeto (<code>object_key</code>, ex.: <code>mayinab_sync_state.json</code>, <code>deltas/*.json</code> ou <code>media/&lt;sha256&gt;.&lt;ext&gt;</code>), tamanho em bytes (<code>size_bytes</code>), tipo MIME (<code>content_type</code>), <code>etag</code> e carimbo de data (<code>updated_at</code>).</td>
+              <td>Tabela <code>user_objects</code> no Cloudflare D1</td>
+              <td>Contabilizar o uso da sua cota de armazenamento (500 MB / 5 GB / 50 GB) e listar deltas pendentes de sincronização.</td>
+            </tr>
+            <tr>
+              <td><strong>Arquivos Sincronizados do Cofre</strong></td>
+              <td>Estado JSON incremental das suas notas/FSRS (<code>mayinab_sync_state.json</code> e <code>deltas/*.json</code>) e arquivos binários de mídia endereçados por hash criptográfico SHA-256 (<code>media/&lt;sha256&gt;.&lt;ext&gt;</code>).</td>
+              <td>Bucket privado no Cloudflare R2 (<code>u/&lt;userId&gt;/...</code>)</td>
+              <td>Sincronizar suas notas entre dispositivos e permitir hidratação/streaming sob demanda das suas mídias de estudo.</td>
+            </tr>
+            <tr>
+              <td><strong>Assinatura e Faturamento</strong></td>
+              <td>Plano atual (<code>tier</code>: <code>free</code>, <code>basic</code> ou <code>pro</code>), status (<code>active</code>, <code>past_due</code>, <code>canceled</code>, <code>expired</code>), limites de cota, data de expiração (<code>expires_at</code>), identificador do cliente e da transação na Dodo Payments (<code>customer_id</code>, <code>payment_id</code>), valor em centavos e moeda.</td>
+              <td>Tabelas <code>subscriptions</code> e <code>payments</code> no Cloudflare D1</td>
+              <td>Liberar automaticamente a cota contratada (5 GB ou 50 GB) via webhook seguro e permitir acesso ao Portal do Cliente.</td>
+            </tr>
+          </tbody>
         </table>
 
-        <h3>3.7 Dados que NÃO coletamos</h3>
+        <div class="highlight highlight-caution">
+          <strong>O Mayinab NÃO coleta nem armazena dados de cartão de crédito, código CVV, chave PIX ou dados bancários.</strong> Todo o fluxo de pagamento ocorre diretamente no ambiente seguro e certificado da <strong>Dodo Payments</strong>.
+        </div>
+
+        <h3>2.3. Permissões do Dispositivo (Mobile e Desktop)</h3>
+        <p>O aplicativo solicita permissões do sistema operacional <strong>apenas no momento em que Você aciona a respectiva funcionalidade</strong>:</p>
         <ul>
-          <li>Contas de usuário, senhas ou perfis em nuvem própria</li>
-          <li>Dados bancários, cartão de crédito ou histórico de compras/assinaturas</li>
-          <li>Localização (GPS ou rede)</li>
-          <li>Contatos, registros de chamadas ou SMS</li>
-          <li>Identificadores de publicidade (GAID / IDFA)</li>
-          <li>Telemetria, analytics de comportamento ou rastreamento entre apps</li>
-          <li>Dados biométricos ou dados sensíveis</li>
+          <li><strong>Microfone (<code>microphone</code>):</strong> Exclusivamente quando Você clica para gravar uma nota de áudio ou mídia de flashcard;</li>
+          <li><strong>Câmera e Galeria de Fotos:</strong> Exclusivamente quando Você tira uma foto para uma nota, utiliza o Scanner de Documentos / OCR (processado localmente no dispositivo via <em>Google ML Kit</em>) ou lê um QR Code;</li>
+          <li><strong>Armazenamento / Sistema de Arquivos:</strong> Para importar pacotes (<code>.apkg</code>, <code>.mayinab</code>, <code>.csv</code>, imagens, vídeos, PDFs) e salvar arquivos exportados por Você;</li>
+          <li><strong>Notificações Locais:</strong> Para exibir, localmente no seu aparelho, os lembretes diários de revisão FSRS-5 (padrão 19h) e alertas de ofensiva (<em>streak</em> às 21h), caso ativados nas Configurações.</li>
         </ul>
 
-        <h2>4. Compartilhamento de Dados</h2>
-        <p><strong>Não vendemos, alugamos ou compartilhamos dados pessoais com terceiros para fins comerciais, publicitários ou de marketing.</strong></p>
-        <p>Os únicos terceiros envolvidos são aqueles explicitamente acionados por você (como o provedor de IA configurado no BYOK, sua própria conta do Google Drive, caso ative o Auto-Sync, ou o Formspree, caso você preencha voluntariamente a lista de espera iOS/macOS no site), ou em caso de cumprimento de obrigação legal (Art. 7º, II da LGPD).</p>
+        <h2>3. Bases Legais para o Tratamento de Dados (Art. 7º da LGPD)</h2>
+        <p>Todo tratamento de dados realizado pelo Mayinab fundamenta-se em bases legais expressas no art. 7º da Lei nº 13.709/2018:</p>
+        <ol>
+          <li><strong>Execução de Contrato ou de Procedimentos Preliminares (Art. 7º, V da LGPD):</strong> Para criar e autenticar sua conta no Mayinab Cloud, sincronizar seus deltas e mídias entre dispositivos, controlar sua cota de armazenamento e processar o upgrade de planos pagos (Basic/Pro);</li>
+          <li><strong>Cumprimento de Obrigação Legal ou Regulatória (Art. 7º, II da LGPD):</strong> Para retenção de registros fiscais/financeiros de transações pagas e registros técnicos de acesso à aplicação exigidos pelo <strong>art. 15 do Marco Civil da Internet (Lei nº 12.965/2014)</strong> pelo prazo legal de 6 (seis) meses;</li>
+          <li><strong>Legítimo Interesse do Controlador (Art. 7º, IX da LGPD):</strong> Estritamente para garantir a segurança cibernética da plataforma, validação de integridade de arquivos, prevenção contra ataques CSRF/abuso de API e verificação de versão do aplicativo (<code>app-versions.json</code>);</li>
+          <li><strong>Consentimento do Titular (Art. 7º, I da LGPD):</strong> Para permissões opcionais do sistema operacional (microfone, câmera, notificações locais) e para o acionamento voluntário do login social Google.</li>
+        </ol>
 
-        <h2>5. Armazenamento e Segurança</h2>
-        <p>Seus dados do aplicativo permanecem armazenados localmente no seu dispositivo e são protegidos pelas camadas de segurança do seu sistema operacional (criptografia de disco, PIN, senha ou biometria). Você pode exportar backups completos em ZIP ou matérias individuais em <code>.mayinab</code> a qualquer momento.</p>
-
-        <h2>6. Direitos do Titular dos Dados (LGPD Art. 18 e GDPR)</h2>
-        <p>Em relação a qualquer dado pessoal eventualmente fornecido por e-mail ou na lista de espera do site, você pode solicitar a qualquer momento:</p>
+        <h2>4. Como Funciona a Privacidade no Assistente de IA (BYOK e Prompt Bridge)</h2>
+        <p>4.1. <strong>Comunicação Direta no Modo BYOK (Sem Intermediários):</strong><br>
+        Quando Você utiliza o Assistente de IA integrado com sua própria chave de API (<strong>BYOK</strong>), as mensagens do chat e o contexto das notas consultadas pelas ferramentas (<em>tools</em>) são enviados <strong>diretamente do seu dispositivo/navegador para o endpoint oficial do provedor que Você escolheu</strong> (ex.: <code>api.openai.com</code>, <code>generativelanguage.googleapis.com</code>, <code>api.anthropic.com</code>, <code>openrouter.ai</code>, <code>api.groq.com</code>, <code>api.deepseek.com</code> ou seu servidor <code>Ollama</code> local).</p>
         <ul>
-          <li>Confirmação de existência de tratamento e acesso aos dados</li>
-          <li>Correção de dados incompletos ou desatualizados</li>
-          <li>Eliminação dos dados tratados com consentimento e revogação do consentimento</li>
-        </ul>
-        <p>Para exercer qualquer direito, envie um e-mail para <a href="mailto:suporte@mayinab.com">suporte@mayinab.com</a>. Responderemos em até <strong>15 dias úteis</strong>.</p>
-
-        <h2>7. Exclusão de Dados</h2>
-        <ul>
-          <li><strong>Dados no aplicativo:</strong> como não mantemos contas nem banco de dados na nuvem, basta apagar os dados do aplicativo nas configurações do sistema ou desinstalá-lo para remover permanentemente os dados locais.</li>
-          <li><strong>Sincronização Google Drive:</strong> você pode desconectar o Google Drive nas configurações do app e revogar o acesso do Mayinab diretamente nas configurações de segurança da sua Conta Google.</li>
-          <li><strong>Lista de espera ou e-mails de suporte:</strong> solicite a remoção a qualquer momento pelo e-mail <a href="mailto:suporte@mayinab.com">suporte@mayinab.com</a> (veja também <a href="../delete-account.html">Exclusão de Dados</a>).</li>
+          <li><strong>Os servidores do Mayinab Cloud não interceptam, não fazem proxy e não registram suas conversas com a IA nem sua chave de API.</strong></li>
+          <li>O tratamento dos dados enviados ao provedor de IA escolhido é regido pela Política de Privacidade e pelos Termos de Uso daquele respectivo provedor.</li>
         </ul>
 
-        <h2>8. Menores de Idade</h2>
-        <p>O Mayinab é um aplicativo educacional seguro para todas as idades, pois funciona offline sem criar contas nem coletar dados pessoais. Não coletamos intencionalmente dados pessoais de crianças ou adolescentes. Caso identifique o envio indevido de um e-mail na lista de espera por menor sem consentimento parental, entre em contato para exclusão imediata.</p>
+        <p>4.2. <strong>Modo AI Prompt Bridge (Sem API):</strong><br>
+        No modo <em>Prompt Bridge</em> (<code>/ai/bridge</code>), o texto do prompt é gerado localmente na memória do seu dispositivo e copiado para a sua área de transferência (<em>clipboard</em>), cabendo exclusivamente a Você decidir em qual serviço externo irá colá-lo.</p>
 
-        <h2>9. Alterações nesta Política</h2>
-        <p>Podemos atualizar esta Política de Privacidade caso novas funcionalidades sejam adicionadas ao aplicativo. Sempre atualizaremos a data de "Última atualização" no topo desta página.</p>
+        <h2>5. Compartilhamento de Dados, Operadores e Transferência Internacional (Art. 33 da LGPD)</h2>
+        <p>5.1. <strong>O Mayinab NÃO vende, NÃO aluga e NÃO compartilha seus dados pessoais ou suas notas de estudo com corretores de dados, redes de publicidade ou anunciantes.</strong> Não exibimos anúncios de terceiros no aplicativo.</p>
+        <p>5.2. Para operar a infraestrutura técnica do Mayinab Cloud e funções específicas do app, utilizamos suboperadores e parceiros tecnológicos de padrão internacional, o que pode envolver <strong>transferência internacional de dados</strong> (art. 33 da LGPD) para servidores localizados nos Estados Unidos ou em redes de borda (<em>edge</em>) globais que adotam cláusulas-padrão contratuais e certificações internacionais de segurança (ISO 27001 / SOC 2):</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Parceiro / Suboperador</th>
+              <th>Função no Mayinab</th>
+              <th>Dados Compartilhados</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Cloudflare, Inc.</strong></td>
+              <td>Hospedagem do Web App (Cloudflare Pages), banco de dados serverless (Cloudflare D1) e armazenamento de objetos em nuvem (Cloudflare R2).</td>
+              <td>Dados da conta Mayinab Cloud, metadados e arquivos sincronizados pelo Usuário, além de IP e cabeçalhos técnicos de requisição HTTP para proteção DDoS/WAF.</td>
+            </tr>
+            <tr>
+              <td><strong>Google LLC (Google Identity Services &amp; Google Fonts)</strong></td>
+              <td>Autenticação OAuth 2.0 no login do Mayinab Cloud e carregamento da família tipográfica <em>Nunito</em> / player YouTube embutido quando Você insere um link do YouTube em uma nota.</td>
+              <td>Token de autorização OAuth 2.0 no momento do login; requisição padrão do navegador ao exibir vídeos do YouTube inseridos pelo Usuário.</td>
+            </tr>
+            <tr>
+              <td><strong>Dodo Payments</strong></td>
+              <td><em>Merchant of Record</em> global para checkout e gestão de assinaturas dos planos Basic e Pro (PIX, BRL e Cartões).</td>
+              <td>Seu <code>email</code>, <code>name</code>, <code>user_id</code> interno e plano selecionado (<code>tier</code>) no momento em que Você inicia o checkout de um plano pago.</td>
+            </tr>
+            <tr>
+              <td><strong>GitHub, Inc.</strong></td>
+              <td>Hospedagem pública dos pacotes de estudo curados (<code>.mayinab</code>) na aba <em>Explorar</em>, acessados diretamente ou via proxy seguro <code>/api/pack-proxy</code> (que não envia cookies nem identificadores da sua conta ao GitHub).</td>
+              <td>Apenas requisição técnica anônima para download do arquivo <code>.mayinab</code> ou <code>catalog.json</code> solicitado.</td>
+            </tr>
+          </tbody>
+        </table>
 
-        <h2>10. Contato e Encarregado (DPO)</h2>
-        <p>Para dúvidas, solicitações ou reclamações relacionadas à privacidade e proteção de dados:</p>
-        <p><strong>Suporte e Privacidade:</strong> <a href="mailto:suporte@mayinab.com">suporte@mayinab.com</a><br>
-        <strong>Autora:</strong> <a href="mailto:i@cth.jp">i@cth.jp</a> · <a href="https://cth.jp/" target="_blank" rel="noopener noreferrer">https://cth.jp/</a></p>
-        <p>Caso necessário, você também pode contatar a <strong>Autoridade Nacional de Proteção de Dados (ANPD)</strong> em <a href="https://www.gov.br/anpd" target="_blank" rel="noopener noreferrer">www.gov.br/anpd</a>.</p>
+        <h2>6. Segurança da Informação (Art. 46 da LGPD)</h2>
+        <p>Adotamos medidas técnicas e criptográficas rigorosas, auditadas em código, para proteger os seus dados:</p>
+        <ol>
+          <li><strong>Sessões Criptografadas com AES-256-GCM:</strong> O cookie de sessão do Mayinab Cloud (<code>mayinab_cloud_sess</code>) é criptografado com chave derivada via SHA-256 e algoritmo autenticado <strong>AES-256-GCM</strong> com vetor de inicialização (IV) aleatório de 12 bytes por sessão, protegido pelas flags <code>HttpOnly</code>, <code>SameSite=Lax</code> e <code>Secure</code> (HTTPS);</li>
+          <li><strong>Isolamento Estrito por Usuário e Sanitização de Chaves:</strong> Todo objeto armazenado no Cloudflare R2 é isolado sob o namespace <code>u/&lt;userId&gt;/&lt;syncKey&gt;</code> após validação rigorosa contra <em>path traversal</em> (<code>sanitizeSyncKey</code>);</li>
+          <li><strong>Prevenção contra Execução de Scripts e CSRF:</strong> Todas as rotas de mutação da API exigem verificação estrita de <em>Same-Origin</em> e cabeçalho anti-CSRF (<code>X-Requested-With: Mayinab-Web</code>). Arquivos enviados ao armazenamento em nuvem recebem cabeçalhos <code>Content-Security-Policy: default-src 'none'; sandbox</code> e <code>X-Content-Type-Options: nosniff</code>, bloqueando tipos ativos (<code>.html</code>, <code>.svg</code>, <code>.js</code>);</li>
+          <li><strong>Criptografia em Trânsito e em Repouso:</strong> Todas as comunicações com o Mayinab Cloud ocorrem exclusivamente via <strong>HTTPS/TLS</strong>, e os dados armazenados no Cloudflare D1 e R2 contam com criptografia em repouso (<em>encryption at rest</em>) padrão da Cloudflare;</li>
+          <li><strong>Proteção Local contra Arquivos Maliciosos:</strong> O importador de pacotes <code>.mayinab</code> e <code>.apkg</code> possui travas de segurança (<code>ArchiveLimits</code>) contra <em>zip bombs</em> e <em>path traversal</em>.</li>
+        </ol>
 
-        <h2>11. Conformidade com Lojas de Aplicativos</h2>
+        <h2>7. Retenção, Exclusão de Dados e Ciclo da Lixeira</h2>
+        <p>7.1. <strong>Enquanto sua Conta Estiver Ativa:</strong> Seus dados sincronizados no Mayinab Cloud permanecem armazenados enquanto Você mantiver sua conta ativa, respeitados os limites de cota e as regras de inatividade previstas nos <a href="terms.html">Termos de Serviço</a>.</p>
+        <p>7.2. <strong>Lixeira de 30 Dias e Poda de Mídias Órfãs:</strong></p>
         <ul>
-          <li><strong>Google Play:</strong> esta política e a seção <em>Data Safety</em> refletem fielmente que o app é offline-first, sem contas e sem coleta de telemetria.</li>
-          <li><strong>Microsoft Store:</strong> em conformidade com as políticas de privacidade da Microsoft Store para aplicativos desktop offline.</li>
-          <li><strong>Apple App Store:</strong> em conformidade com a Seção 5.1 (Privacidade) e <em>App Tracking Transparency</em>: não rastreamos usuários entre apps ou sites.</li>
+          <li>Notas, tópicos e matérias movidos para a <strong>Lixeira</strong> dentro do aplicativo permanecem disponíveis para restauração por <strong>30 (trinta) dias</strong>, sendo automaticamente expurgados após esse prazo;</li>
+          <li>Ao excluir permanentemente uma nota ou acionar a função <strong>"Otimizar Armazenamento"</strong> (<code>optimizeStorage</code>), os arquivos de mídia não referenciados por nenhuma outra nota ativa são permanentemente removidos tanto do armazenamento local quanto do bucket Cloudflare R2.</li>
         </ul>
+        <p>7.3. <strong>Limpeza Imediata pelo Próprio Usuário ("Limpar Todos os Dados"):</strong><br>
+        Você pode apagar instantaneamente todo o conteúdo sincronizado sem precisar aguardar atendimento humano: ao acessar <strong>Configurações → Limpar Todos os Dados</strong> com sua conta Mayinab Cloud conectada, o aplicativo limpa seu banco local, propaga os registros de exclusão (<em>tombstones</em>) e remove seus arquivos de mídia remotos do Cloudflare R2.</p>
+
+        <h2>8. Seus Direitos como Titular de Dados (Art. 18 da LGPD)</h2>
+        <p>Em conformidade com o art. 18 da LGPD, Você possui os seguintes direitos em relação aos seus dados pessoais, muitos dos quais <strong>já estão automatizados diretamente dentro da interface do Mayinab</strong>:</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Direito na LGPD (Art. 18)</th>
+              <th>Como Exercer no Mayinab (Autoatendimento Imediato ou via DPO)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>I e II — Confirmação e Acesso aos Dados</strong></td>
+              <td>Você pode visualizar todas as suas notas localmente no app e consultar os dados da sua conta Google autenticada, plano e uso em bytes diretamente em <strong>Configurações → Dados e Backup → Mayinab Cloud</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>III — Correção de Dados</strong></td>
+              <td>Você pode editar livremente qualquer nota, matéria ou perfil local no app. Seus dados de nome, e-mail e foto do Mayinab Cloud são atualizados automaticamente a partir do seu perfil Google a cada novo login.</td>
+            </tr>
+            <tr>
+              <td><strong>V — Portabilidade dos Dados</strong></td>
+              <td><strong>Disponível instantaneamente no app:</strong> Você pode exportar suas matérias e tópicos a qualquer momento em formatos abertos e estruturados (<strong><code>.mayinab</code> (JSON + mídias)</strong>, <strong>Markdown compatível com Obsidian (<code>.md</code>/<code>.zip</code>)</strong> e <strong>PDF</strong>).</td>
+            </tr>
+            <tr>
+              <td><strong>IV e VI — Anonimização, Bloqueio ou Eliminação</strong></td>
+              <td>Você pode apagar todo o conteúdo do seu cofre local e da nuvem pelo botão <strong>"Limpar Todos os Dados"</strong> nas Configurações. Para solicitar também a exclusão definitiva da sua linha cadastral na tabela <code>users</code> do Cloudflare D1, basta enviar um e-mail ao nosso canal de Privacidade/DPO.</td>
+            </tr>
+            <tr>
+              <td><strong>VIII e IX — Informação e Revogação do Consentimento / Sessão</strong></td>
+              <td>Ao clicar em <strong>"Sair"</strong> no Mayinab Cloud, o servidor incrementa imediatamente o contador <code>session_version</code> no banco D1, invalidando instantaneamente o cookie de sessão criptografado, e oferece a opção de apagar todos os dados locais do aparelho. Você também pode revogar o acesso do Mayinab diretamente em sua Conta Google (<em>myaccount.google.com/permissions</em>).</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>8.1. <strong>Prazo de Atendimento pelo Canal do DPO:</strong> Para solicitações enviadas ao e-mail do Encarregado (DPO) indicado na Cláusula 1.2 (como exclusão definitiva do registro cadastral na tabela <code>users</code> ou relatórios adicionais do art. 19 da LGPD), responderemos em formato simplificado imediatamente ou por meio de declaração clara e completa no prazo legal de até <strong>15 (quinze) dias</strong> contados do requerimento, mediante confirmação de titularidade do e-mail da conta.</p>
+
+        <h2>9. Cookies e Tecnologias de Armazenamento no Navegador (Mayinab Web)</h2>
+        <p>Na versão Web (PWA), o Mayinab <strong>não utiliza cookies de rastreamento publicitário, pixels de remarketing ou ferramentas invasivas de perfilamento comportamental</strong>. Utilizamos exclusivamente tecnologias estritamente necessárias ao funcionamento técnico do aplicativo:</p>
+        <ol>
+          <li><strong><code>IndexedDB</code> e Cache de Service Worker (PWA):</strong> Estritamente necessários para armazenar seu banco de dados SQLite WebAssembly (<code>sqlite3.wasm</code>), seus arquivos de mídia locais e permitir o funcionamento offline do aplicativo;</li>
+          <li><strong><code>localStorage</code> / <code>SharedPreferences</code> Web:</strong> Estritamente necessário para armazenar watermarks de sincronização por dispositivo (<code>lastSyncMs</code>, ID técnico de sincronização do dispositivo e preferências locais de interface);</li>
+          <li><strong>Cookie <code>mayinab_cloud_sess</code> (<code>HttpOnly</code>, <code>Secure</code>, <code>SameSite=Lax</code>, <code>Path=/api</code>):</strong> Estritamente necessário e emitido <strong>apenas</strong> quando Você faz login no Mayinab Cloud, com validade máxima de 30 dias, para autenticar chamadas à API de sincronização sem expor credenciais ao JavaScript de terceiros.</li>
+        </ol>
+
+        <h2>10. Disposições Adicionais para Usuários Internacionais (GDPR e CCPA/CPRA)</h2>
+        <p>Embora o Mayinab seja operado a partir do Brasil e regido primariamente pela <strong>LGPD (Lei nº 13.709/2018)</strong>, nossa arquitetura <em>Privacy-First</em> atende também aos padrões internacionais de proteção de dados para usuários residentes no exterior:</p>
+        <ol>
+          <li><strong>Espaço Econômico Europeu (EEE), Reino Unido e Suíça (GDPR / UK GDPR):</strong>
+            <ul>
+              <li>As bases legais descritas na Seção 3 correspondem diretamente ao <strong>Art. 6(1)(b)</strong> (execução de contrato), <strong>Art. 6(1)(c)</strong> (obrigação legal), <strong>Art. 6(1)(f)</strong> (interesse legítimo de segurança) e <strong>Art. 6(1)(a)</strong> (consentimento) do Regulamento Geral sobre a Proteção de Dados (GDPR).</li>
+              <li>Os direitos de acesso, retificação, apagamento (<em>Right to Erasure</em>), restrição e portabilidade (Arts. 15 a 20 do GDPR) podem ser exercidos diretamente nas ferramentas do próprio aplicativo ou pelo e-mail de contato indicado na Seção 1.2.</li>
+              <li>Ao utilizar o Mayinab Cloud, o Usuário consente e reconhece a transferência necessária de seus dados para a infraestrutura global de borda da <strong>Cloudflare, Inc.</strong> e para o Brasil, amparada por cláusulas contratuais padrão (<em>Standard Contractual Clauses — SCCs</em>) dos nossos suboperadores e pela exceção de execução contratual (Art. 49(1)(b) do GDPR).</li>
+            </ul>
+          </li>
+          <li><strong>Estados Unidos da América / Califórnia (CCPA / CPRA):</strong>
+            <ul>
+              <li><strong>Não Venda ou Compartilhamento de Dados (<em>Do Not Sell or Share My Personal Information</em>):</strong> O Mayinab <strong>não vende</strong> (<em>sell</em>) nem compartilha (<em>share</em>) dados pessoais para fins de publicidade comportamental de contexto cruzado (<em>cross-context behavioral advertising</em>), tampouco utiliza dados sensíveis para inferir características sobre consumidores.</li>
+            </ul>
+          </li>
+          <li><strong>Idade Mínima Internacional (COPPA / GDPR-K):</strong> O uso de contas online no Mayinab Cloud não é direcionado a crianças menores de 13 (treze) anos (ou menores de 16 anos na União Europeia sem consentimento parental verificável).</li>
+        </ol>
+
+        <h2>11. Atualizações desta Política de Privacidade</h2>
+        <p>Esta Política de Privacidade poderá ser atualizada periodicamente para refletir novos recursos do Mayinab ou alterações regulatórias da Autoridade Nacional de Proteção de Dados (ANPD) e padrões internacionais. Sempre que houver uma alteração relevante, atualizaremos a data no topo deste documento e notificaremos os usuários através do aplicativo.</p>
+
       </div>
     </div>
   </div>
@@ -178,137 +285,244 @@
   <div data-lang="en">
     <div class="legal-hero">
       <div class="container">
-        <h1><svg class="lucide lucide-lock" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Privacy Policy</h1>
-        <p class="updated">Last updated: November 19, 2026</p>
+        <h1><svg class="lucide lucide-lock" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Privacy and Data Protection Policy (LGPD) — Mayinab</h1>
+        <p class="updated"><strong>Last updated:</strong> November 21, 2026 · <strong>Document Version:</strong> 1.0</p>
       </div>
     </div>
     <div class="container">
       <div class="legal-content">
 
         <div class="highlight">
-          <strong>Summary:</strong> Mayinab is an independent, 100% free, non-profit, and <strong>offline-first</strong> study app. We do not require accounts, do not use Supabase or operate cloud servers storing your notes, do not collect telemetry, and never show ads. Your notes, flashcards, and media stay locally on your device. <strong>Notice:</strong> if you voluntarily configure an external API key in the AI Assistant (BYOK), prompts, attachments, and note excerpts accessed during that conversation are sent directly from your device to the <strong>third-party AI provider's servers</strong> you chose (to keep everything 100% local, use local Ollama or leave external APIs disabled).
+          <strong>Mayinab's Privacy-First Commitment:</strong> Mayinab is engineered under the principle of <em>Privacy by Design</em> (Art. 46, § 2 of the Brazilian LGPD). You can use 100% of our offline study features (notes, FSRS-5 flashcards, Image Occlusion, Scribble, Knowledge Graph, Anki Import, and Markdown/PDF Export) <strong>without creating an account and without sending any personal data to our servers</strong>. When You choose to use <strong>Mayinab Cloud</strong> or the <strong>AI Assistant</strong>, this Policy explains with full technical transparency which data is processed, where it is stored, and how You retain absolute control over it.
         </div>
 
-        <h2>1. Data Controller</h2>
-        <p><strong>Author / Maintainer:</strong> Miuna Hamasaki (<a href="https://cth.jp/" target="_blank" rel="noopener noreferrer">https://cth.jp/</a>)<br>
-        <strong>Application Name:</strong> Mayinab<br>
-        <strong>Official Website:</strong> <a href="https://mayinab.com/">https://mayinab.com/</a><br>
-        <strong>Support &amp; Privacy Email:</strong> <a href="mailto:suporte@mayinab.com">suporte@mayinab.com</a><br>
-        <strong>Direct Author Email:</strong> <a href="mailto:i@cth.jp">i@cth.jp</a></p>
-
-        <h2>2. Applicable Legislation</h2>
-        <p>This Privacy Policy is drafted in compliance with:</p>
+        <h2>1. Introduction and Identification of Data Processing Agents (LGPD)</h2>
+        <p>1.1. This Privacy Policy (<strong>"Policy"</strong>) describes how the <strong>Mayinab</strong> application collects, uses, stores, protects, and shares personal data, in strict compliance with the <strong>Brazilian General Data Protection Law (LGPD — Law No. 13,709/2018)</strong> and the <strong>Brazilian Civil Rights Framework for the Internet (Marco Civil da Internet — Law No. 12,965/2014)</strong>.</p>
+        <p>1.2. <strong>Who is the Controller and who is the Processor (Art. 5, VI and VII and Art. 41 of the LGPD):</strong></p>
         <ul>
-          <li><strong>Lei Geral de Proteção de Dados (LGPD):</strong> Law No. 13,709/2018 (Brazil)</li>
-          <li><strong>Marco Civil da Internet:</strong> Law No. 12,965/2014 (Brazil)</li>
-          <li><strong>Consumer Defense Code:</strong> Law No. 8,078/1990 (Brazil)</li>
-          <li><strong>GDPR:</strong> Regulation (EU) 2016/679, where applicable to EU users</li>
-          <li><strong>Google Play Developer Program Policies</strong> (User Data Policy)</li>
-          <li><strong>Microsoft Store Policies</strong></li>
-          <li><strong>Apple App Store Review Guidelines</strong> (Section 5.1: Privacy)</li>
+          <li><strong>Responsible Developer and Data Protection Officer (DPO):</strong>
+            <ul>
+              <li><strong>Responsible Party:</strong> <strong>Miuna Hamasaki</strong> (<em>Mayinab</em>)</li>
+              <li><strong>Official Privacy, Support, and Data Subject Channel (DPO):</strong> <a href="mailto:suporte@mayinab.com"><strong>suporte@mayinab.com</strong></a></li>
+            </ul>
+          </li>
+          <li><strong>Distinction of Legal Processing Roles:</strong>
+            <ol>
+              <li><strong>In 100% Offline Use (Without Signing in to Mayinab Cloud):</strong> All data remains exclusively on the User's device or browser. There is no collection or processing of personal data by Mayinab (further applying the exception under Art. 4, I of the LGPD for strictly personal and academic use by the User).</li>
+              <li><strong>For Mayinab Cloud Account, Session, and Subscription Data:</strong> The responsible party identified above acts as the <strong>Data Controller</strong> for the minimum Google account identification data and subscription status required to authenticate the User and manage their storage quota.</li>
+              <li><strong>For Study Content Synchronized in Mayinab Cloud:</strong> Regarding the notes, flashcards, audio recordings, images, and documents synchronized by the User in their cloud vault, Mayinab acts exclusively as a <strong>passive storage Processor</strong>, processing files automatically solely to synchronize them across the User's own devices, <strong>without ever manually reading, selling, displaying ads, or using your notes to train Artificial Intelligence models</strong>.</li>
+            </ol>
+          </li>
         </ul>
 
-        <h2>3. Offline-First Architecture &amp; App Data</h2>
-        <h3>3.1 Default usage (100% local)</h3>
-        <p>Mayinab runs entirely offline on a local <strong>SQLite</strong> database. By default:</p>
+        <h2>2. What Data We Collect and Where It Is Stored</h2>
+        <p>For maximum technical transparency, we categorize data strictly according to the actual software architecture of Mayinab:</p>
+
+        <h3>2.1. Data Stored Exclusively on Your Device (Local Storage)</h3>
+        <p>This data is stored in the <strong>local SQLite</strong> database (on native Android, iOS, Windows, macOS, and Linux applications) or in your browser's <strong>SQLite WebAssembly + IndexedDB</strong> (on the Web version), alongside local preferences (<code>shared_preferences</code>):</p>
         <ul>
-          <li><strong>No account is required</strong> and no personal data is collected or transmitted to our servers</li>
-          <li>All your content (folders, subjects, topics, notes, FSRS-5 flashcards, Scribble drawings, images, audio, videos, checklists, and files) stays exclusively on your device</li>
-          <li>We do not embed analytics SDKs, trackers, cookies, usage telemetry, or advertising networks</li>
-          <li>There are no paid plans, subscriptions, or payment processing inside the app</li>
+          <li><strong>Study Content:</strong> Folders (<code>subject_folders</code>), subjects (<code>subjects</code>), topics (<code>topics</code>), notes (<code>notes</code> across the 7 supported formats), tags (<code>note_tags</code>), deletion records for synchronization (<code>sync_tombstones</code>), imported packages (<code>imported_content_packs</code>), and vector drawings (<code>.scribble.json</code> / <code>.png</code>);</li>
+          <li><strong>Local Study History and Metrics:</strong> Flashcard review logs (<code>review_logs</code>), FSRS-5 memory parameters (stability, difficulty, schedules), study day streaks, and local statistics (<code>user_profiles</code>);</li>
+          <li><strong>Settings and Customization:</strong> Language preferences, local reminder times, Pomodoro settings, and custom visual themes (<code>custom_themes</code>);</li>
+          <li><strong>Artificial Intelligence API Keys (BYOK Mode):</strong> If You configure the AI Assistant with your own API key (OpenAI, Gemini, Anthropic, Groq, DeepSeek, OpenRouter, etc.), <strong>your key is stored exclusively in your operating system's native encrypted vault (<code>flutter_secure_storage</code>)</strong>. It is <strong>never</strong> saved in the regular SQLite database and is <strong>never</strong> sent to Mayinab Cloud or included in exported backups.</li>
         </ul>
 
-        <h3>3.2 AI Assistant · BYOK (optional, sent to third-party servers)</h3>
-        <p>The AI Study Assistant is completely optional and uses a <strong>BYOK (Bring Your Own Key)</strong> model:</p>
-        <ul>
-          <li><strong>Transmission to third-party servers:</strong> when you configure an external API key (OpenAI, Google Gemini, Anthropic Claude, OpenRouter, Groq, DeepSeek, or any remote OpenAI-compatible endpoint), the data needed to fulfill your requests (including your prompts, attachments, and excerpts of notes, topics, flashcards, or FSRS-5 stats read by the assistant's tools) <strong>is transmitted directly from your device to the third-party AI provider's servers you chose</strong> (which may be located internationally).</li>
-          <li>No Mayinab server acts as an intermediary, and we have no access to your conversations or API key.</li>
-          <li>Storage, retention, and processing on those third-party servers are governed solely by that provider's privacy policy and terms. We recommend not sending confidential or sensitive personal data to external APIs if that conflicts with your privacy preferences.</li>
-          <li><strong>100% local option:</strong> when using local <strong>Ollama</strong>, all processing stays strictly on your own machine with no data sent to third-party servers.</li>
-          <li>Your API key is stored locally outside SQLite and is <strong>never included in local backups or sync snapshots</strong>.</li>
-        </ul>
-
-        <h3>3.3 Multi-Device Sync (optional &amp; free)</h3>
-        <p>You can sync your devices under your own control using any of these free options:</p>
-        <ul>
-          <li><strong>LAN Sync P2P (Wi-Fi / Tailscale):</strong> transfers data directly between your own devices over local HTTP or Tailscale, protected by a 4-digit PIN and QR Code pairing. No external server is involved.</li>
-          <li><strong>Monitored Folder Auto-Sync:</strong> writes and merges <code>mayinab_sync.zip</code> inside a local folder you choose (such as Syncthing, OneDrive, Dropbox, iCloud, or Google Drive Desktop), governed by whichever sync tool you choose.</li>
-          <li><strong>Google Drive Auto-Sync:</strong> if you voluntarily connect your Google account via Google Sign-In / OAuth2, Mayinab requests access strictly limited to the private app folder (<code>appDataFolder</code>) inside your own Google Drive solely to read and write your sync files. Mayinab cannot access other files in your Drive and does not store your credentials on our servers.</li>
-        </ul>
-
-        <h3>3.4 Optional Network Features</h3>
-        <ul>
-          <li><strong>Explore (Content Packs):</strong> browsing the curated catalog or downloading <code>.mayinab</code> study packs makes direct read-only requests to public hosted pack files (such as GitHub Releases).</li>
-          <li><strong>YouTube Player &amp; Link Previews:</strong> playing embedded YouTube videos or loading previews for URLs you paste triggers direct requests from your device to those third-party websites (e.g., YouTube/Google), subject to their privacy policies.</li>
-        </ul>
-
-        <h3>3.5 OCR, Document Scanner &amp; Device Permissions</h3>
-        <ul>
-          <li><strong>OCR &amp; Document Scanner (mobile):</strong> powered locally on-device by Google ML Kit to recognize text and scan PDFs without sending your documents to Mayinab developers.</li>
-          <li><strong>Camera, Microphone &amp; Files:</strong> accessed only when you explicitly take a photo, scan a LAN Sync QR Code, record audio, or attach files.</li>
-          <li><strong>Local Notifications:</strong> daily FSRS-5 study reminders and streak alerts are scheduled and delivered 100% locally on your device, with no third-party push servers.</li>
-        </ul>
-
-        <h3>3.6 Website mayinab.com (Waitlist &amp; Contact)</h3>
-        <p>The <a href="https://mayinab.com/">mayinab.com</a> website is static and <strong>does not use tracking cookies or invasive analytics</strong> (it only saves your EN/PT language preference in your browser's <code>localStorage</code>).</p>
+        <h3>2.2. Data Collected in Mayinab Cloud (Only If You Sign In)</h3>
+        <p>If You voluntarily choose to sign in to <strong>Mayinab Cloud</strong> to synchronize your studies across devices, our cloud database (<strong>Cloudflare D1</strong>) and object storage (<strong>Cloudflare R2</strong>) record only what is strictly necessary (Principle of Necessity / Data Minimization — Art. 6, III of the LGPD):</p>
         <table>
-          <tr><th>Website channel</th><th>Data provided</th><th>Purpose</th><th>Legal basis (LGPD / GDPR)</th></tr>
-          <tr><td>iOS / macOS Waitlist</td><td>Email address</td><td>Send a one-time announcement when Apple builds launch (processed via <a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Formspree</a>)</td><td>Consent</td></tr>
-          <tr><td>Email Contact / Support</td><td>Email &amp; message content</td><td>Reply to support inquiries, feedback, or bug reports</td><td>Consent / Legitimate interest</td></tr>
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Specific Data Collected</th>
+              <th>Where It Is Stored</th>
+              <th>Technical Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Google OAuth 2.0 Identity</strong> (minimum scopes <code>openid email profile</code>)</td>
+              <td>Unique Google identifier (<code>sub</code> / <code>id</code>), verified email address (<code>email</code>), display name (<code>name</code>), profile picture URL (<code>avatar_url</code>), and session version (<code>session_version</code>).</td>
+              <td><code>users</code> table in Cloudflare D1</td>
+              <td>Authenticate your account, isolate your files under the private prefix <code>u/&lt;userId&gt;/</code>, and allow immediate session invalidation upon logout.</td>
+            </tr>
+            <tr>
+              <td><strong>Encrypted Session Cookie</strong></td>
+              <td>Cookie <code>mayinab_cloud_sess</code> containing <code>uid</code>, <code>email</code>, <code>name</code>, session version (<code>sv</code>), and expiration date (<code>exp</code> of 30 days), sealed with authenticated <strong>AES-256-GCM</strong> encryption and <code>HttpOnly</code>, <code>SameSite=Lax</code>, and <code>Secure</code> flags.</td>
+              <td>Browser / HTTP Client (<code>Path=/api</code>)</td>
+              <td>Keep your session securely active and authenticate on-demand media loading without exposing tokens in URLs.</td>
+            </tr>
+            <tr>
+              <td><strong>Synchronized Object Metadata</strong></td>
+              <td>Object key (<code>object_key</code>, e.g., <code>mayinab_sync_state.json</code>, <code>deltas/*.json</code>, or <code>media/&lt;sha256&gt;.&lt;ext&gt;</code>), size in bytes (<code>size_bytes</code>), MIME type (<code>content_type</code>), <code>etag</code>, and timestamp (<code>updated_at</code>).</td>
+              <td><code>user_objects</code> table in Cloudflare D1</td>
+              <td>Account for your storage quota usage (500 MB / 5 GB / 50 GB) and list pending synchronization deltas.</td>
+            </tr>
+            <tr>
+              <td><strong>Synchronized Vault Files</strong></td>
+              <td>Incremental JSON state of your notes/FSRS (<code>mayinab_sync_state.json</code> and <code>deltas/*.json</code>) and binary media files content-addressed by SHA-256 cryptographic hash (<code>media/&lt;sha256&gt;.&lt;ext&gt;</code>).</td>
+              <td>Private bucket in Cloudflare R2 (<code>u/&lt;userId&gt;/...</code>)</td>
+              <td>Synchronize your notes across devices and enable on-demand hydration/streaming of your study media.</td>
+            </tr>
+            <tr>
+              <td><strong>Subscription and Billing</strong></td>
+              <td>Current plan (<code>tier</code>: <code>free</code>, <code>basic</code>, or <code>pro</code>), status (<code>active</code>, <code>past_due</code>, <code>canceled</code>, <code>expired</code>), quota limits, expiration date (<code>expires_at</code>), Dodo Payments customer and transaction identifiers (<code>customer_id</code>, <code>payment_id</code>), amount in cents, and currency.</td>
+              <td><code>subscriptions</code> and <code>payments</code> tables in Cloudflare D1</td>
+              <td>Automatically provision contracted quota (5 GB or 50 GB) via secure webhook and enable access to the Customer Portal.</td>
+            </tr>
+          </tbody>
         </table>
 
-        <h3>3.7 Data We Do NOT Collect</h3>
+        <div class="highlight highlight-caution">
+          <strong>Mayinab DOES NOT collect or store credit card numbers, CVV codes, PIX keys, or banking credentials.</strong> The entire payment flow takes place directly within the secure and certified environment of <strong>Dodo Payments</strong>.
+        </div>
+
+        <h3>2.3. Device Permissions (Mobile and Desktop)</h3>
+        <p>The application requests operating system permissions <strong>only at the exact moment You trigger the corresponding feature</strong>:</p>
         <ul>
-          <li>User accounts, passwords, or cloud profiles on our servers</li>
-          <li>Financial, credit card, or subscription billing data</li>
-          <li>GPS or network location</li>
-          <li>Contacts, call logs, or SMS messages</li>
-          <li>Advertising IDs (GAID / IDFA)</li>
-          <li>Behavioral telemetry, analytics, or cross-app tracking</li>
-          <li>Biometric or sensitive personal data</li>
+          <li><strong>Microphone (<code>microphone</code>):</strong> Exclusively when You tap to record an audio note or flashcard audio media;</li>
+          <li><strong>Camera and Photo Library:</strong> Exclusively when You take a photo for a note, use the Document Scanner / OCR (processed locally on-device via <em>Google ML Kit</em>), or scan a QR Code;</li>
+          <li><strong>Storage / File System:</strong> To import packages (<code>.apkg</code>, <code>.mayinab</code>, <code>.csv</code>, images, videos, PDFs) and save files exported by You;</li>
+          <li><strong>Local Notifications:</strong> To display, locally on your device, daily FSRS-5 review reminders (default 7:00 PM) and study streak alerts (9:00 PM), if enabled in Settings.</li>
         </ul>
 
-        <h2>4. Data Sharing</h2>
-        <p><strong>We do not sell, rent, or share personal data with third parties for commercial, advertising, or marketing purposes.</strong></p>
-        <p>The only third parties involved are services you explicitly choose to connect (such as your BYOK AI provider, your own Google Drive account if you enable Auto-Sync, or Formspree if you voluntarily join the iOS/macOS waitlist on our website), or where strictly required by law.</p>
+        <h2>3. Legal Bases for Data Processing (Art. 7 of the LGPD)</h2>
+        <p>All data processing performed by Mayinab is grounded in explicit legal bases under Art. 7 of Brazilian Law No. 13,709/2018:</p>
+        <ol>
+          <li><strong>Performance of a Contract or Preliminary Procedures (Art. 7, V of the LGPD):</strong> To create and authenticate your Mayinab Cloud account, synchronize your deltas and media across devices, manage your storage quota, and process paid plan upgrades (Basic/Pro);</li>
+          <li><strong>Compliance with a Legal or Regulatory Obligation (Art. 7, II of the LGPD):</strong> To retain tax/financial records of paid transactions and technical application access logs required by <strong>Art. 15 of the Brazilian Civil Rights Framework for the Internet (Law No. 12,965/2014)</strong> for the statutory period of 6 (six) months;</li>
+          <li><strong>Legitimate Interest of the Controller (Art. 7, IX of the LGPD):</strong> Strictly to ensure platform cybersecurity, file integrity validation, prevention against CSRF attacks/API abuse, and application version checks (<code>app-versions.json</code>);</li>
+          <li><strong>Data Subject Consent (Art. 7, I of the LGPD):</strong> For optional operating system permissions (microphone, camera, local notifications) and for voluntarily initiating Google social sign-in.</li>
+        </ol>
 
-        <h2>5. Storage and Security</h2>
-        <p>Your app data remains locally on your device and is protected by your operating system's security mechanisms (disk encryption, PIN, password, or biometrics). You can export full ZIP backups or individual <code>.mayinab</code> subjects at any time.</p>
-
-        <h2>6. Your Data Protection Rights (LGPD &amp; GDPR)</h2>
-        <p>For any personal data you voluntarily send via email or the website waitlist, you may request at any time:</p>
+        <h2>4. How Privacy Works in the AI Assistant (BYOK and Prompt Bridge)</h2>
+        <p>4.1. <strong>Direct Communication in BYOK Mode (No Intermediaries):</strong><br>
+        When You use the integrated AI Assistant with your own API key (<strong>BYOK</strong>), chat messages and the context of notes queried by tools are sent <strong>directly from your device/browser to the official endpoint of the provider You chose</strong> (e.g., <code>api.openai.com</code>, <code>generativelanguage.googleapis.com</code>, <code>api.anthropic.com</code>, <code>openrouter.ai</code>, <code>api.groq.com</code>, <code>api.deepseek.com</code>, or your local <code>Ollama</code> server).</p>
         <ul>
-          <li>Confirmation and access to your personal data</li>
-          <li>Correction of inaccurate or outdated data</li>
-          <li>Permanent deletion and revocation of consent</li>
-        </ul>
-        <p>To exercise any right, email <a href="mailto:suporte@mayinab.com">suporte@mayinab.com</a>. We respond within <strong>15 business days</strong>.</p>
-
-        <h2>7. Data Deletion</h2>
-        <ul>
-          <li><strong>App data:</strong> since Mayinab has no user accounts or cloud backend, clearing app storage or uninstalling the app permanently removes all local data from your device.</li>
-          <li><strong>Google Drive sync:</strong> you can disconnect Google Drive inside app settings and revoke Mayinab's access anytime in your Google Account security settings.</li>
-          <li><strong>Waitlist or support emails:</strong> email <a href="mailto:suporte@mayinab.com">suporte@mayinab.com</a> to request immediate deletion (see also <a href="../delete-account.html">Data Deletion</a>).</li>
+          <li><strong>Mayinab Cloud servers do not intercept, proxy, or log your AI conversations or your API key.</strong></li>
+          <li>The processing of data sent to your chosen AI provider is governed by the Privacy Policy and Terms of Use of that respective provider.</li>
         </ul>
 
-        <h2>8. Minors</h2>
-        <p>Mayinab is an educational app safe for all ages because it runs offline without accounts or personal data collection. We do not knowingly collect personal data from children. If a minor submitted an email to the waitlist without parental consent, contact us for immediate removal.</p>
+        <p>4.2. <strong>AI Prompt Bridge Mode (API-Free):</strong><br>
+        In <em>Prompt Bridge</em> mode (<code>/ai/bridge</code>), the prompt text is generated locally in your device's memory and copied to your clipboard, leaving it exclusively up to You to decide which external service You paste it into.</p>
 
-        <h2>9. Changes to This Policy</h2>
-        <p>We may update this Privacy Policy if new capabilities are added to the app. We will always update the "Last updated" date at the top of this page.</p>
+        <h2>5. Data Sharing, Processors, and International Transfers (Art. 33 of the LGPD)</h2>
+        <p>5.1. <strong>Mayinab DOES NOT sell, rent, or share your personal data or study notes with data brokers, advertising networks, or advertisers.</strong> We do not display third-party ads in the application.</p>
+        <p>5.2. To operate the technical infrastructure of Mayinab Cloud and specific app features, we use world-class sub-processors and technology partners, which may involve <strong>international data transfers</strong> (Art. 33 of the LGPD) to servers located in the United States or across global edge networks that adopt Standard Contractual Clauses and international security certifications (ISO 27001 / SOC 2):</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Partner / Sub-processor</th>
+              <th>Role in Mayinab</th>
+              <th>Shared Data</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Cloudflare, Inc.</strong></td>
+              <td>Web App hosting (Cloudflare Pages), serverless database (Cloudflare D1), and cloud object storage (Cloudflare R2).</td>
+              <td>Mayinab Cloud account data, metadata, and files synchronized by the User, plus IP address and technical HTTP request headers for DDoS/WAF protection.</td>
+            </tr>
+            <tr>
+              <td><strong>Google LLC (Google Identity Services &amp; Google Fonts)</strong></td>
+              <td>OAuth 2.0 authentication upon Mayinab Cloud sign-in and loading of the <em>Nunito</em> font family / embedded YouTube player when You insert a YouTube link into a note.</td>
+              <td>OAuth 2.0 authorization token at sign-in; standard browser request when displaying YouTube videos inserted by the User.</td>
+            </tr>
+            <tr>
+              <td><strong>Dodo Payments</strong></td>
+              <td>Global <em>Merchant of Record</em> for checkout and subscription management of Basic and Pro plans (PIX, BRL, and Cards).</td>
+              <td>Your <code>email</code>, <code>name</code>, internal <code>user_id</code>, and selected plan (<code>tier</code>) at the moment You initiate checkout for a paid plan.</td>
+            </tr>
+            <tr>
+              <td><strong>GitHub, Inc.</strong></td>
+              <td>Public hosting of curated study packs (<code>.mayinab</code>) in the <em>Explore</em> tab, accessed directly or via the secure <code>/api/pack-proxy</code> (which sends no cookies or account identifiers to GitHub).</td>
+              <td>Only an anonymous technical request to download the requested <code>.mayinab</code> file or <code>catalog.json</code>.</td>
+            </tr>
+          </tbody>
+        </table>
 
-        <h2>10. Contact &amp; DPO</h2>
-        <p>For questions, privacy requests, or complaints:</p>
-        <p><strong>Support &amp; Privacy:</strong> <a href="mailto:suporte@mayinab.com">suporte@mayinab.com</a><br>
-        <strong>Author:</strong> <a href="mailto:i@cth.jp">i@cth.jp</a> · <a href="https://cth.jp/" target="_blank" rel="noopener noreferrer">https://cth.jp/</a></p>
-        <p>If needed, residents in Brazil may also contact the <strong>Autoridade Nacional de Proteção de Dados (ANPD)</strong> at <a href="https://www.gov.br/anpd" target="_blank" rel="noopener noreferrer">www.gov.br/anpd</a>.</p>
+        <h2>6. Information Security (Art. 46 of the LGPD)</h2>
+        <p>We adopt rigorous, code-audited technical and cryptographic measures to protect your data:</p>
+        <ol>
+          <li><strong>Sessions Encrypted with AES-256-GCM:</strong> The Mayinab Cloud session cookie (<code>mayinab_cloud_sess</code>) is encrypted with a SHA-256 derived key and authenticated <strong>AES-256-GCM</strong> encryption using a random 12-byte initialization vector (IV) per session, protected by the <code>HttpOnly</code>, <code>SameSite=Lax</code>, and <code>Secure</code> (HTTPS) flags;</li>
+          <li><strong>Strict Per-User Isolation and Key Sanitization:</strong> Every object stored in Cloudflare R2 is isolated under the namespace <code>u/&lt;userId&gt;/&lt;syncKey&gt;</code> after strict validation against path traversal (<code>sanitizeSyncKey</code>);</li>
+          <li><strong>Script Execution and CSRF Prevention:</strong> All mutating API routes enforce strict <em>Same-Origin</em> verification and an anti-CSRF header (<code>X-Requested-With: Mayinab-Web</code>). Files uploaded to cloud storage receive <code>Content-Security-Policy: default-src 'none'; sandbox</code> and <code>X-Content-Type-Options: nosniff</code> headers, blocking active content types (<code>.html</code>, <code>.svg</code>, <code>.js</code>);</li>
+          <li><strong>Encryption in Transit and at Rest:</strong> All communications with Mayinab Cloud occur exclusively over <strong>HTTPS/TLS</strong>, and data stored in Cloudflare D1 and R2 is protected by Cloudflare's standard encryption at rest;</li>
+          <li><strong>Local Protection Against Malicious Archives:</strong> The <code>.mayinab</code> and <code>.apkg</code> package importer enforces strict security bounds (<code>ArchiveLimits</code>) against zip bombs and path traversal.</li>
+        </ol>
 
-        <h2>11. App Store Compliance</h2>
+        <h2>7. Data Retention, Deletion, and Recycle Bin Lifecycle</h2>
+        <p>7.1. <strong>While Your Account Remains Active:</strong> Your data synchronized in Mayinab Cloud remains stored as long as You keep your account active, subject to the quota limits and inactivity rules set forth in the <a href="terms.html">Terms of Service</a>.</p>
+        <p>7.2. <strong>30-Day Recycle Bin and Orphaned Media Pruning:</strong></p>
         <ul>
-          <li><strong>Google Play:</strong> this policy and our Data Safety declaration accurately reflect that Mayinab is offline-first, account-free, and telemetry-free.</li>
-          <li><strong>Microsoft Store:</strong> compliant with Microsoft Store privacy requirements for offline desktop software.</li>
-          <li><strong>Apple App Store:</strong> compliant with Section 5.1 (Privacy) and App Tracking Transparency: we never track users across apps or websites.</li>
+          <li>Notes, topics, and subjects moved to the <strong>Recycle Bin</strong> inside the application remain available for restoration for <strong>30 (thirty) days</strong>, after which they are automatically purged;</li>
+          <li>When permanently deleting a note or running the <strong>"Optimize Storage"</strong> (<code>optimizeStorage</code>) function, media files not referenced by any other active note are permanently removed from both local storage and your Cloudflare R2 bucket.</li>
         </ul>
+        <p>7.3. <strong>Immediate Self-Service Wipe ("Clear All Data"):</strong><br>
+        You can instantaneously erase all synchronized content without waiting for human support: by going to <strong>Settings → Clear All Data</strong> while signed in to your Mayinab Cloud account, the application wipes your local database, propagates deletion records (<em>tombstones</em>), and removes your remote media files from Cloudflare R2.</p>
+
+        <h2>8. Your Rights as a Data Subject (Art. 18 of the LGPD)</h2>
+        <p>In compliance with Art. 18 of the LGPD, You hold the following rights regarding your personal data, many of which <strong>are already automated directly within the Mayinab interface</strong>:</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Right under LGPD (Art. 18)</th>
+              <th>How to Exercise in Mayinab (Immediate Self-Service or via DPO)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>I and II — Confirmation and Access to Data</strong></td>
+              <td>You can view all your notes locally in the app and inspect your authenticated Google account details, plan, and byte usage directly under <strong>Settings → Data &amp; Backup → Mayinab Cloud</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>III — Correction of Data</strong></td>
+              <td>You can freely edit any note, subject, or local profile in the app. Your Mayinab Cloud name, email, and profile picture are automatically updated from your Google profile upon each new sign-in.</td>
+            </tr>
+            <tr>
+              <td><strong>V — Data Portability</strong></td>
+              <td><strong>Available instantaneously in-app:</strong> You can export your subjects and topics at any time in open, structured formats (<strong><code>.mayinab</code> (JSON + media)</strong>, <strong>Obsidian-compatible Markdown (<code>.md</code>/<code>.zip</code>)</strong>, and <strong>PDF</strong>).</td>
+            </tr>
+            <tr>
+              <td><strong>IV and VI — Anonymization, Blocking, or Deletion</strong></td>
+              <td>You can erase all content from your local and cloud vault via the <strong>"Clear All Data"</strong> button in Settings. To also request permanent deletion of your account record row in the Cloudflare D1 <code>users</code> table, simply email our Privacy/DPO channel.</td>
+            </tr>
+            <tr>
+              <td><strong>VIII and IX — Information and Revocation of Consent / Session</strong></td>
+              <td>When You click <strong>"Sign Out"</strong> in Mayinab Cloud, the server immediately increments the <code>session_version</code> counter in the D1 database, instantaneously invalidating the encrypted session cookie, and offers the option to wipe all local data on the device. You can also revoke Mayinab's access directly in your Google Account (<em>myaccount.google.com/permissions</em>).</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>8.1. <strong>DPO Channel Response Timeframe:</strong> For requests sent to the Data Protection Officer (DPO) email indicated in Section 1.2 (such as permanent deletion of your registration row in the <code>users</code> table or additional reports under Art. 19 of the LGPD), we will respond in simplified format immediately or by means of a clear and complete declaration within the statutory timeframe of up to <strong>15 (fifteen) days</strong> from the request, subject to verification of ownership of the account email address.</p>
+
+        <h2>9. Cookies and Browser Storage Technologies (Mayinab Web)</h2>
+        <p>In the Web version (PWA), Mayinab <strong>does not use advertising tracking cookies, remarketing pixels, or invasive behavioral profiling tools</strong>. We use exclusively technologies strictly necessary for the technical operation of the application:</p>
+        <ol>
+          <li><strong><code>IndexedDB</code> and Service Worker Cache (PWA):</strong> Strictly necessary to store your WebAssembly SQLite database (<code>sqlite3.wasm</code>), your local media files, and enable offline operation of the application;</li>
+          <li><strong>Web <code>localStorage</code> / <code>SharedPreferences</code>:</strong> Strictly necessary to store per-device synchronization watermarks (<code>lastSyncMs</code>, technical device sync ID, and local UI preferences);</li>
+          <li><strong>Cookie <code>mayinab_cloud_sess</code> (<code>HttpOnly</code>, <code>Secure</code>, <code>SameSite=Lax</code>, <code>Path=/api</code>):</strong> Strictly necessary and issued <strong>only</strong> when You sign in to Mayinab Cloud, with a maximum validity of 30 days, to authenticate synchronization API calls without exposing credentials to third-party JavaScript.</li>
+        </ol>
+
+        <h2>10. Additional Provisions for International Users (GDPR and CCPA/CPRA)</h2>
+        <p>Although Mayinab is operated from Brazil and primarily governed by the <strong>LGPD (Law No. 13,709/2018)</strong>, our <em>Privacy-First</em> architecture also complies with international data protection standards for users residing abroad:</p>
+        <ol>
+          <li><strong>European Economic Area (EEA), United Kingdom, and Switzerland (GDPR / UK GDPR):</strong>
+            <ul>
+              <li>The legal bases described in Section 3 correspond directly to <strong>Art. 6(1)(b)</strong> (performance of a contract), <strong>Art. 6(1)(c)</strong> (legal obligation), <strong>Art. 6(1)(f)</strong> (legitimate security interest), and <strong>Art. 6(1)(a)</strong> (consent) of the General Data Protection Regulation (GDPR).</li>
+              <li>Your rights of access, rectification, erasure (<em>Right to Erasure</em>), restriction, and portability (Arts. 15 to 20 of the GDPR) may be exercised directly through the in-app tools or via the contact email listed in Section 1.2.</li>
+              <li>By using Mayinab Cloud, the User consents to and acknowledges the necessary transfer of their data to the global edge infrastructure of <strong>Cloudflare, Inc.</strong> and to Brazil, safeguarded by our sub-processors' <em>Standard Contractual Clauses (SCCs)</em> and the contractual performance derogation (Art. 49(1)(b) of the GDPR).</li>
+            </ul>
+          </li>
+          <li><strong>United States of America / California (CCPA / CPRA):</strong>
+            <ul>
+              <li><strong>Do Not Sell or Share My Personal Information:</strong> Mayinab <strong>does not sell</strong> or <strong>share</strong> personal data for cross-context behavioral advertising, nor does it use sensitive personal information to infer characteristics about consumers.</li>
+            </ul>
+          </li>
+          <li><strong>International Minimum Age (COPPA / GDPR-K):</strong> Online accounts in Mayinab Cloud are not directed to children under 13 (thirteen) years of age (or under 16 years of age in the European Union without verifiable parental consent).</li>
+        </ol>
+
+        <h2>11. Updates to This Privacy Policy</h2>
+        <p>This Privacy Policy may be updated periodically to reflect new Mayinab features or regulatory changes from the Brazilian National Data Protection Authority (ANPD) and international standards. Whenever a material change occurs, we will update the date at the top of this document and notify users through the application.</p>
+
       </div>
     </div>
   </div>
@@ -323,9 +537,9 @@
   </div>
 
   <script src="../js/lang.js?v=2"
-    data-meta-en-title="Privacy Policy – Mayinab"
-    data-meta-en-desc="Mayinab Privacy Policy. 100% free, offline-first SQLite study app with no accounts, no ads, and no trackers."
-    data-meta-pt-title="Política de Privacidade – Mayinab"
-    data-meta-pt-desc="Política de Privacidade do Mayinab. App de estudos 100% gratuito, offline-first em SQLite, sem contas, sem anúncios e sem rastreadores."></script>
+    data-meta-en-title="Privacy and Data Protection Policy (LGPD) – Mayinab"
+    data-meta-en-desc="Mayinab Privacy and Data Protection Policy (LGPD). Privacy-First study app with local SQLite, Mayinab Cloud synchronization, and BYOK AI."
+    data-meta-pt-title="Política de Privacidade e Proteção de Dados (LGPD) – Mayinab"
+    data-meta-pt-desc="Política de Privacidade e Proteção de Dados (LGPD) do aplicativo Mayinab e do serviço Mayinab Cloud. Arquitetura Privacy-First, SQLite local, sincronização em nuvem e IA BYOK."></script>
 </body>
 </html>
