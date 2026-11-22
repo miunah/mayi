@@ -80,7 +80,7 @@
           "7 chat-style note types (Markdown + LaTeX, Flashcard, Image, Video, Audio, File, Checklist)",
           "FSRS-5 spaced repetition with automatic SM-2 migration, Image Occlusion, and Cloze deletions",
           "BYOK AI Study Assistant with 22 tools, local Ollama support, and AI Prompt Bridge",
-          "Mayinab Cloud auto-sync with Smart Merge, on-demand media hydration, and 500 MB free storage",
+          "Mayinab Cloud auto-sync with AES-256 encryption for all uploaded notes and media, Smart Merge, on-demand media hydration, and 500 MB free storage",
           "Optional Mayinab Cloud Basic (5 GB) and Pro (50 GB) storage plans",
           "Scribble Engine with 12 drawing tools, stylus pressure, and 5 paper patterns",
           "Curated Explore Content Packs (.mayinab), Anki .apkg/CSV import, and Markdown/PDF export",
@@ -132,7 +132,7 @@
             "name": "Is my data private? What happens to my AI API key?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Everything runs locally in SQLite with zero ads and no data selling. If you use Mayinab Cloud, your notes are synced passively on Cloudflare D1 and R2 without ever being read manually or used to train AI. In BYOK mode, your API key is stored in your device's native encrypted storage and never sent to Mayinab Cloud or included in backups."
+              "text": "Everything runs locally in SQLite with zero ads and no data selling. If you use Mayinab Cloud, everything you upload — notes, flashcards, images, videos, audio, and files — is encrypted with AES-256 on Cloudflare D1 and R2 without ever being read manually or used to train AI. In BYOK mode, your API key is stored in your device's native encrypted storage and never sent to Mayinab Cloud or included in backups."
             }
           },
           {
@@ -250,6 +250,7 @@
             <div class="trust-item" role="listitem"><span class="trust-check" aria-hidden="true">✓</span><span data-i18n="hero.trust2">No Account Needed</span></div>
             <div class="trust-item" role="listitem"><span class="trust-check" aria-hidden="true">✓</span><span data-i18n="hero.trust3">Offline SQLite</span></div>
             <div class="trust-item" role="listitem"><span class="trust-check" aria-hidden="true">✓</span><span data-i18n="hero.trust4">Zero Ads &amp; Trackers</span></div>
+            <div class="trust-item" role="listitem"><span class="trust-check" aria-hidden="true">✓</span><span data-i18n="hero.trust5">AES-256 Encrypted Cloud</span></div>
           </div>
         </div>
 
@@ -444,7 +445,7 @@
               <div class="bento-icon green"><svg class="lucide lucide-refresh-cw" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg></div>
               <span class="bento-tag" data-i18n="bento.sync.tag">Mayinab Cloud · 500 MB Free + Basic 5 GB &amp; Pro 50 GB</span>
               <h3 data-i18n="bento.sync.title">Sync all your devices with Mayinab Cloud, or study 100% offline</h3>
-              <p data-i18n="bento.sync.desc">Use Mayinab completely offline without an account, or activate Mayinab Cloud for automatic incremental sync across devices.<br><br>Start with 500 MB free forever, and upgrade only if your media vault needs more space.</p>
+              <p data-i18n="bento.sync.desc">Use Mayinab completely offline without an account, or activate Mayinab Cloud for automatic incremental sync across devices.<br><br>Everything you upload — notes, flashcards, images, videos, audio, and files — is encrypted with AES-256. Start with 500 MB free forever, and upgrade only if your media vault needs more space.</p>
             </div>
             <div class="sync-methods-grid">
               <div class="sync-method-box">
@@ -457,7 +458,7 @@
               </div>
               <div class="sync-method-box">
                 <strong><svg class="lucide lucide-zap" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg> <span data-i18n="bento.sync.m3.title">On-Demand Media &amp; SHA-256 Deduplication</span></strong>
-                <span data-i18n="bento.sync.m3.desc">Media files are content-addressed by SHA-256 hash and streamed on demand on Web or large vaults to save local storage.</span>
+                <span data-i18n="bento.sync.m3.desc">Images, videos, audio, and files are AES-256 encrypted, content-addressed by SHA-256 hash, and streamed on demand on Web or large vaults.</span>
               </div>
               <div class="sync-method-box">
                 <strong><svg class="lucide lucide-package" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></svg> <span data-i18n="bento.sync.m4.title">Portable .mayinab, Markdown &amp; PDF Export</span></strong>
@@ -590,7 +591,7 @@
               <h3 class="capability-group-title" data-i18n="cap.g4.title">Mayinab Cloud, Exports &amp; Packs</h3>
             </div>
             <ul class="capability-list">
-              <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="cap.g4.1">Mayinab Cloud auto-sync with 500 MB free (up to 100 MB per file)</span></li>
+              <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="cap.g4.1">Mayinab Cloud auto-sync with AES-256 encryption &amp; 500 MB free (up to 100 MB/file)</span></li>
               <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="cap.g4.2">Optional Basic (5 GB, 250 MB/file) &amp; Pro (50 GB, 500 MB/file) plans</span></li>
               <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="cap.g4.3">Incremental delta sync + On-Demand Media Hydration (SHA-256)</span></li>
               <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="cap.g4.4">Smart Merge (Last-Write-Wins by updated_at + Sync Tombstones)</span></li>
@@ -835,6 +836,7 @@
             <ul class="promises-list">
               <li data-i18n="about.promise1">100% of offline study features free + 500 MB free on Mayinab Cloud</li>
               <li data-i18n="about.promise2">Zero ads, zero data selling, and no mandatory account</li>
+              <li data-i18n="about.promise4">Everything uploaded (notes, images, videos, audio &amp; files) is AES-256 encrypted</li>
               <li data-i18n="about.promise3">Open exports (.mayinab, Markdown &amp; PDF) so your data is always yours</li>
             </ul>
 
@@ -905,7 +907,7 @@
             <div class="faq-answer">
               <div class="faq-answer-inner">
                 <div class="faq-answer-body" data-i18n="faq.a3">
-                  Yes! In offline mode, 100% of your data stays locally on your device in SQLite. If you sign in to Mayinab Cloud, Mayinab acts strictly as a passive storage operator on Cloudflare D1 and R2 (with AES-256-GCM encrypted sessions), never reading your notes manually, displaying ads, selling data, or training AI models on your content.<br><br>In BYOK AI mode, your API key is stored exclusively in your device’s native encrypted vault (flutter_secure_storage) and requests go straight from your device to your chosen AI provider (or stay 100% local with Ollama), never passing through Mayinab servers or backups.
+                  Yes! In offline mode, 100% of your data stays locally on your device in SQLite. If you sign in to Mayinab Cloud, everything you upload — notes, flashcards, images, videos, audio, and files — is encrypted with AES-256 on Cloudflare D1 and R2 (alongside AES-256-GCM encrypted sessions). Mayinab acts strictly as a passive storage operator, never reading your notes manually, displaying ads, selling data, or training AI models on your content.<br><br>In BYOK AI mode, your API key is stored exclusively in your device’s native encrypted vault (flutter_secure_storage) and requests go straight from your device to your chosen AI provider (or stay 100% local with Ollama), never passing through Mayinab servers or backups.
                 </div>
               </div>
             </div>

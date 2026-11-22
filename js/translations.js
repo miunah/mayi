@@ -34,6 +34,7 @@ const translations = {
     'hero.trust2': 'No Account Needed',
     'hero.trust3': 'Offline SQLite',
     'hero.trust4': 'Zero Ads & Trackers',
+    'hero.trust5': 'AES-256 Encrypted Cloud',
     'hero.stageCaption': 'Real app screens! Switch themes or click any screen to zoom in (☆▽☆)',
     'hero.themeLight': 'Light',
     'hero.themeDark': 'Dark',
@@ -135,13 +136,13 @@ const translations = {
 
     'bento.sync.tag': 'Mayinab Cloud · 500 MB Free + Basic 5 GB & Pro 50 GB',
     'bento.sync.title': 'Sync all your devices with Mayinab Cloud, or study 100% offline',
-    'bento.sync.desc': 'Use Mayinab completely offline without an account, or activate Mayinab Cloud for automatic incremental sync across devices.\n\nStart with 500 MB free forever, and upgrade only if your media vault needs more space.',
+    'bento.sync.desc': 'Use Mayinab completely offline without an account, or activate Mayinab Cloud for automatic incremental sync across devices.\n\nEverything you upload — notes, flashcards, images, videos, audio, and files — is encrypted with AES-256. Start with 500 MB free forever, and upgrade only if your media vault needs more space.',
     'bento.sync.m1.title': 'Mayinab Cloud Auto-Sync (500 MB Free)',
     'bento.sync.m1.desc': 'Sign in with Google for real-time incremental sync across devices.\n\nIncludes 500 MB free (up to 100 MB/file), plus Basic (5 GB) and Pro (50 GB) plans.',
     'bento.sync.m2.title': 'Smart Merge & Sync Tombstones',
     'bento.sync.m2.desc': 'Automatic conflict resolution via Last-Write-Wins (updated_at) and deletion tombstones so removed items never resurrect across devices.',
     'bento.sync.m3.title': 'On-Demand Media & SHA-256 Deduplication',
-    'bento.sync.m3.desc': 'Media files are content-addressed by SHA-256 hash and streamed on demand on Web or large vaults to save local storage.',
+    'bento.sync.m3.desc': 'Images, videos, audio, and files are AES-256 encrypted, content-addressed by SHA-256 hash, and streamed on demand on Web or large vaults.',
     'bento.sync.m4.title': 'Portable .mayinab, Markdown & PDF Export',
     'bento.sync.m4.desc': 'Export individual subjects and topics as .mayinab packages, Obsidian-compatible Markdown, or PDF anytime.\n\nYour notes are never trapped.',
 
@@ -202,7 +203,7 @@ const translations = {
     'cap.g3.7': 'Attach text files, OCR images, or scanned docs; keys stay off backups',
 
     'cap.g4.title': 'Mayinab Cloud, Exports & Packs',
-    'cap.g4.1': 'Mayinab Cloud auto-sync with 500 MB free (up to 100 MB per file)',
+    'cap.g4.1': 'Mayinab Cloud auto-sync with AES-256 encryption & 500 MB free (up to 100 MB/file)',
     'cap.g4.2': 'Optional Basic (5 GB, 250 MB/file) & Pro (50 GB, 500 MB/file) plans',
     'cap.g4.3': 'Incremental delta sync + On-Demand Media Hydration (SHA-256)',
     'cap.g4.4': 'Smart Merge (Last-Write-Wins by updated_at + Sync Tombstones)',
@@ -283,6 +284,7 @@ const translations = {
     'about.promise1': '100% of offline study features free + 500 MB free on Mayinab Cloud',
     'about.promise2': 'Zero ads, zero data selling, and no mandatory account',
     'about.promise3': 'Open exports (.mayinab, Markdown & PDF) so your data is always yours',
+    'about.promise4': 'Everything uploaded (notes, images, videos, audio & files) is AES-256 encrypted',
     'about.visitAuthors': 'Visit the author at cth.jp →',
 
     // FAQ
@@ -295,7 +297,7 @@ const translations = {
     'faq.q2': 'How do I sync between my phone and computer?',
     'faq.a2': 'Sign in with your Google account to activate Mayinab Cloud (500 MB free, with optional 5 GB Basic and 50 GB Pro plans). It synchronizes your study state incrementally in real time using Smart Merge (Last-Write-Wins + Tombstones so deleted items stay deleted) and loads heavy media on demand.\n\nYou can also export and import individual subjects anytime as portable .mayinab packages.',
     'faq.q3': 'Is my data private? What happens to my AI API key?',
-    'faq.a3': 'Yes! In offline mode, 100% of your data stays locally on your device in SQLite. If you sign in to Mayinab Cloud, Mayinab acts strictly as a passive storage operator on Cloudflare D1 and R2 (with AES-256-GCM encrypted sessions), never reading your notes manually, displaying ads, selling data, or training AI models on your content.\n\nIn BYOK AI mode, your API key is stored exclusively in your device’s native encrypted vault (flutter_secure_storage) and requests go straight from your device to your chosen AI provider (or stay 100% local with Ollama), never passing through Mayinab servers or backups.',
+    'faq.a3': 'Yes! In offline mode, 100% of your data stays locally on your device in SQLite. If you sign in to Mayinab Cloud, everything you upload — notes, flashcards, images, videos, audio, and files — is encrypted with AES-256 on Cloudflare D1 and R2 (alongside AES-256-GCM encrypted sessions). Mayinab acts strictly as a passive storage operator, never reading your notes manually, displaying ads, selling data, or training AI models on your content.\n\nIn BYOK AI mode, your API key is stored exclusively in your device’s native encrypted vault (flutter_secure_storage) and requests go straight from your device to your chosen AI provider (or stay 100% local with Ollama), never passing through Mayinab servers or backups.',
     'faq.q4': 'What is FSRS-5 and can I import my Anki decks?',
     'faq.a4': 'FSRS-5 (Free Spaced Repetition Scheduler v5) is the state-of-the-art memory scheduling algorithm that adapts to your exact retention target (70%–97%) with fewer unnecessary reviews than SM-2.\n\nYou can import Anki .apkg packages and CSV/TSV decks (including YouTube URLs), and any legacy SM-2 cards migrate automatically to FSRS-5.',
     'faq.q5': 'Do I need to pay for the AI Study Assistant?',
@@ -358,6 +360,7 @@ const translations = {
     'hero.trust2': 'Sem Criar Conta',
     'hero.trust3': 'Offline em SQLite',
     'hero.trust4': 'Zero Anúncios ou Rastreadores',
+    'hero.trust5': 'Criptografia AES-256',
     'hero.stageCaption': 'Telinhas reais do app! Troque o tema ou clique em qualquer imagem para ampliar (☆▽☆)',
     'hero.themeLight': 'Claro',
     'hero.themeDark': 'Escuro',
@@ -459,13 +462,13 @@ const translations = {
 
     'bento.sync.tag': 'Mayinab Cloud · 500 MB Grátis + Basic 5 GB e Pro 50 GB',
     'bento.sync.title': 'Sincronize seus aparelhos com o Mayinab Cloud ou estude 100% offline',
-    'bento.sync.desc': 'Use o Mayinab 100% offline sem criar conta ou ative o Mayinab Cloud para sincronização incremental automática entre dispositivos.\n\nComece com 500 MB gratuitos e só faça upgrade se seu cofre de mídias precisar de mais espaço.',
+    'bento.sync.desc': 'Use o Mayinab 100% offline sem criar conta ou ative o Mayinab Cloud para sincronização incremental automática entre dispositivos.\n\nTudo o que é enviado — notas, flashcards, imagens, vídeos, áudios e arquivos — é criptografado com AES-256. Comece com 500 MB gratuitos e só faça upgrade se seu cofre precisar de mais espaço.',
     'bento.sync.m1.title': 'Mayinab Cloud Auto-Sync (500 MB Grátis)',
     'bento.sync.m1.desc': 'Entre com sua conta Google para sincronização incremental automática entre aparelhos.\n\nInclui 500 MB grátis (até 100 MB/arquivo) e planos Basic (5 GB) e Pro (50 GB).',
     'bento.sync.m2.title': 'Smart Merge e Tombstones de Exclusão',
     'bento.sync.m2.desc': 'Resolução automática de conflitos por Last-Write-Wins (updated_at) e registros de exclusão para que itens apagados não voltem.',
     'bento.sync.m3.title': 'Mídia Sob Demanda e Deduplicação SHA-256',
-    'bento.sync.m3.desc': 'Arquivos de mídia são endereçados por hash SHA-256 e carregados sob demanda na Web ou em cofres grandes para economizar espaço local.',
+    'bento.sync.m3.desc': 'Imagens, vídeos, áudios e arquivos são criptografados com AES-256, endereçados por hash SHA-256 e carregados sob demanda na Web ou em cofres grandes.',
     'bento.sync.m4.title': 'Exportação .mayinab, Markdown e PDF',
     'bento.sync.m4.desc': 'Exporte matérias e tópicos nos formatos .mayinab, Markdown compatível com Obsidian ou PDF quando quiser.\n\nSeus estudos nunca ficam presos.',
 
@@ -526,7 +529,7 @@ const translations = {
     'cap.g3.7': 'Anexe textos, imagens via OCR ou documentos; chave fora dos backups',
 
     'cap.g4.title': 'Mayinab Cloud, Exportação e Pacotes',
-    'cap.g4.1': 'Auto-Sync no Mayinab Cloud com 500 MB grátis (até 100 MB por arquivo)',
+    'cap.g4.1': 'Auto-Sync no Mayinab Cloud com criptografia AES-256 e 500 MB grátis (até 100 MB/arq.)',
     'cap.g4.2': 'Planos opcionais Basic (5 GB, 250 MB/arq.) e Pro (50 GB, 500 MB/arq.)',
     'cap.g4.3': 'Sincronização incremental de deltas + Mídia Sob Demanda (SHA-256)',
     'cap.g4.4': 'Smart Merge (Last-Write-Wins por updated_at + Tombstones)',
@@ -607,6 +610,7 @@ const translations = {
     'about.promise1': '100% dos recursos offline grátis + 500 MB grátis no Mayinab Cloud',
     'about.promise2': 'Zero anúncios, sem venda de dados e sem conta obrigatória',
     'about.promise3': 'Exportação aberta (.mayinab, Markdown e PDF) para seus dados serem sempre seus',
+    'about.promise4': 'Tudo o que é enviado (notas, imagens, vídeos, áudios e arquivos) é criptografado com AES-256',
     'about.visitAuthors': 'Conheça a autora em cth.jp →',
 
     // FAQ
@@ -619,7 +623,7 @@ const translations = {
     'faq.q2': 'Como sincronizo meus estudos entre celular e computador?',
     'faq.a2': 'Basta entrar com sua conta Google para ativar o Mayinab Cloud (500 MB grátis, com planos opcionais Basic de 5 GB e Pro de 50 GB). Ele sincroniza suas notas incrementalmente em tempo real usando Smart Merge (Last-Write-Wins + Tombstones para que itens excluídos não voltem) e carrega mídias sob demanda.\n\nVocê também pode exportar e importar matérias individuais quando quiser como pacotes .mayinab.',
     'faq.q3': 'Meus dados são privados? O que acontece com minha chave de IA?',
-    'faq.a3': 'Sim! No uso offline, 100% dos seus dados ficam exclusivamente no SQLite local do seu aparelho. Se você entrar no Mayinab Cloud, o Mayinab atua apenas como operador passivo de armazenamento (Cloudflare D1 e R2 com sessões criptografadas em AES-256-GCM), sem jamais ler manualmente suas notas, exibir anúncios, vender dados ou treinar modelos de IA com seu material.\n\nNo Assistente de IA (BYOK), sua chave de API fica guardada exclusivamente no cofre criptografado nativo do seu sistema (flutter_secure_storage) e as chamadas vão direto do seu aparelho para o provedor escolhido (ou ficam 100% locais com Ollama), sem passar pelos servidores do Mayinab nem entrar em backups.',
+    'faq.a3': 'Sim! No uso offline, 100% dos seus dados ficam exclusivamente no SQLite local do seu aparelho. Se você entrar no Mayinab Cloud, tudo o que é enviado — notas, flashcards, imagens, vídeos, áudios e arquivos — é criptografado com AES-256 no Cloudflare D1 e R2 (além de sessões criptografadas em AES-256-GCM). O Mayinab atua apenas como operador passivo de armazenamento, sem jamais ler manualmente suas notas, exibir anúncios, vender dados ou treinar modelos de IA com seu material.\n\nNo Assistente de IA (BYOK), sua chave de API fica guardada exclusivamente no cofre criptografado nativo do seu sistema (flutter_secure_storage) e as chamadas vão direto do seu aparelho para o provedor escolhido (ou ficam 100% locais com Ollama), sem passar pelos servidores do Mayinab nem entrar em backups.',
     'faq.q4': 'O que é FSRS-5 e posso importar meus baralhos do Anki?',
     'faq.a4': 'O FSRS-5 (Free Spaced Repetition Scheduler v5) é o algoritmo de repetição espaçada mais avançado disponível, ajustando revisões para sua retenção desejada (70%–97%) com menos revisões repetitivas que o SM-2.\n\nVocê pode importar pacotes .apkg e decks CSV/TSV do Anki (inclusive links do YouTube) e cards SM-2 antigos migram automaticamente para FSRS-5.',
     'faq.q5': 'Preciso pagar pelo Assistente de IA?',
