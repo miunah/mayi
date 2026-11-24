@@ -40,7 +40,7 @@
     <div class="legal-hero">
       <div class="container">
         <h1><svg class="lucide lucide-lock" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Política de Privacidade e Proteção de Dados (LGPD) — Mayinab</h1>
-        <p class="updated"><strong>Última atualização:</strong> 21 de novembro de 2026 · <strong>Versão do Documento:</strong> 1.0</p>
+        <p class="updated"><strong>Última atualização:</strong> 24 de novembro de 2026 · <strong>Versão do Documento:</strong> 1.1</p>
       </div>
     </div>
     <div class="container">
@@ -119,7 +119,7 @@
             </tr>
             <tr>
               <td><strong>Assinatura e Faturamento</strong></td>
-              <td>Plano atual (<code>tier</code>: <code>free</code>, <code>basic</code> ou <code>pro</code>), status (<code>active</code>, <code>past_due</code>, <code>canceled</code>, <code>expired</code>), limites de cota, data de expiração (<code>expires_at</code>), identificador do cliente e da transação na Dodo Payments (<code>customer_id</code>, <code>payment_id</code>), valor em centavos e moeda.</td>
+              <td>Plano atual (<code>tier</code>: <code>free</code>, <code>basic</code> ou <code>pro</code>), status (<code>active</code>, <code>past_due</code>, <code>canceled</code>, <code>expired</code>), limites de cota, data de expiração (<code>expires_at</code>), identificador do cliente e da transação na Creem (<code>customer_id</code>, <code>payment_id</code>), valor em centavos e moeda.</td>
               <td>Tabelas <code>subscriptions</code> e <code>payments</code> no Cloudflare D1</td>
               <td>Liberar automaticamente a cota contratada (5 GB ou 50 GB) via webhook seguro e permitir acesso ao Portal do Cliente.</td>
             </tr>
@@ -127,7 +127,7 @@
         </table>
 
         <div class="highlight highlight-caution">
-          <strong>O Mayinab NÃO coleta nem armazena dados de cartão de crédito, código CVV, chave PIX ou dados bancários.</strong> Todo o fluxo de pagamento ocorre diretamente no ambiente seguro e certificado da <strong>Dodo Payments</strong>.
+          <strong>O Mayinab NÃO coleta nem armazena dados de cartão de crédito, código CVV, chave PIX ou dados bancários.</strong> Todo o fluxo de pagamento ocorre diretamente no ambiente seguro e certificado da <strong>Creem</strong> (<code>creem.io</code>).
         </div>
 
         <h3>2.3. Permissões do Dispositivo (Mobile e Desktop)</h3>
@@ -182,8 +182,8 @@
               <td>Token de autorização OAuth 2.0 no momento do login; requisição padrão do navegador ao exibir vídeos do YouTube inseridos pelo Usuário.</td>
             </tr>
             <tr>
-              <td><strong>Dodo Payments</strong></td>
-              <td><em>Merchant of Record</em> global para checkout e gestão de assinaturas dos planos Basic e Pro (PIX, BRL e Cartões).</td>
+              <td><strong>Creem (creem.io)</strong></td>
+              <td><em>Merchant of Record</em> global para checkout e gestão de assinaturas dos planos Basic e Pro (cartões, Apple Pay, Google Pay e meios locais suportados).</td>
               <td>Seu <code>email</code>, <code>name</code>, <code>user_id</code> interno e plano selecionado (<code>tier</code>) no momento em que Você inicia o checkout de um plano pago.</td>
             </tr>
             <tr>
@@ -286,7 +286,7 @@
     <div class="legal-hero">
       <div class="container">
         <h1><svg class="lucide lucide-lock" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Privacy and Data Protection Policy (LGPD) — Mayinab</h1>
-        <p class="updated"><strong>Last updated:</strong> November 21, 2026 · <strong>Document Version:</strong> 1.0</p>
+        <p class="updated"><strong>Last updated:</strong> November 24, 2026 · <strong>Document Version:</strong> 1.1</p>
       </div>
     </div>
     <div class="container">
@@ -365,7 +365,7 @@
             </tr>
             <tr>
               <td><strong>Subscription and Billing</strong></td>
-              <td>Current plan (<code>tier</code>: <code>free</code>, <code>basic</code>, or <code>pro</code>), status (<code>active</code>, <code>past_due</code>, <code>canceled</code>, <code>expired</code>), quota limits, expiration date (<code>expires_at</code>), Dodo Payments customer and transaction identifiers (<code>customer_id</code>, <code>payment_id</code>), amount in cents, and currency.</td>
+              <td>Current plan (<code>tier</code>: <code>free</code>, <code>basic</code>, or <code>pro</code>), status (<code>active</code>, <code>past_due</code>, <code>canceled</code>, <code>expired</code>), quota limits, expiration date (<code>expires_at</code>), Creem customer and transaction identifiers (<code>customer_id</code>, <code>payment_id</code>), amount in cents, and currency.</td>
               <td><code>subscriptions</code> and <code>payments</code> tables in Cloudflare D1</td>
               <td>Automatically provision contracted quota (5 GB or 50 GB) via secure webhook and enable access to the Customer Portal.</td>
             </tr>
@@ -373,7 +373,7 @@
         </table>
 
         <div class="highlight highlight-caution">
-          <strong>Mayinab DOES NOT collect or store credit card numbers, CVV codes, PIX keys, or banking credentials.</strong> The entire payment flow takes place directly within the secure and certified environment of <strong>Dodo Payments</strong>.
+          <strong>Mayinab DOES NOT collect or store credit card numbers, CVV codes, PIX keys, or banking credentials.</strong> The entire payment flow takes place directly within the secure and certified environment of <strong>Creem</strong> (<code>creem.io</code>).
         </div>
 
         <h3>2.3. Device Permissions (Mobile and Desktop)</h3>
@@ -428,8 +428,8 @@
               <td>OAuth 2.0 authorization token at sign-in; standard browser request when displaying YouTube videos inserted by the User.</td>
             </tr>
             <tr>
-              <td><strong>Dodo Payments</strong></td>
-              <td>Global <em>Merchant of Record</em> for checkout and subscription management of Basic and Pro plans (PIX, BRL, and Cards).</td>
+              <td><strong>Creem (creem.io)</strong></td>
+              <td>Global <em>Merchant of Record</em> for checkout and subscription management of Basic and Pro plans (cards, Apple Pay, Google Pay, and supported local payment methods).</td>
               <td>Your <code>email</code>, <code>name</code>, internal <code>user_id</code>, and selected plan (<code>tier</code>) at the moment You initiate checkout for a paid plan.</td>
             </tr>
             <tr>

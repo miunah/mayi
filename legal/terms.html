@@ -39,7 +39,7 @@
     <div class="legal-hero">
       <div class="container">
         <h1><svg class="lucide lucide-clipboard-list" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg> Termos de Serviço e Condições de Uso — Mayinab</h1>
-        <p class="updated"><strong>Última atualização:</strong> 21 de novembro de 2026 · <strong>Versão do Documento:</strong> 1.0</p>
+        <p class="updated"><strong>Última atualização:</strong> 24 de novembro de 2026 · <strong>Versão do Documento:</strong> 1.1</p>
       </div>
     </div>
     <div class="container">
@@ -74,6 +74,7 @@
           <li>Realizar engenharia reversa, descompilar, desmontar ou tentar extrair códigos-fonte privados, segredos de sessão ou chaves criptográficas do backend do Mayinab Cloud (ressalvados componentes de código aberto regidos por suas respectivas licenças);</li>
           <li>Contornar, burlar ou tentar fraudar os limites de cota de armazenamento (<code>quota_bytes</code>, <code>max_file_bytes</code>), mecanismos de proteção CSRF (<code>X-Requested-With</code>), autenticação de sessão ou o proxy de pacotes (<code>/api/pack-proxy</code>);</li>
           <li>Utilizar o Mayinab Cloud para hospedar, distribuir ou armazenar malware, <em>zip bombs</em>, scripts maliciosos, material ilícito, conteúdo que viole direitos autorais de terceiros ou qualquer material proibido pela legislação brasileira;</li>
+          <li>Utilizar o Assistente de Inteligência Artificial (<strong>AI Study Buddy</strong>, seja em modo BYOK, modelos locais ou <em>AI Prompt Bridge</em>) para gerar, importar, armazenar ou sincronizar conteúdo proibido, ilegal, nocivo ou <strong>NSFW / sexualmente explícito</strong>, em violação à Política de Uso Aceitável de IA prevista na <strong>Cláusula 7.4</strong>;</li>
           <li>Compartilhar credenciais de sessão ou revender comercialmente o espaço de armazenamento de sua conta Mayinab Cloud.</li>
         </ul>
 
@@ -147,9 +148,9 @@
         <ul>
           <li>O Mayinab Cloud oferece os seguintes limites técnicos de armazenamento (sujeitos a atualização na página de planos do aplicativo):
             <ul>
-              <li><strong>Plano Free (Gratuito):</strong> até <strong>500 MB</strong> de armazenamento total e até <strong>100 MB</strong> por arquivo individual;</li>
-              <li><strong>Plano Basic:</strong> até <strong>5 GB</strong> de armazenamento total e até <strong>250 MB</strong> por arquivo individual;</li>
-              <li><strong>Plano Pro:</strong> até <strong>50 GB</strong> de armazenamento total e até <strong>500 MB</strong> por arquivo individual.</li>
+              <li><strong>Plano Free (Gratuito — US$ 0/mês):</strong> até <strong>500 MB</strong> de armazenamento total e até <strong>100 MB</strong> por arquivo individual;</li>
+              <li><strong>Plano Basic (US$ 2.99/mês):</strong> até <strong>5 GB</strong> de armazenamento total e até <strong>250 MB</strong> por arquivo individual;</li>
+              <li><strong>Plano Pro (US$ 4.99/mês):</strong> até <strong>50 GB</strong> de armazenamento total e até <strong>500 MB</strong> por arquivo individual.</li>
             </ul>
           </li>
           <li><strong>Comportamento Acima da Cota (<em>Over-Quota Protection</em>):</strong> Caso o Usuário atinja 100% da sua cota (ou caso sua assinatura paga expire/seja cancelada e seu uso atual supere os 500 MB do plano <em>Free</em>), <strong>os arquivos já salvos não são apagados imediatamente</strong>, mas o envio de novos arquivos de mídia é bloqueado (<code>HTTP 402 / 413</code>). Nesse estado, o sistema continua permitindo apenas a sincronização de arquivos leves de estado/deltas JSON (limitados a até 10 MB para o estado principal, 2 MB por delta e 15 MB cumulativos) para que o Usuário possa apagar notas, otimizar armazenamento e sincronizar exclusões.</li>
@@ -176,11 +177,27 @@
           <li><strong>O Usuário é integralmente responsável por revisar todas as respostas, resumos, flashcards e ações executadas pela IA.</strong> O Desenvolvedor não se responsabiliza por alterações indesejadas, sobrescritas de notas ou erros de conteúdo gerados por modelos de IA acionados pelo Usuário.</li>
         </ul>
 
-        <h2>8. Planos Pagos, Faturamento (Dodo Payments), Cancelamento e Reembolso</h2>
-        <p>8.1. <strong>Processamento via <em>Merchant of Record</em> (Dodo Payments):</strong></p>
+        <p>7.4. <strong>Política de Uso Aceitável de Conteúdo Gerado por IA (Conteúdo Proibido e NSFW):</strong></p>
         <ul>
-          <li>As assinaturas dos planos pagos do Mayinab Cloud (<strong>Basic</strong> e <strong>Pro</strong>) são comercializadas e processadas globalmente pela <strong>Dodo Payments</strong>, que atua como <em>Merchant of Record</em> (revendedor e processador oficial da transação), oferecendo pagamento em Reais (BRL) via <strong>PIX</strong>, cartões de crédito/débito, Apple Pay e Google Pay, além do recolhimento automático de tributos aplicáveis.</li>
-          <li>Ao assinar um plano pago, o Usuário também se sujeita aos termos de checkout e processamento da Dodo Payments.</li>
+          <li>O Assistente de Inteligência Artificial do Mayinab (<em>AI Study Buddy</em> — incluindo o modo BYOK, modelos locais como Ollama e o <em>AI Prompt Bridge</em>) destina-se <strong>exclusivamente a fins lícitos de estudo, aprendizado e organização acadêmica/pessoal</strong> (tais como elaboração de resumos, anotações e flashcards).</li>
+          <li><strong>Proibição de Conteúdo NSFW e Sexualmente Explícito:</strong> É estritamente proibido utilizar os recursos de IA do Mayinab para solicitar, gerar, importar, armazenar ou sincronizar no Mayinab Cloud qualquer conteúdo <strong>NSFW (<em>Not Safe For Work</em>)</strong>, pornográfico, sexualmente explícito, erótico, obsceno ou de natureza adulta.</li>
+          <li><strong>Tolerância Zero para Exploração de Menores (CSAM/CSAE):</strong> É terminantemente proibida a geração, armazenamento ou sincronização de qualquer conteúdo sexualizado, abusivo ou de exploração envolvendo menores de idade (real, fictício ou gerado por IA). Qualquer violação resultará em encerramento imediato e permanente da conta, além de comunicação às autoridades competentes nos termos da lei.</li>
+          <li><strong>Outros Conteúdos Proibidos Gerados por IA:</strong> É igualmente vedado utilizar os recursos de IA do Mayinab para gerar, importar, armazenar ou sincronizar conteúdo que contenha, promova ou facilite:
+            <ol>
+              <li>Violência extrema, crueldade gráfica (<em>gore</em>), terrorismo, extremismo violento, incentivo à automutilação ou ao suicídio;</li>
+              <li>Discurso de ódio, assédio, intimidação, discriminação ilícita, difamação ou geração de imagens íntimas não consensuais (<em>deepfakes</em>);</li>
+              <li>Atividades ilegais, fraudes, <em>phishing</em>, criação de malware ou exploração de vulnerabilidades, fabricação de armas/explosivos ou substâncias ilícitas;</li>
+              <li>Violação de direitos autorais, marcas, segredos comerciais ou privacidade de terceiros, bem como personificação fraudulenta.</li>
+            </ol>
+          </li>
+          <li><strong>Conformidade com Provedores de IA e Penalidades:</strong> Além desta Política de Uso Aceitável, o Usuário obriga-se a cumprir integralmente as políticas de uso aceitável e segurança de conteúdo do provedor de IA terceiro utilizado. O descumprimento desta Cláusula constitui violação grave destes Termos e sujeita o Usuário à suspensão imediata ou ao encerramento definitivo da conta no Mayinab Cloud, com exclusão dos dados infratores e sem direito a reembolso, nos termos da Cláusula 11.2.</li>
+        </ul>
+
+        <h2>8. Planos Pagos, Faturamento (Creem), Cancelamento e Reembolso</h2>
+        <p>8.1. <strong>Processamento via <em>Merchant of Record</em> (Creem):</strong></p>
+        <ul>
+          <li>As assinaturas dos planos pagos do Mayinab Cloud (<strong>Basic</strong> e <strong>Pro</strong>) são comercializadas e processadas globalmente pela <strong>Creem</strong> (<code>creem.io</code>), que atua como <em>Merchant of Record</em> (revendedora e processadora oficial da transação), oferecendo cartões de crédito/débito, Apple Pay, Google Pay e demais meios de pagamento locais suportados, além do recolhimento automático de tributos aplicáveis.</li>
+          <li>Ao assinar um plano pago, o Usuário também se sujeita aos termos de checkout e processamento da Creem.</li>
         </ul>
 
         <p>8.2. <strong>Ciclo de Cobrança e Renovação:</strong></p>
@@ -191,7 +208,7 @@
 
         <p>8.3. <strong>Cancelamento a Qualquer Momento:</strong></p>
         <ul>
-          <li>O Usuário pode cancelar a renovação automática de sua assinatura a qualquer momento diretamente pelo botão <strong>"Gerenciar Assinatura"</strong> no aplicativo (que abre o <em>Customer Portal</em> oficial da Dodo Payments) ou solicitando pelo e-mail de suporte.</li>
+          <li>O Usuário pode cancelar a renovação automática de sua assinatura a qualquer momento diretamente pelo botão <strong>"Gerenciar Assinatura"</strong> no aplicativo (que abre o <em>Customer Portal</em> oficial da Creem) ou solicitando pelo e-mail de suporte.</li>
           <li>O cancelamento interrompe cobranças futuras, mantendo o acesso à cota do plano contratado (<code>Basic</code> ou <code>Pro</code>) até o término do período já pago (<code>expires_at</code>).</li>
         </ul>
 
@@ -217,11 +234,11 @@
         <ul>
           <li><strong>Cloudflare, Inc.</strong> (Cloudflare Pages, banco de dados distribuído Cloudflare D1 e armazenamento de objetos Cloudflare R2);</li>
           <li><strong>Google LLC</strong> (Google Identity Services / OAuth 2.0 para autenticação de conta e Google ML Kit no mobile);</li>
-          <li><strong>Dodo Payments</strong> (checkout, webhooks e gestão de assinaturas);</li>
+          <li><strong>Creem</strong> (<code>creem.io</code> — checkout, webhooks e gestão de assinaturas);</li>
           <li><strong>GitHub, Inc.</strong> (hospedagem de <em>releases</em> dos pacotes de estudo do catálogo <em>Explorar</em>).</li>
         </ul>
 
-        <p>9.3. O Desenvolvedor <strong>não será responsável</strong> por atrasos, falhas de sincronização, interrupções de login ou indisponibilidade de download de mídias causados por quedas, manutenções, bloqueios de rede, falhas de DNS/rotas de operadoras de internet ou incidentes operacionais nos serviços da Cloudflare, Google, Dodo Payments, GitHub ou provedores de IA externos (art. 393 do Código Civil e art. 14, § 3º, II do CDC).</p>
+        <p>9.3. O Desenvolvedor <strong>não será responsável</strong> por atrasos, falhas de sincronização, interrupções de login ou indisponibilidade de download de mídias causados por quedas, manutenções, bloqueios de rede, falhas de DNS/rotas de operadoras de internet ou incidentes operacionais nos serviços da Cloudflare, Google, Creem, GitHub ou provedores de IA externos (art. 393 do Código Civil e art. 14, § 3º, II do CDC).</p>
 
         <h2>10. Limitação de Responsabilidade e Blindagem contra Perda de Dados</h2>
 
@@ -251,7 +268,7 @@
 
         <h2>11. Suspensão, Encerramento e Modificações</h2>
         <p>11.1. <strong>Encerramento pelo Usuário:</strong> O Usuário pode deixar de usar o Mayinab a qualquer momento, limpar seus dados locais e da nuvem através da função <em>"Limpar Todos os Dados"</em> nas Configurações e solicitar a exclusão definitiva do seu registro cadastral conforme descrito na <a href="privacy.html">Política de Privacidade</a>.</p>
-        <p>11.2. <strong>Suspensão por Violação:</strong> O Desenvolvedor poderá suspender ou encerrar o acesso ao Mayinab Cloud de qualquer conta que viole a Cláusula 3.3, realize ataques de negação de serviço, tente explorar vulnerabilidades na API ou apresente fraude de pagamento (<em>chargeback</em> fraudulento).</p>
+        <p>11.2. <strong>Suspensão por Violação:</strong> O Desenvolvedor poderá suspender ou encerrar o acesso ao Mayinab Cloud de qualquer conta que viole as Cláusulas 3.3 ou 7.4 (incluindo a geração ou o armazenamento de conteúdo proibido ou NSFW via IA), realize ataques de negação de serviço, tente explorar vulnerabilidades na API ou apresente fraude de pagamento (<em>chargeback</em> fraudulento).</p>
         <p>11.3. <strong>Alterações nos Termos e nos Serviços:</strong> O Desenvolvedor poderá atualizar estes Termos ou modificar funcionalidades do aplicativo a qualquer tempo para refletir melhorias técnicas, mudanças legislativas ou ajustes de infraestrutura. Alterações materiais serão comunicadas por aviso no aplicativo ou atualização da data no topo deste documento. O uso continuado do Mayinab após a publicação das alterações implica aceitação dos novos Termos.</p>
 
         <h2>12. Disposições Gerais, Usuários Internacionais, Lei Aplicável e Foro</h2>
@@ -269,7 +286,7 @@
     <div class="legal-hero">
       <div class="container">
         <h1><svg class="lucide lucide-clipboard-list" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg> Terms of Service and Conditions of Use — Mayinab</h1>
-        <p class="updated"><strong>Last updated:</strong> November 21, 2026 · <strong>Document Version:</strong> 1.0</p>
+        <p class="updated"><strong>Last updated:</strong> November 24, 2026 · <strong>Document Version:</strong> 1.1</p>
       </div>
     </div>
     <div class="container">
@@ -304,6 +321,7 @@
           <li>Reverse engineering, decompiling, disassembling, or attempting to extract private source code, session secrets, or cryptographic keys from the Mayinab Cloud backend (except for open-source components governed by their respective licenses);</li>
           <li>Bypassing, circumventing, or attempting to defraud storage quota limits (<code>quota_bytes</code>, <code>max_file_bytes</code>), CSRF protection mechanisms (<code>X-Requested-With</code>), session authentication, or the pack proxy (<code>/api/pack-proxy</code>);</li>
           <li>Using Mayinab Cloud to host, distribute, or store malware, <em>zip bombs</em>, malicious scripts, unlawful material, content that infringes third-party copyrights, or any material prohibited by Brazilian law;</li>
+          <li>Using the Artificial Intelligence Assistant (<strong>AI Study Buddy</strong>, whether in BYOK mode, with local models, or via <em>AI Prompt Bridge</em>) to generate, import, store, or synchronize prohibited, illegal, harmful, or <strong>NSFW / sexually explicit</strong> content, in violation of the AI Acceptable Use Policy in <strong>Section 7.4</strong>;</li>
           <li>Sharing session credentials or commercially reselling the storage space of their Mayinab Cloud account.</li>
         </ul>
 
@@ -377,9 +395,9 @@
         <ul>
           <li>Mayinab Cloud offers the following technical storage limits (subject to updates on the in-app plans page):
             <ul>
-              <li><strong>Free Plan:</strong> up to <strong>500 MB</strong> of total storage and up to <strong>100 MB</strong> per individual file;</li>
-              <li><strong>Basic Plan:</strong> up to <strong>5 GB</strong> of total storage and up to <strong>250 MB</strong> per individual file;</li>
-              <li><strong>Pro Plan:</strong> up to <strong>50 GB</strong> of total storage and up to <strong>500 MB</strong> per individual file.</li>
+              <li><strong>Free Plan (US$ 0/month):</strong> up to <strong>500 MB</strong> of total storage and up to <strong>100 MB</strong> per individual file;</li>
+              <li><strong>Basic Plan (US$ 2.99/month):</strong> up to <strong>5 GB</strong> of total storage and up to <strong>250 MB</strong> per individual file;</li>
+              <li><strong>Pro Plan (US$ 4.99/month):</strong> up to <strong>50 GB</strong> of total storage and up to <strong>500 MB</strong> per individual file.</li>
             </ul>
           </li>
           <li><strong>Over-Quota Behavior (<em>Over-Quota Protection</em>):</strong> If the User reaches 100% of their quota (or if their paid subscription expires/is canceled and their current usage exceeds the 500 MB <em>Free</em> plan limit), <strong>previously saved files are not deleted immediately</strong>, but uploading new media files is blocked (<code>HTTP 402 / 413</code>). In this state, the system continues to allow synchronization of lightweight JSON state/delta files only (limited to 10 MB for the main state, 2 MB per delta, and 15 MB cumulative) so the User can delete notes, optimize storage, and synchronize deletions.</li>
@@ -406,11 +424,27 @@
           <li><strong>The User is fully responsible for reviewing all responses, summaries, flashcards, and actions executed by the AI.</strong> The Developer is not liable for unintended modifications, note overwrites, or content errors generated by AI models triggered by the User.</li>
         </ul>
 
-        <h2>8. Paid Plans, Billing (Dodo Payments), Cancellation, and Refunds</h2>
-        <p>8.1. <strong>Processing via <em>Merchant of Record</em> (Dodo Payments):</strong></p>
+        <p>7.4. <strong>Acceptable Use Policy for AI-Generated Content (Prohibited and NSFW Content):</strong></p>
         <ul>
-          <li>Subscriptions to Mayinab Cloud paid plans (<strong>Basic</strong> and <strong>Pro</strong>) are sold and processed globally by <strong>Dodo Payments</strong>, acting as the <em>Merchant of Record</em> (official reseller and transaction processor), offering payment in Brazilian Reais (BRL) via <strong>PIX</strong>, credit/debit cards, Apple Pay, and Google Pay, as well as automatic collection of applicable taxes.</li>
-          <li>By subscribing to a paid plan, the User also agrees to the checkout and processing terms of Dodo Payments.</li>
+          <li>Mayinab's Artificial Intelligence Assistant (<em>AI Study Buddy</em> — including BYOK mode, local models such as Ollama, and <em>AI Prompt Bridge</em>) is intended <strong>exclusively for lawful educational, academic, and personal study purposes</strong> (such as generating study notes, summaries, and flashcards).</li>
+          <li><strong>Prohibition of NSFW and Sexually Explicit Content:</strong> Users are strictly prohibited from using Mayinab's AI features to prompt, generate, import, store, or synchronize in Mayinab Cloud any <strong>NSFW (Not Safe For Work)</strong>, pornographic, sexually explicit, erotic, obscene, or adult-oriented content.</li>
+          <li><strong>Zero Tolerance for Child Exploitation (CSAM/CSAE):</strong> Generating, storing, or synchronizing any sexualized, abusive, or exploitative content involving minors (whether real, fictional, or AI-generated) is strictly forbidden. Any violation will result in immediate, permanent account termination and reporting to competent law enforcement authorities where required by law.</li>
+          <li><strong>Other Prohibited AI-Generated Content:</strong> Users are likewise prohibited from using Mayinab's AI features to generate, import, store, or synchronize content that depicts, promotes, or facilitates:
+            <ol>
+              <li>Extreme violence, graphic gore, terrorism, violent extremism, or the encouragement of self-harm or suicide;</li>
+              <li>Hate speech, harassment, bullying, unlawful discrimination, defamation, or non-consensual intimate imagery (<em>deepfakes</em>);</li>
+              <li>Illegal activities, fraud, phishing, malware or exploit creation, weapons/explosives manufacturing, or controlled substances;</li>
+              <li>Infringement of third-party copyrights, trademarks, trade secrets, or privacy rights, as well as deceptive impersonation.</li>
+            </ol>
+          </li>
+          <li><strong>Third-Party AI Provider Compliance and Enforcement:</strong> In addition to this Acceptable Use Policy, the User must comply with all acceptable-use and content safety policies of their chosen third-party AI provider. Violating this Section constitutes a material breach of these Terms and may result in immediate suspension or permanent termination of Mayinab Cloud access and deletion of violating data, without refund, pursuant to Section 11.2.</li>
+        </ul>
+
+        <h2>8. Paid Plans, Billing (Creem), Cancellation, and Refunds</h2>
+        <p>8.1. <strong>Processing via <em>Merchant of Record</em> (Creem):</strong></p>
+        <ul>
+          <li>Subscriptions to Mayinab Cloud paid plans (<strong>Basic</strong> and <strong>Pro</strong>) are sold and processed globally by <strong>Creem</strong> (<code>creem.io</code>), acting as the <em>Merchant of Record</em> (official reseller and transaction processor), offering credit/debit cards, Apple Pay, Google Pay, and other supported local payment methods, as well as automatic collection of applicable taxes.</li>
+          <li>By subscribing to a paid plan, the User also agrees to the checkout and processing terms of Creem.</li>
         </ul>
 
         <p>8.2. <strong>Billing Cycle and Renewal:</strong></p>
@@ -421,7 +455,7 @@
 
         <p>8.3. <strong>Cancellation at Any Time:</strong></p>
         <ul>
-          <li>The User may cancel the automatic renewal of their subscription at any time directly via the <strong>"Manage Subscription"</strong> button in the app (which opens the official Dodo Payments <em>Customer Portal</em>) or by requesting cancellation via the support email.</li>
+          <li>The User may cancel the automatic renewal of their subscription at any time directly via the <strong>"Manage Subscription"</strong> button in the app (which opens the official Creem <em>Customer Portal</em>) or by requesting cancellation via the support email.</li>
           <li>Cancellation stops future charges while maintaining access to the contracted plan quota (<code>Basic</code> or <code>Pro</code>) until the end of the already-paid billing period (<code>expires_at</code>).</li>
         </ul>
 
@@ -447,11 +481,11 @@
         <ul>
           <li><strong>Cloudflare, Inc.</strong> (Cloudflare Pages, Cloudflare D1 distributed database, and Cloudflare R2 object storage);</li>
           <li><strong>Google LLC</strong> (Google Identity Services / OAuth 2.0 for account authentication and Google ML Kit on mobile);</li>
-          <li><strong>Dodo Payments</strong> (checkout, webhooks, and subscription management);</li>
+          <li><strong>Creem</strong> (<code>creem.io</code> — checkout, webhooks, and subscription management);</li>
           <li><strong>GitHub, Inc.</strong> (hosting of study pack <em>releases</em> for the <em>Explore</em> catalog).</li>
         </ul>
 
-        <p>9.3. The Developer <strong>shall not be liable</strong> for delays, synchronization failures, login interruptions, or media download unavailability caused by outages, maintenance, network blocks, ISP DNS/routing failures, or operational incidents in the services of Cloudflare, Google, Dodo Payments, GitHub, or external AI providers (Art. 393 of the Brazilian Civil Code and Art. 14, § 3, II of the CDC).</p>
+        <p>9.3. The Developer <strong>shall not be liable</strong> for delays, synchronization failures, login interruptions, or media download unavailability caused by outages, maintenance, network blocks, ISP DNS/routing failures, or operational incidents in the services of Cloudflare, Google, Creem, GitHub, or external AI providers (Art. 393 of the Brazilian Civil Code and Art. 14, § 3, II of the CDC).</p>
 
         <h2>10. Limitation of Liability and Data Loss Shield</h2>
 
@@ -481,7 +515,7 @@
 
         <h2>11. Suspension, Termination, and Modifications</h2>
         <p>11.1. <strong>Termination by the User:</strong> The User may stop using Mayinab at any time, clear their local and cloud data via the <em>"Clear All Data"</em> function in Settings, and request permanent deletion of their account record as described in the <a href="privacy.html">Privacy Policy</a>.</p>
-        <p>11.2. <strong>Suspension for Violation:</strong> The Developer may suspend or terminate access to Mayinab Cloud for any account that violates Section 3.3, performs denial-of-service attacks, attempts to exploit API vulnerabilities, or engages in payment fraud (fraudulent <em>chargebacks</em>).</p>
+        <p>11.2. <strong>Suspension for Violation:</strong> The Developer may suspend or terminate access to Mayinab Cloud for any account that violates Sections 3.3 or 7.4 (including generating or storing prohibited or NSFW AI-generated content), performs denial-of-service attacks, attempts to exploit API vulnerabilities, or engages in payment fraud (fraudulent <em>chargebacks</em>).</p>
         <p>11.3. <strong>Changes to the Terms and Services:</strong> The Developer may update these Terms or modify application features at any time to reflect technical improvements, legislative changes, or infrastructure adjustments. Material changes will be communicated via an in-app notice or by updating the date at the top of this document. Continued use of Mayinab after changes are published constitutes acceptance of the new Terms.</p>
 
         <h2>12. General Provisions, International Users, Governing Law, and Venue</h2>

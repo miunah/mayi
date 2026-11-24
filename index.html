@@ -28,7 +28,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Mayinab · Study Notes Reimagined as Chat (FSRS-5 &amp; BYOK AI)">
-  <meta name="twitter:description" content="Offline-first chat notes, FSRS-5 spaced repetition, BYOK AI + Ollama, Scribble Engine &amp; Mayinab Cloud auto-sync (500 MB free, plus Basic 5 GB &amp; Pro 50 GB plans). Zero ads.">
+  <meta name="twitter:description" content="Offline-first chat notes, FSRS-5 spaced repetition, BYOK AI + Ollama, Scribble Engine &amp; Mayinab Cloud auto-sync (500 MB free, Basic 5 GB at US$ 2.99/mo &amp; Pro 50 GB at US$ 4.99/mo). Zero ads.">
   <meta name="twitter:image" content="https://mayinab.com/screenshots/en/light/desktop/01_home.png">
   <meta name="twitter:image:alt" content="Mayinab desktop workspace showing chat notes, FSRS-5 flashcards, and nested topics">
 
@@ -41,7 +41,7 @@
 
   <link rel="stylesheet" href="css/nunito.css?v=2">
   <link rel="stylesheet" href="css/variables.css?v=2">
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/style.css?v=4">
 
   <!-- Structured Data (@graph: WebSite + SoftwareApplication + FAQPage) -->
   <script type="application/ld+json">
@@ -66,7 +66,7 @@
         "operatingSystem": "Web",
         "softwareVersion": "1.0.26",
         "isAccessibleForFree": true,
-        "description": "Offline-first chat-style study app with FSRS-5 spaced repetition, BYOK AI copilot (OpenAI, Gemini, Claude, DeepSeek, Groq, OpenRouter, Ollama) & AI Prompt Bridge, Scribble drawing engine, SQLite FTS5 search, curated Content Packs, Web App at app.mayinab.com, and Mayinab Cloud auto-sync (500 MB free, with optional Basic 5 GB and Pro 50 GB storage plans).",
+        "description": "Offline-first chat-style study app with FSRS-5 spaced repetition, BYOK AI copilot (OpenAI, Gemini, Claude, DeepSeek, Groq, OpenRouter, Ollama) & AI Prompt Bridge, Scribble drawing engine, SQLite FTS5 search, curated Content Packs, Web App at app.mayinab.com, and Mayinab Cloud auto-sync (500 MB free, Basic 5 GB at US$ 2.99/month, and Pro 50 GB at US$ 4.99/month).",
         "screenshot": [
           "https://mayinab.com/screenshots/en/light/desktop/01_home.png",
           "https://mayinab.com/screenshots/en/light/desktop/02_chat.png",
@@ -81,18 +81,37 @@
           "FSRS-5 spaced repetition with automatic SM-2 migration, Image Occlusion, and Cloze deletions",
           "BYOK AI Study Assistant with 22 tools, local Ollama support, and AI Prompt Bridge",
           "Mayinab Cloud auto-sync with AES-256 encryption for all uploaded notes and media, Smart Merge, on-demand media hydration, and 500 MB free storage",
-          "Optional Mayinab Cloud Basic (5 GB) and Pro (50 GB) storage plans",
+          "Optional Mayinab Cloud Basic (5 GB — US$ 2.99/month) and Pro (50 GB — US$ 4.99/month) storage plans",
           "Scribble Engine with 12 drawing tools, stylus pressure, and 5 paper patterns",
           "Curated Explore Content Packs (.mayinab), Anki .apkg/CSV import, and Markdown/PDF export",
           "Offline-first SQLite storage with FTS5 full-text search and zero ads"
         ],
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "description": "Free offline study app with 500 MB of free Mayinab Cloud storage. Optional Basic (5 GB) and Pro (50 GB) cloud storage plans available. Zero ads, no mandatory account."
-        },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Mayinab Free (500 MB Cloud)",
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "description": "Free offline study app with 500 MB of free Mayinab Cloud storage (up to 100 MB/file). Zero ads, no mandatory account."
+          },
+          {
+            "@type": "Offer",
+            "name": "Mayinab Cloud Basic (5 GB)",
+            "price": "2.99",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "description": "5 GB of AES-256 encrypted Mayinab Cloud storage (up to 250 MB/file), billed monthly at US$ 2.99/month."
+          },
+          {
+            "@type": "Offer",
+            "name": "Mayinab Cloud Pro (50 GB)",
+            "price": "4.99",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "description": "50 GB of AES-256 encrypted Mayinab Cloud storage (up to 500 MB/file), billed monthly at US$ 4.99/month."
+          }
+        ],
         "author": {
           "@type": "Person",
           "name": "Miuna Hamasaki",
@@ -108,7 +127,7 @@
             "name": "Is Mayinab free? How do Mayinab Cloud plans work?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes! You can use 100% of Mayinab's offline study features for free without creating an account and with zero ads. For automatic multi-device cloud sync, Mayinab Cloud includes a permanent Free plan with 500 MB of storage (up to 100 MB per file), plus optional paid Basic (5 GB) and Pro (50 GB) plans if you need more cloud storage."
+              "text": "Yes! You can use 100% of Mayinab's offline study features for free without creating an account and with zero ads. For automatic multi-device cloud sync, Mayinab Cloud includes a permanent Free plan with 500 MB of storage (up to 100 MB per file), plus optional paid Basic (5 GB — US$ 2.99/month) and Pro (50 GB — US$ 4.99/month) plans if you need more cloud storage."
             }
           },
           {
@@ -124,7 +143,7 @@
             "name": "How do I sync between my phone and computer?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sign in with Google to use Mayinab Cloud (500 MB free, or optional Basic 5 GB and Pro 50 GB plans) for automatic incremental sync and on-demand media hydration across devices, powered by Smart Merge (Last-Write-Wins + Tombstones). You can also export and import portable .mayinab packages anytime."
+              "text": "Sign in with Google to use Mayinab Cloud (500 MB free, Basic 5 GB at US$ 2.99/month, or Pro 50 GB at US$ 4.99/month) for automatic incremental sync and on-demand media hydration across devices, powered by Smart Merge (Last-Write-Wins + Tombstones). You can also export and import portable .mayinab packages anytime."
             }
           },
           {
@@ -172,6 +191,7 @@
         <ul class="nav-links" id="navLinks">
           <li><a href="#showcase" data-i18n="nav.tour">Tour</a></li>
           <li><a href="#features" data-i18n="nav.features">Features</a></li>
+          <li><a href="#pricing" data-i18n="nav.pricing">Pricing</a></li>
           <li><a href="#comparison" data-i18n="nav.compare">Compare</a></li>
           <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
           <li><a href="blog/" data-i18n="nav.blog">Blog</a></li>
@@ -443,14 +463,14 @@
           <article class="bento-card span-12 reveal">
             <div>
               <div class="bento-icon green"><svg class="lucide lucide-refresh-cw" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg></div>
-              <span class="bento-tag" data-i18n="bento.sync.tag">Mayinab Cloud · 500 MB Free + Basic 5 GB &amp; Pro 50 GB</span>
+              <span class="bento-tag" data-i18n="bento.sync.tag">Mayinab Cloud · Free 500 MB · Basic US$ 2.99/mo · Pro US$ 4.99/mo</span>
               <h3 data-i18n="bento.sync.title">Sync all your devices with Mayinab Cloud, or study 100% offline</h3>
               <p data-i18n="bento.sync.desc">Use Mayinab completely offline without an account, or activate Mayinab Cloud for automatic incremental sync across devices.<br><br>Everything you upload — notes, flashcards, images, videos, audio, and files — is encrypted with AES-256. Start with 500 MB free forever, and upgrade only if your media vault needs more space.</p>
             </div>
             <div class="sync-methods-grid">
               <div class="sync-method-box">
                 <strong><svg class="lucide lucide-cloud" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg> <span data-i18n="bento.sync.m1.title">Mayinab Cloud Auto-Sync (500 MB Free)</span></strong>
-                <span data-i18n="bento.sync.m1.desc">Sign in with Google for real-time incremental sync across devices.<br><br>Includes 500 MB free (up to 100 MB/file), plus Basic (5 GB) and Pro (50 GB) plans.</span>
+                <span data-i18n="bento.sync.m1.desc">Sign in with Google for real-time incremental sync across devices.<br><br>Includes 500 MB free (up to 100 MB/file), plus Basic (5 GB · US$ 2.99/mo) and Pro (50 GB · US$ 4.99/mo) plans.</span>
               </div>
               <div class="sync-method-box">
                 <strong><svg class="lucide lucide-refresh-cw" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg> <span data-i18n="bento.sync.m2.title">Smart Merge &amp; Sync Tombstones</span></strong>
@@ -592,7 +612,7 @@
             </div>
             <ul class="capability-list">
               <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="cap.g4.1">Mayinab Cloud auto-sync with AES-256 encryption &amp; 500 MB free (up to 100 MB/file)</span></li>
-              <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="cap.g4.2">Optional Basic (5 GB, 250 MB/file) &amp; Pro (50 GB, 500 MB/file) plans</span></li>
+              <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="cap.g4.2">Optional Basic (5 GB, 250 MB/file · US$ 2.99/mo) &amp; Pro (50 GB, 500 MB/file · US$ 4.99/mo) plans</span></li>
               <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="cap.g4.3">Incremental delta sync + On-Demand Media Hydration (SHA-256)</span></li>
               <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="cap.g4.4">Smart Merge (Last-Write-Wins by updated_at + Sync Tombstones)</span></li>
               <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="cap.g4.5">Export subjects &amp; topics to .mayinab, Obsidian Markdown &amp; PDF</span></li>
@@ -700,7 +720,7 @@
               </tr>
               <tr>
                 <td data-i18n="comp.r5">Multi-Device Cloud Sync (with Free Tier)</td>
-                <td class="highlight-col"><span class="c-yes" data-i18n="comp.v.sync">✓ 500 MB Free (5 GB / 50 GB plans)</span></td>
+                <td class="highlight-col"><span class="c-yes" data-i18n="comp.v.sync">✓ 500 MB Free (Basic US$ 2.99/mo · Pro US$ 4.99/mo)</span></td>
                 <td><span class="c-yes">✓</span></td>
                 <td><span class="c-yes">✓</span></td>
                 <td><span class="c-partial">$4+/mo</span></td>
@@ -732,7 +752,7 @@
               </tr>
               <tr>
                 <td data-i18n="comp.r9">Price</td>
-                <td class="highlight-col"><span class="c-yes" data-i18n="comp.v.freeForever">Free (500 MB Cloud) · Basic 5 GB / Pro 50 GB</span></td>
+                <td class="highlight-col"><span class="c-yes" data-i18n="comp.v.freeForever">Free (500 MB) · Basic US$ 2.99/mo (5 GB) · Pro US$ 4.99/mo (50 GB)</span></td>
                 <td><span class="c-partial" data-i18n="comp.v.ankiPaid">Free ($25 iOS)</span></td>
                 <td><span class="c-partial" data-i18n="comp.v.notionPaid">Freemium ($10+/mo AI)</span></td>
                 <td><span class="c-partial" data-i18n="comp.v.obsidianPaid">Free ($4+/mo Sync)</span></td>
@@ -744,8 +764,93 @@
       </div>
     </section>
 
+    <!-- ═══════════════ MAYINAB CLOUD PRICING ═══════════════ -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow" data-i18n="pricing.eyebrow">Mayinab Cloud Plans ✧</div>
+          <h2 class="section-title" data-i18n="pricing.title">Free to study offline. Simple pricing when you need more cloud space</h2>
+          <p class="section-subtitle" data-i18n="pricing.subtitle">
+            Every study feature (FSRS-5, BYOK AI, Scribble Engine &amp; exports) is unlocked for free on every plan.<br><br>Upgrade Mayinab Cloud only if your vault needs more encrypted storage.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Free Plan -->
+          <article class="pricing-card reveal">
+            <div class="pricing-card-top">
+              <span class="pricing-badge" data-i18n="pricing.free.badge">Forever Free</span>
+              <h3 data-i18n="pricing.free.name">Free</h3>
+              <p class="pricing-desc" data-i18n="pricing.free.desc">Full offline study app plus 500 MB of AES-256 encrypted cloud sync.</p>
+            </div>
+            <div class="pricing-price-block">
+              <span class="pricing-amount" data-i18n="pricing.free.price">US$ 0</span>
+              <span class="pricing-period" data-i18n="pricing.perMonth">/ month</span>
+            </div>
+            <div class="pricing-quota-pill" data-i18n="pricing.free.quota">500 MB Cloud · up to 100 MB / file</div>
+            <ul class="pricing-features">
+              <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="pricing.free.f1">100% of offline study features (no account needed)</span></li>
+              <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="pricing.free.f2">FSRS-5 flashcards, BYOK AI (22 tools) &amp; Scribble Engine</span></li>
+              <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="pricing.free.f3">500 MB Mayinab Cloud AES-256 encrypted sync</span></li>
+              <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="pricing.free.f4">Up to 100 MB per uploaded file</span></li>
+              <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="pricing.free.f5">Zero ads &amp; open exports (.mayinab, Markdown, PDF)</span></li>
+            </ul>
+            <a href="https://app.mayinab.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary pricing-cta" data-i18n="pricing.free.cta">Start for Free ↗</a>
+          </article>
+
+          <!-- Basic Plan -->
+          <article class="pricing-card featured reveal">
+            <div class="pricing-card-top">
+              <span class="pricing-badge pricing-badge-featured" data-i18n="pricing.basic.badge">Most Popular</span>
+              <h3 data-i18n="pricing.basic.name">Basic</h3>
+              <p class="pricing-desc" data-i18n="pricing.basic.desc">10× more encrypted cloud storage for active students with PDFs, images &amp; audio.</p>
+            </div>
+            <div class="pricing-price-block">
+              <span class="pricing-amount" data-i18n="pricing.basic.price">US$ 2.99</span>
+              <span class="pricing-period" data-i18n="pricing.perMonth">/ month</span>
+            </div>
+            <div class="pricing-quota-pill" data-i18n="pricing.basic.quota">5 GB Cloud · up to 250 MB / file</div>
+            <ul class="pricing-features">
+              <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="pricing.basic.f1">Everything included in Free</span></li>
+              <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="pricing.basic.f2">5 GB Mayinab Cloud AES-256 encrypted storage</span></li>
+              <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="pricing.basic.f3">Up to 250 MB per uploaded file</span></li>
+              <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="pricing.basic.f4">Real-time sync across unlimited devices + Smart Merge</span></li>
+              <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="pricing.basic.f5">Cancel anytime · full offline access always preserved</span></li>
+            </ul>
+            <a href="https://app.mayinab.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary pricing-cta" data-i18n="pricing.basic.cta">Get Basic in Web App ↗</a>
+          </article>
+
+          <!-- Pro Plan -->
+          <article class="pricing-card reveal">
+            <div class="pricing-card-top">
+              <span class="pricing-badge" data-i18n="pricing.pro.badge">Heavy Media Vault</span>
+              <h3 data-i18n="pricing.pro.name">Pro</h3>
+              <p class="pricing-desc" data-i18n="pricing.pro.desc">Massive encrypted storage for video notes, big PDF libraries &amp; multi-year study vaults.</p>
+            </div>
+            <div class="pricing-price-block">
+              <span class="pricing-amount" data-i18n="pricing.pro.price">US$ 4.99</span>
+              <span class="pricing-period" data-i18n="pricing.perMonth">/ month</span>
+            </div>
+            <div class="pricing-quota-pill" data-i18n="pricing.pro.quota">50 GB Cloud · up to 500 MB / file</div>
+            <ul class="pricing-features">
+              <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="pricing.pro.f1">Everything included in Basic</span></li>
+              <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="pricing.pro.f2">50 GB Mayinab Cloud AES-256 encrypted storage</span></li>
+              <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="pricing.pro.f3">Up to 500 MB per uploaded file</span></li>
+              <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="pricing.pro.f4">On-demand media streaming &amp; SHA-256 deduplication</span></li>
+              <li><span class="cap-check" aria-hidden="true">✓</span><span data-i18n="pricing.pro.f5">Cancel anytime · full offline access always preserved</span></li>
+            </ul>
+            <a href="https://app.mayinab.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary pricing-cta" data-i18n="pricing.pro.cta">Get Pro in Web App ↗</a>
+          </article>
+        </div>
+
+        <p class="pricing-note reveal" data-i18n="pricing.note">
+          Prices shown in USD (US$). Paid plans are optional, renew monthly, and can be canceled anytime. See our <a href="legal/terms.html">Terms of Service</a> for billing, cancellation, and refund details.
+        </p>
+      </div>
+    </section>
+
     <!-- ═══════════════ WEB ACCESS HUB ═══════════════ -->
-    <section class="section" id="download">
+    <section class="section section-subtle" id="download">
       <div class="container">
         <div class="section-header reveal">
           <div class="eyebrow" data-i18n="dl.eyebrow">Start in 30 Seconds (ﾉ´ヮ`)ﾉ*:･ﾟ✧</div>
@@ -814,7 +919,7 @@
             <div class="eyebrow" data-i18n="about.eyebrow">Independent &amp; Privacy-First ♡</div>
             <h2 data-i18n="about.title">Independent, transparent, and built for students, never for ad networks (´∀｀)♡</h2>
             <p data-i18n="about.p1">
-              Mayinab was born from our wish for a study app we actually loved opening every day: fast, clean, and privacy-first. Every offline study feature (FSRS-5, BYOK AI &amp; Prompt Bridge, Scribble Engine, Explore packs, and open exports) is completely free without creating an account.<br><br>When you want automatic multi-device sync, Mayinab Cloud gives you 500 MB for free, with optional Basic (5 GB) and Pro (50 GB) plans that keep the project sustainable without ads or selling your data.
+              Mayinab was born from our wish for a study app we actually loved opening every day: fast, clean, and privacy-first. Every offline study feature (FSRS-5, BYOK AI &amp; Prompt Bridge, Scribble Engine, Explore packs, and open exports) is completely free without creating an account.<br><br>When you want automatic multi-device sync, Mayinab Cloud gives you 500 MB for free, with optional Basic (5 GB · US$ 2.99/month) and Pro (50 GB · US$ 4.99/month) plans that keep the project sustainable without ads or selling your data.
             </p>
             <p data-i18n="about.p2">
               Your study material belongs exclusively to you in a local SQLite database, with portable exports (.mayinab, Markdown, and PDF) whenever you want.
@@ -865,7 +970,7 @@
             <div class="faq-answer">
               <div class="faq-answer-inner">
                 <div class="faq-answer-body" data-i18n="faq.a1">
-                  Yes! You can use 100% of Mayinab’s offline study features (chat notes, FSRS-5 flashcards, BYOK AI &amp; Prompt Bridge, Scribble Engine, Explore packs, and exports) for free, with zero ads and no account required (^_~)✧<br><br>If you want automatic multi-device sync, Mayinab Cloud offers a permanent Free plan with 500 MB of storage (up to 100 MB per file).<br><br>If your vault has lots of heavy media and PDFs, you can optionally upgrade to Basic (5 GB total, up to 250 MB/file) or Pro (50 GB total, up to 500 MB/file), processed securely via Dodo Payments (cards, PIX, Apple Pay, and Google Pay).
+                  Yes! You can use 100% of Mayinab’s offline study features (chat notes, FSRS-5 flashcards, BYOK AI &amp; Prompt Bridge, Scribble Engine, Explore packs, and exports) for free, with zero ads and no account required (^_~)✧<br><br>If you want automatic multi-device sync, Mayinab Cloud offers a permanent Free plan with 500 MB of storage (up to 100 MB per file).<br><br>If your vault has lots of heavy media and PDFs, you can optionally upgrade to Basic (5 GB total, up to 250 MB/file — US$ 2.99/month) or Pro (50 GB total, up to 500 MB/file — US$ 4.99/month), processed securely via Creem (cards, Apple Pay, Google Pay, and supported local payment methods).
                 </div>
               </div>
             </div>
@@ -893,7 +998,7 @@
             <div class="faq-answer">
               <div class="faq-answer-inner">
                 <div class="faq-answer-body" data-i18n="faq.a2">
-                  Sign in with your Google account to activate Mayinab Cloud (500 MB free, with optional 5 GB Basic and 50 GB Pro plans). It synchronizes your study state incrementally in real time using Smart Merge (Last-Write-Wins + Tombstones so deleted items stay deleted) and loads heavy media on demand.<br><br>You can also export and import individual subjects anytime as portable .mayinab packages.
+                  Sign in with your Google account to activate Mayinab Cloud (500 MB free, with optional Basic 5 GB at US$ 2.99/month and Pro 50 GB at US$ 4.99/month). It synchronizes your study state incrementally in real time using Smart Merge (Last-Write-Wins + Tombstones so deleted items stay deleted) and loads heavy media on demand.<br><br>You can also export and import individual subjects anytime as portable .mayinab packages.
                 </div>
               </div>
             </div>
@@ -1009,6 +1114,7 @@
             <li><a href="https://app.mayinab.com/" target="_blank" rel="noopener noreferrer" data-i18n="footer.webApp">Web App ↗</a></li>
             <li><a href="#showcase" data-i18n="nav.tour">Tour</a></li>
             <li><a href="#features" data-i18n="nav.features">Features</a></li>
+            <li><a href="#pricing" data-i18n="nav.pricing">Pricing</a></li>
             <li><a href="#comparison" data-i18n="nav.compare">Compare</a></li>
             <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
           </ul>
@@ -1069,7 +1175,7 @@
     </div>
   </div>
 
-  <script src="js/translations.js?v=3" defer></script>
+  <script src="js/translations.js?v=4" defer></script>
   <script src="js/main.js?v=3" defer></script>
 </body>
 </html>
