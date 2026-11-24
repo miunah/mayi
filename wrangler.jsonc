@@ -2,14 +2,23 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "mayi",
   "compatibility_date": "2026-11-18",
-  // Only runs when no static file matches the URL exactly (/, /blog/, 404s...)
+  // Runs for HTML routes to inject country/language defaults (e.g. BR -> PT-BR)
+  // and handle index pages, www redirect, extensionless redirects, and 404s.
+  // Static assets (CSS, JS, images, screenshots, fonts) bypass the Worker.
   "main": "src/worker.js",
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
     // Serve files exactly as-is (keeps /page.html URLs, same as GitHub Pages).
     // Index pages and 404 are handled in src/worker.js.
-    "html_handling": "none"
+    "html_handling": "none",
+    "run_worker_first": [
+      "/",
+      "/*.html",
+      "/blog/*",
+      "/legal/*",
+      "/auth/*"
+    ]
   },
   "routes": [
     { "pattern": "mayinab.com", "custom_domain": true },

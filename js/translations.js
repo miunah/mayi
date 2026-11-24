@@ -10,6 +10,7 @@ const translations = {
     'meta.desc': 'Turn study notes into cozy chat conversations. Offline-first SQLite app with FSRS-5 spaced repetition, BYOK AI buddy (OpenAI, Gemini, Claude, Ollama), Scribble Engine & Mayinab Cloud auto-sync (500 MB free). Zero ads.',
 
     // Nav
+    'nav.skip': 'Skip to content',
     'nav.tour': 'Tour',
     'nav.features': 'Features',
     'nav.pricing': 'Pricing',
@@ -40,6 +41,7 @@ const translations = {
     'hero.themeLight': 'Light',
     'hero.themeDark': 'Dark',
     'hero.zoom': '⤢ Zoom',
+    'hero.windowTitle': 'Mayinab · Web Workspace',
 
     // Problem -> Solution
     'contrast.eyebrow': 'The Struggle (´･ω･`)',
@@ -130,6 +132,7 @@ const translations = {
     'bento.fsrs.tag': 'Memory Science',
     'bento.fsrs.title': 'FSRS-5 Spaced Repetition',
     'bento.fsrs.desc': 'Modern FSRS-5 scheduling adapts to your forgetting curve with configurable retention (70%–97%) and max intervals.\n\nWorks with dedicated cards, inline flashcards, and Anki-style {{c1::Cloze::hint}} deletions.',
+    'bento.fsrs.chip2': 'SM-2 Auto-Migration',
 
     'bento.ai.tag': 'BYOK · 22 Tools',
     'bento.ai.title': 'Private AI Study Buddy',
@@ -256,6 +259,8 @@ const translations = {
     'comp.v.plugin': 'Plugin',
     'comp.v.paidAi': 'Paid add-on',
     'comp.v.partial': 'Partial',
+    'comp.v.obsidianSync': '$4+/mo',
+    'comp.v.scribbleTools': '✓ 12 tools',
 
     // Pricing
     'pricing.eyebrow': 'Mayinab Cloud Plans ✧',
@@ -377,6 +382,7 @@ const translations = {
     'meta.desc': 'Transforme suas anotações em conversas gostosas de revisar. App offline-first em SQLite com repetição espaçada FSRS-5, assistente de IA (BYOK/Ollama), Scribble Engine e sincronização automática Mayinab Cloud (500 MB grátis). Zero anúncios.',
 
     // Nav
+    'nav.skip': 'Pular para o conteúdo',
     'nav.tour': 'Tour',
     'nav.features': 'Recursos',
     'nav.pricing': 'Planos',
@@ -407,6 +413,7 @@ const translations = {
     'hero.themeLight': 'Claro',
     'hero.themeDark': 'Escuro',
     'hero.zoom': '⤢ Ampliar',
+    'hero.windowTitle': 'Mayinab · Espaço de Estudos Web',
 
     // Problem -> Solution
     'contrast.eyebrow': 'O Perrengue (´･ω･`)',
@@ -497,6 +504,7 @@ const translations = {
     'bento.fsrs.tag': 'Ciência da Memória',
     'bento.fsrs.title': 'Repetição Espaçada FSRS-5',
     'bento.fsrs.desc': 'O algoritmo FSRS-5 ajusta revisões à sua curva de esquecimento com retenção configurável (70%–97%) e intervalo máximo.\n\nFunciona com cards dedicados, flashcards inline e Cloze {{c1::resposta::dica}}.',
+    'bento.fsrs.chip2': 'Migração SM-2',
 
     'bento.ai.tag': 'BYOK · 22 Ferramentas',
     'bento.ai.title': 'Parceiro de IA Privado',
@@ -613,7 +621,7 @@ const translations = {
     'comp.r8': 'Uso Offline Sem Conta e Zero Anúncios',
     'comp.r9': 'Preço',
     'comp.v.fsrs': '✓ FSRS-5',
-    'comp.v.byok': '✓ 22 tools + Ollama',
+    'comp.v.byok': '✓ 22 ferramentas + Ollama',
     'comp.v.sync': '✓ 500 MB Grátis (Basic US$ 2.99/mês · Pro US$ 4.99/mês)',
     'comp.v.freeForever': 'Grátis (500 MB) · Basic US$ 2.99/mês (5 GB) · Pro US$ 4.99/mês (50 GB)',
     'comp.v.ankiPaid': 'Grátis (US$ 25 iOS)',
@@ -623,6 +631,8 @@ const translations = {
     'comp.v.plugin': 'Plugin',
     'comp.v.paidAi': 'Pago à parte',
     'comp.v.partial': 'Parcial',
+    'comp.v.obsidianSync': 'US$ 4+/mês',
+    'comp.v.scribbleTools': '✓ 12 ferramentas',
 
     // Pricing
     'pricing.eyebrow': 'Planos Mayinab Cloud ✧',

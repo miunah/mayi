@@ -149,7 +149,58 @@
   }
 
   // ── Language Switcher ───────────────────────────────────────
-  function setLang(lang) {
+  const BR_TIMEZONES = new Set([
+    'America/Sao_Paulo', 'America/Fortaleza', 'America/Recife', 'America/Bahia',
+    'America/Belem', 'America/Manaus', 'America/Cuiaba', 'America/Campo_Grande',
+    'America/Porto_Velho', 'America/Boa_Vista', 'America/Rio_Branco', 'America/Maceio',
+    'America/Araguaina', 'America/Santarem', 'America/Noronha', 'America/Eirunepe'
+  ]);
+
+  function getSavedManualLang() {
+    try {
+      const saved = localStorage.getItem('mayinab-lang-choice');
+      if (saved === 'en' || saved === 'pt') return saved;
+    } catch (_) {}
+    try {
+      const m = document.cookie.match(/(?:^|;\s*)mayinab-lang=(en|pt)(?:;|$)/);
+      if (m) return m[1];
+    } catch (_) {}
+    return null;
+  }
+
+  function saveManualLang(lang) {
+    try {
+      localStorage.setItem('mayinab-lang-choice', lang);
+      localStorage.setItem('mayinab-lang', lang);
+    } catch (_) {}
+    try {
+      document.cookie = `mayinab-lang=${lang}; path=/; max-age=31536000; SameSite=Lax`;
+    } catch (_) {}
+  }
+
+  function detectInitialLang() {
+    const manual = getSavedManualLang();
+    if (manual && translations[manual]) return manual;
+
+    const serverDefault = (document.documentElement.getAttribute('data-default-lang') || '').toLowerCase();
+    if (serverDefault === 'pt') return 'pt';
+
+    const langs = (Array.isArray(navigator.languages) && navigator.languages.length)
+      ? navigator.languages
+      : [navigator.language || navigator.userLanguage || ''];
+    if (langs.some(l => String(l || '').toLowerCase().startsWith('pt'))) {
+      return 'pt';
+    }
+
+    try {
+      const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+      if (tz && BR_TIMEZONES.has(tz)) return 'pt';
+    } catch (_) {}
+
+    return 'en';
+  }
+
+  function setLang(lang, isManual) {
     if (!translations[lang]) return;
     currentLang = lang;
     document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
@@ -188,9 +239,9 @@
     updateHeroVisuals();
     updateTour();
 
-    try {
-      localStorage.setItem('mayinab-lang', lang);
-    } catch (_) {}
+    if (isManual) {
+      saveManualLang(lang);
+    }
   }
 
   // ── Lightbox Modal ──────────────────────────────────────────
@@ -296,7 +347,7 @@
   // ── Language Switcher Buttons ───────────────────────────────
   document.querySelectorAll('.lang-btn').forEach(btn => {
     btn.addEventListener('click', () => {
-      setLang(btn.textContent.trim().toLowerCase());
+      setLang(btn.textContent.trim().toLowerCase(), true);
     });
   });
 
@@ -404,15 +455,5 @@
   });
 
   // ── Initialize Language & Visuals ───────────────────────────
-  let initialLang = 'en';
-  try {
-    const saved = localStorage.getItem('mayinab-lang');
-    if (saved && translations[saved]) {
-      initialLang = saved;
-    } else if ((navigator.language || '').toLowerCase().startsWith('pt')) {
-      initialLang = 'pt';
-    }
-  } catch (_) {}
-
-  setLang(initialLang);
+  setLang(detectInitialLang(), false);
 })();

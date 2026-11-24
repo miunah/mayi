@@ -53,7 +53,58 @@
     el.appendChild(frag);
   }
 
-  function setLang(lang) {
+  var BR_TIMEZONES = {
+    'America/Sao_Paulo': 1, 'America/Fortaleza': 1, 'America/Recife': 1, 'America/Bahia': 1,
+    'America/Belem': 1, 'America/Manaus': 1, 'America/Cuiaba': 1, 'America/Campo_Grande': 1,
+    'America/Porto_Velho': 1, 'America/Boa_Vista': 1, 'America/Rio_Branco': 1, 'America/Maceio': 1,
+    'America/Araguaina': 1, 'America/Santarem': 1, 'America/Noronha': 1, 'America/Eirunepe': 1
+  };
+
+  function getSavedManualLang() {
+    try {
+      var saved = localStorage.getItem('mayinab-lang-choice');
+      if (saved === 'en' || saved === 'pt') return saved;
+    } catch (_) {}
+    try {
+      var m = document.cookie.match(/(?:^|;\s*)mayinab-lang=(en|pt)(?:;|$)/);
+      if (m) return m[1];
+    } catch (_) {}
+    return null;
+  }
+
+  function saveManualLang(lang) {
+    try {
+      localStorage.setItem('mayinab-lang-choice', lang);
+      localStorage.setItem('mayinab-lang', lang);
+    } catch (_) {}
+    try {
+      document.cookie = 'mayinab-lang=' + lang + '; path=/; max-age=31536000; SameSite=Lax';
+    } catch (_) {}
+  }
+
+  function detectInitialLang() {
+    var manual = getSavedManualLang();
+    if (manual) return manual;
+
+    var serverDefault = (document.documentElement.getAttribute('data-default-lang') || '').toLowerCase();
+    if (serverDefault === 'pt') return 'pt';
+
+    var langs = (Array.isArray(navigator.languages) && navigator.languages.length)
+      ? navigator.languages
+      : [navigator.language || navigator.userLanguage || ''];
+    for (var i = 0; i < langs.length; i++) {
+      if (String(langs[i] || '').toLowerCase().slice(0, 2) === 'pt') return 'pt';
+    }
+
+    try {
+      var tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+      if (tz && BR_TIMEZONES[tz]) return 'pt';
+    } catch (_) {}
+
+    return 'en';
+  }
+
+  function setLang(lang, isManual) {
     document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
 
     // Toggle data-lang content blocks
@@ -70,7 +121,9 @@
 
     // Toggle lang-switcher buttons
     document.querySelectorAll('.lang-btn').forEach(function (btn) {
-      btn.classList.toggle('active', btn.textContent.trim() === lang.toUpperCase());
+      var isMatch = btn.textContent.trim().toLowerCase() === lang;
+      btn.classList.toggle('active', isMatch);
+      btn.setAttribute('aria-pressed', String(isMatch));
     });
 
     // Page-specific title & meta description
@@ -83,22 +136,18 @@
       }
     }
 
-    localStorage.setItem('mayinab-lang', lang);
+    if (isManual) {
+      saveManualLang(lang);
+    }
   }
 
   // Bind click handlers on lang-switcher buttons
   document.querySelectorAll('.lang-btn').forEach(function (btn) {
     btn.addEventListener('click', function () {
-      setLang(btn.textContent.trim().toLowerCase());
+      setLang(btn.textContent.trim().toLowerCase(), true);
     });
   });
 
   // Auto-initialise
-  var saved = localStorage.getItem('mayinab-lang');
-  if (saved) {
-    setLang(saved);
-  } else {
-    var browserLang = (navigator.language || navigator.userLanguage || 'en').slice(0, 2);
-    setLang(browserLang === 'pt' ? 'pt' : 'en');
-  }
+  setLang(detectInitialLang(), false);
 })();
