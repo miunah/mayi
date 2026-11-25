@@ -9,12 +9,12 @@ const PT_COUNTRIES = new Set(["BR", "PT", "AO", "MZ", "CV", "GW", "ST", "TL"]);
 
 const PT_HOME_META = {
   title: "Mayinab · Notas de Estudo em Chat, Flashcards FSRS-5 e IA BYOK (Offline-First e Cloud Sync)",
-  description: "Transforme suas anotações em conversas gostosas de revisar. App offline-first em SQLite com repetição espaçada FSRS-5, assistente de IA (BYOK/Ollama), Scribble Engine e sincronização automática Mayinab Cloud (500 MB grátis). Zero anúncios.",
+  description: "Transforme suas anotações em conversas gostosas de revisar. App offline-first em SQLite com repetição espaçada FSRS-5, assistente de IA (BYOK/Ollama), Scribble Engine e sincronização automática Mayinab Cloud (250 MB grátis). Zero anúncios.",
   ogTitle: "Mayinab · Notas de Estudo Reinventadas como Chat (FSRS-5 e IA BYOK)",
-  ogDescription: "Anote como se estivesse conversando, domine tudo com repetição espaçada FSRS-5 e IA BYOK (ou Ollama local). Offline-first, grátis com 500 MB no Mayinab Cloud e zero anúncios.",
+  ogDescription: "Anote como se estivesse conversando, domine tudo com repetição espaçada FSRS-5 e IA BYOK (ou Ollama local). Offline-first, grátis com 250 MB no Mayinab Cloud e zero anúncios.",
   ogImage: "https://mayinab.com/screenshots/pt/light/desktop/01_home.png",
   ogImageAlt: "Espaço de estudos do Mayinab no desktop com notas em chat, flashcards FSRS-5 e tópicos aninhados",
-  twitterDescription: "Notas em chat offline-first, repetição espaçada FSRS-5, IA BYOK + Ollama, Scribble Engine e Mayinab Cloud (500 MB grátis, Basic 5 GB por US$ 2.99/mês e Pro 50 GB por US$ 4.99/mês). Zero anúncios.",
+  twitterDescription: "Notas em chat offline-first, repetição espaçada FSRS-5, IA BYOK + Ollama, Scribble Engine e Mayinab Cloud (250 MB grátis, Basic 5 GB por US$ 2.99/mês e Pro 50 GB por US$ 4.99/mês). Zero anúncios.",
 };
 
 function getCookie(request, name) {
