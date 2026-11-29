@@ -12,7 +12,7 @@ const PT_HOME_META = {
   description: "Transforme suas anotações em conversas gostosas de revisar. App offline-first em SQLite com repetição espaçada FSRS-5, assistente de IA (BYOK/Ollama), Scribble Engine e sincronização automática Mayinab Cloud (250 MB grátis). Zero anúncios.",
   ogTitle: "Mayinab · Notas de Estudo Reinventadas como Chat (FSRS-5 e IA BYOK)",
   ogDescription: "Anote como se estivesse conversando, domine tudo com repetição espaçada FSRS-5 e IA BYOK (ou Ollama local). Offline-first, grátis com 250 MB no Mayinab Cloud e zero anúncios.",
-  ogImage: "https://mayinab.com/screenshots/pt/light/desktop/01_home.png",
+  ogImage: "https://mayinab.com/screenshots/pt/dark/desktop/01_home.png",
   ogImageAlt: "Espaço de estudos do Mayinab no desktop com notas em chat, flashcards FSRS-5 e tópicos aninhados",
   twitterDescription: "Notas em chat offline-first, repetição espaçada FSRS-5, IA BYOK + Ollama, Scribble Engine e Mayinab Cloud (250 MB grátis, Basic 5 GB por US$ 2.99/mês e Pro 50 GB por US$ 4.99/mês). Zero anúncios.",
 };
@@ -115,6 +115,21 @@ function localizeHtmlResponse(res, request, pathname, statusOverride) {
         el.setAttribute("aria-hidden", active ? "false" : "true");
       },
     });
+
+  if (!isHome && isPt) {
+    rewriter = rewriter
+      .on('meta[property="og:image"], meta[name="twitter:image"]', {
+        element(el) {
+          const content = el.getAttribute("content");
+          if (content && content.startsWith("https://mayinab.com/screenshots/en/")) {
+            el.setAttribute(
+              "content",
+              "https://mayinab.com/screenshots/pt/" + content.slice("https://mayinab.com/screenshots/en/".length)
+            );
+          }
+        },
+      });
+  }
 
   if (isHome && isPt) {
     rewriter = rewriter

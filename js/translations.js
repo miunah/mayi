@@ -67,13 +67,15 @@ const translations = {
     'tour.deviceDesktop': 'Desktop',
     'tour.deviceMobile': 'Mobile',
     'tour.zoomHint': 'Click to zoom',
+    'tour.ctaWeb': 'Try Free in Browser ↗',
     'tour.tab.chat': 'Chat & Notes',
     'tour.tab.study': 'FSRS-5 Study',
     'tour.tab.ai': 'AI Buddy',
+    'tour.tab.stats': 'Retention & Stats',
+    'tour.tab.graph': 'Knowledge Graph',
     'tour.tab.scribble': 'Scribble',
     'tour.tab.search': 'Search & Ctrl+K',
     'tour.tab.explore': 'Explore Packs',
-    'tour.tab.stats': 'Stats & Streaks',
 
     'tour.chat.badge': 'Chat Timeline',
     'tour.chat.title': 'Capture notes as naturally as chatting (｡･ω･｡)',
@@ -117,12 +119,19 @@ const translations = {
     'tour.explore.b2': 'Automatic SRS state reset on import so you start from day one',
     'tour.explore.b3': 'Share or import your own subjects as portable .mayinab files',
 
-    'tour.stats.badge': 'Habits & Motivation',
-    'tour.stats.title': 'Stay consistent without burnout (´∀｀*)',
-    'tour.stats.desc': 'Follow your daily streaks, weekly activity charts, pending reviews, and total notes created, paired with gentle local reminders and a built-in Pomodoro timer.',
-    'tour.stats.b1': 'Daily study reminders (custom time) + 9 PM streak alert',
-    'tour.stats.b2': 'Built-in Pomodoro focus timer with configurable intervals',
-    'tour.stats.b3': '30-day Recycle Bin with safe restore & automatic orphan cleanup',
+    'tour.stats.badge': 'True Retention & Analytics',
+    'tour.stats.title': 'See your real memory retention climb (´∀｀*)',
+    'tour.stats.desc': 'Track actual FSRS-5 retention vs your target (e.g. 93.9% vs 90%), an annual review heatmap, daily streaks, average speed per card, and 7/30-day review forecasts.',
+    'tour.stats.b1': 'True Retention vs FSRS-5 target + automatic calibration progress',
+    'tour.stats.b2': 'Annual review activity heatmap + 7-day & 30-day workload forecast',
+    'tour.stats.b3': 'Filter analytics by subject + daily reminders & Pomodoro timer',
+
+    'tour.graph.badge': 'Interactive Knowledge Graph',
+    'tour.graph.title': 'Visualize how every concept connects ✧',
+    'tour.graph.desc': 'Turn your [[wiki-links]] and nested topics into an interactive Knowledge Graph. Spot hidden links across subjects, rescue orphan notes, and jump to any topic in one click.',
+    'tour.graph.b1': 'Interactive node graph with Hierarchy, Orphans & Missing links filters',
+    'tour.graph.b2': 'Instant inspection card showing backlinks & outgoing links per topic',
+    'tour.graph.b3': 'Color-coded by subject so cross-topic connections stand out immediately',
 
     // Bento Features
     'features.eyebrow': 'Core Capabilities ✧',
@@ -150,17 +159,17 @@ const translations = {
     'bento.sync.m4.title': 'Portable .mayinab, Markdown & PDF Export',
     'bento.sync.m4.desc': 'Export individual subjects and topics as .mayinab packages, Obsidian-compatible Markdown, or PDF anytime.\n\nYour notes are never trapped.',
 
-    'bento.notes.tag': '7 Note Types',
-    'bento.notes.title': 'Chat Notes, Markdown, LaTeX & Backlinks',
-    'bento.notes.desc': 'Text (Markdown + LaTeX + code highlighting), Flashcards, Images, Videos (YouTube embeds), Audio recording, Files, and Checklists.\n\nLink ideas with [[wiki-links]] and browse automatic Backlinks.',
+    'bento.notes.tag': 'Knowledge Graph · 7 Note Types',
+    'bento.notes.title': 'Knowledge Graph, Chat Notes & Backlinks',
+    'bento.notes.desc': 'Link ideas with [[wiki-links]] across Markdown, LaTeX, checklists, audio, and files — then explore your interactive Knowledge Graph to spot orphans, missing links, and Backlinks.',
 
     'bento.scribble.tag': '12 Drawing Tools',
     'bento.scribble.title': 'Scribble Engine + Mobile OCR & Scanner',
     'bento.scribble.desc': 'Smooth pressure-sensitive drawing with 5 paper patterns & 3 themes.\n\nOn mobile, grab text via Google ML Kit OCR or scan multi-page documents straight to PDF.',
 
-    'bento.org.tag': 'Unlimited Depth',
-    'bento.org.title': 'Nested Folders, Topic Tree & Recycle Bin',
-    'bento.org.desc': 'Tuck subjects into recursive nested folders, nest topics as deep as you like, drop quick thoughts in Inbox (or share from other apps), and rescue accidental deletes from the 30-day Recycle Bin.',
+    'bento.org.tag': 'Retention & Forecast',
+    'bento.org.title': 'True Retention Analytics, Heatmap & Organization',
+    'bento.org.desc': 'Track your real FSRS-5 retention vs target, annual review heatmap, and 7/30-day workload forecast — alongside nested folders, Inbox capture, and a 30-day Recycle Bin.',
 
     // Personas
     'personas.eyebrow': 'Made For Your Goals o(≧▽≦)o',
@@ -325,13 +334,11 @@ const translations = {
     'about.title': 'Independent, transparent, and built for students, never for ad networks (´∀｀)♡',
     'about.p1': 'Mayinab was born from our wish for a study app we actually loved opening every day: fast, clean, and privacy-first. Every offline study feature (FSRS-5, BYOK AI & Prompt Bridge, Scribble Engine, Explore packs, and open exports) is completely free without creating an account.\n\nWhen you want automatic multi-device sync, Mayinab Cloud gives you 250 MB for free, with optional Basic (5 GB · US$ 2.99/month) and Pro (50 GB · US$ 4.99/month) plans that keep the project sustainable without ads or selling your data.',
     'about.p2': 'Your study material belongs exclusively to you in a local SQLite database, with portable exports (.mayinab, Markdown, and PDF) whenever you want.',
-    'about.authorsLabel': 'Created & Maintained By',
-    'about.role1': 'Creator & Developer',
+    'about.authorsLabel': 'Our Commitments',
     'about.promise1': '100% of offline study features free + 250 MB free on Mayinab Cloud',
     'about.promise2': 'Zero ads, zero data selling, and no mandatory account',
     'about.promise3': 'Open exports (.mayinab, Markdown & PDF) so your data is always yours',
     'about.promise4': 'Everything uploaded (notes, images, videos, audio & files) is AES-256 encrypted',
-    'about.visitAuthors': 'Visit the author at cth.jp →',
 
     // FAQ
     'faq.eyebrow': 'Questions & Answers (・ω・)',
@@ -350,8 +357,6 @@ const translations = {
     'faq.a5': 'Mayinab charges nothing extra for the AI Assistant. In BYOK (Bring Your Own Key) mode, you plug in your own API key from OpenAI, Gemini, Claude, Groq, DeepSeek, or OpenRouter, or run completely free and offline on desktop using Ollama.\n\nYou can also use the AI Prompt Bridge to generate structured prompts and import JSON actions from external web chats without an API key.',
     'faq.q6': 'Will my notes ever get locked inside Mayinab?',
     'faq.a6': 'Never! You can export your subjects and topics anytime in open, structured formats: portable .mayinab packages (JSON + media), Obsidian-compatible Markdown (.md/.zip), and PDF.\n\nSince the app is offline-first, your local study vault always stays under your control.',
-    'faq.q7': 'Who created Mayinab?',
-    'faq.a7': 'Mayinab is independently created and maintained by <a href="https://cth.jp/" target="_blank" rel="noopener noreferrer">Miuna Hamasaki (cth.jp)</a>, made with lots of care for learners everywhere (´∀｀)♡',
 
     // Final CTA
     'cta.title': 'Ready to remember everything you study? o(≧▽≦)o',
@@ -371,7 +376,6 @@ const translations = {
     'footer.privacy': 'Privacy Policy',
     'footer.terms': 'Terms of Service',
     'footer.rights': 'All rights reserved.',
-    'footer.by': 'Made with ♡ by',
     'mobileSticky.text': 'Mayinab · Free & Offline-First',
     'mobileSticky.btnWeb': 'Open Web'
   },
@@ -439,13 +443,15 @@ const translations = {
     'tour.deviceDesktop': 'Desktop',
     'tour.deviceMobile': 'Mobile',
     'tour.zoomHint': 'Clique para ampliar',
+    'tour.ctaWeb': 'Testar Grátis no Navegador ↗',
     'tour.tab.chat': 'Chat e Notas',
     'tour.tab.study': 'Estudo FSRS-5',
     'tour.tab.ai': 'Assistente IA',
+    'tour.tab.stats': 'Retenção e Stats',
+    'tour.tab.graph': 'Grafo de Conexões',
     'tour.tab.scribble': 'Scribble',
     'tour.tab.search': 'Busca e Ctrl+K',
     'tour.tab.explore': 'Explorar Pacotes',
-    'tour.tab.stats': 'Estatísticas',
 
     'tour.chat.badge': 'Timeline de Chat',
     'tour.chat.title': 'Anote no ritmo de uma conversa natural (｡･ω･｡)',
@@ -489,12 +495,19 @@ const translations = {
     'tour.explore.b2': 'Reset automático do estado SRS ao importar para começar do zero',
     'tour.explore.b3': 'Exporte e compartilhe suas matérias como arquivos .mayinab abertos',
 
-    'tour.stats.badge': 'Constância e Hábito',
-    'tour.stats.title': 'Mantenha o ritmo sem estresse (´∀｀*)',
-    'tour.stats.desc': 'Acompanhe sua sequência diária (streak), gráfico semanal, cards pendentes e notas criadas, junto com lembretes carinhosos e timer Pomodoro integrado.',
-    'tour.stats.b1': 'Notificações locais diárias (horário configurável) + alerta de streak às 21h',
-    'tour.stats.b2': 'Timer Pomodoro embutido com ciclos de foco e pausa configuráveis',
-    'tour.stats.b3': 'Lixeira de 30 dias com restauração segura e limpeza automática de mídia órfã',
+    'tour.stats.badge': 'Retenção Real e Estatísticas',
+    'tour.stats.title': 'Veja sua retenção de memória subir de verdade (´∀｀*)',
+    'tour.stats.desc': 'Acompanhe sua retenção real FSRS-5 vs meta (ex.: 93,4% vs 90%), mapa de calor anual de revisões, sequência diária, tempo médio por card e previsão de 7 e 30 dias.',
+    'tour.stats.b1': 'Retenção Real vs Meta FSRS-5 + progresso de calibração do algoritmo',
+    'tour.stats.b2': 'Atividade anual estilo heatmap + previsão de carga de 7 e 30 dias',
+    'tour.stats.b3': 'Filtre estatísticas por matéria + lembretes diários e timer Pomodoro',
+
+    'tour.graph.badge': 'Grafo de Conexões Interativo',
+    'tour.graph.title': 'Visualize como toda a matéria se conecta ✧',
+    'tour.graph.desc': 'Transforme seus [[wiki-links]] e tópicos em um Grafo de Conexões interativo. Enxergue pontes entre matérias (ex.: Biologia, Química e Redação), ache notas órfãs e abra qualquer tópico em 1 clique.',
+    'tour.graph.b1': 'Grafo interativo com filtros de Hierarquia, Órfãos e Links ausentes',
+    'tour.graph.b2': 'Painel rápido com backlinks e tópicos conectados em tempo real',
+    'tour.graph.b3': 'Cores por matéria para visualizar relações interdisciplinares na hora',
 
     // Bento Features
     'features.eyebrow': 'Diferenciais ✧',
@@ -522,17 +535,17 @@ const translations = {
     'bento.sync.m4.title': 'Exportação .mayinab, Markdown e PDF',
     'bento.sync.m4.desc': 'Exporte matérias e tópicos nos formatos .mayinab, Markdown compatível com Obsidian ou PDF quando quiser.\n\nSeus estudos nunca ficam presos.',
 
-    'bento.notes.tag': '7 Tipos de Nota',
-    'bento.notes.title': 'Chat, Markdown, LaTeX e Backlinks',
-    'bento.notes.desc': 'Texto (Markdown + LaTeX + código colorido), Flashcards, Imagens, Vídeos (com YouTube), Áudio gravado no app, Arquivos e Checklists.\n\nConecte assuntos com [[wiki-links]] e veja Backlinks automáticos.',
+    'bento.notes.tag': 'Grafo de Conexões · 7 Tipos de Nota',
+    'bento.notes.title': 'Grafo de Conexões, Chat e Backlinks',
+    'bento.notes.desc': 'Conecte assuntos com [[wiki-links]] entre Markdown, LaTeX, checklists, áudios e arquivos — e explore o Grafo de Conexões interativo para achar órfãos, links ausentes e Backlinks.',
 
     'bento.scribble.tag': '12 Ferramentas de Desenho',
     'bento.scribble.title': 'Scribble Engine + OCR e Scanner Mobile',
     'bento.scribble.desc': 'Desenho super fluido com pressão de caneta stylus, 5 padrões e 3 temas de papel.\n\nNo celular, extraia texto com OCR ou escaneie documentos em PDF via Google ML Kit.',
 
-    'bento.org.tag': 'Hierarquia Infinita',
-    'bento.org.title': 'Pastas Aninhadas, Árvore de Tópicos e Lixeira',
-    'bento.org.desc': 'Guarde matérias em pastas aninhadas, tópicos ilimitados, Caixa de Entrada (recebe compartilhamento de outros apps) e Lixeira reversível com limpeza automática após 30 dias.',
+    'bento.org.tag': 'Retenção e Previsão',
+    'bento.org.title': 'Retenção Real, Heatmap Anual e Organização',
+    'bento.org.desc': 'Acompanhe sua retenção real FSRS-5 vs meta, atividade anual de revisões e previsão de 7/30 dias — junto com pastas aninhadas, Caixa de Entrada e Lixeira de 30 dias.',
 
     // Personas
     'personas.eyebrow': 'Feito Para a Sua Meta o(≧▽≦)o',
@@ -697,13 +710,11 @@ const translations = {
     'about.title': 'Independente, transparente e feito para estudantes, nunca para redes de anúncios (´∀｀)♡',
     'about.p1': 'O Mayinab nasceu da vontade de criar o app de estudos que a gente adoraria abrir todo dia: rapidinho, limpo e privacy-first. Todos os recursos de estudo offline (FSRS-5, IA BYOK e Prompt Bridge, Scribble Engine, pacotes Explorar e exportações abertas) são totalmente gratuitos e não exigem conta.\n\nPara sincronizar automaticamente seus aparelhos, o Mayinab Cloud oferece 250 MB grátis, além dos planos opcionais Basic (5 GB · US$ 2.99/mês) e Pro (50 GB · US$ 4.99/mês), mantendo o projeto sustentável sem anúncios e sem vender seus dados.',
     'about.p2': 'Todo o seu material de estudo pertence exclusivamente a você em um banco SQLite local, com exportação aberta (.mayinab, Markdown e PDF) quando você quiser.',
-    'about.authorsLabel': 'Criado e Mantido Por',
-    'about.role1': 'Criadora e Desenvolvedora',
+    'about.authorsLabel': 'Nossos Compromissos',
     'about.promise1': '100% dos recursos offline grátis + 250 MB grátis no Mayinab Cloud',
     'about.promise2': 'Zero anúncios, sem venda de dados e sem conta obrigatória',
     'about.promise3': 'Exportação aberta (.mayinab, Markdown e PDF) para seus dados serem sempre seus',
     'about.promise4': 'Tudo o que é enviado (notas, imagens, vídeos, áudios e arquivos) é criptografado com AES-256',
-    'about.visitAuthors': 'Conheça a autora em cth.jp →',
 
     // FAQ
     'faq.eyebrow': 'Dúvidas Frequentes (・ω・)',
@@ -722,8 +733,6 @@ const translations = {
     'faq.a5': 'O Mayinab não cobra taxa extra pelo Assistente de IA. No modo BYOK (Bring Your Own Key), você usa sua própria chave de OpenAI, Gemini, Claude, Groq, DeepSeek ou OpenRouter, ou roda 100% grátis e offline no desktop usando Ollama.\n\nVocê também pode usar o AI Prompt Bridge para gerar prompts estruturados e importar ações em JSON de chats externos sem precisar de chave de API.',
     'faq.q6': 'Meus dados ficam presos no aplicativo?',
     'faq.a6': 'Jamais! Você pode exportar suas matérias e tópicos a qualquer momento em formatos abertos e estruturados: pacotes portáteis .mayinab (JSON + mídias), Markdown compatível com Obsidian (.md/.zip) e PDF.\n\nComo o app é offline-first, seu cofre local de estudos fica sempre sob seu controle.',
-    'faq.q7': 'Quem desenvolve o Mayinab?',
-    'faq.a7': 'O Mayinab é criado e mantido de forma independente por <a href="https://cth.jp/" target="_blank" rel="noopener noreferrer">Miuna Hamasaki (cth.jp)</a>, feito com muito carinho para estudantes em todo lugar (´∀｀)♡',
 
     // Final CTA
     'cta.title': 'Pronto para lembrar de tudinho o que estuda? o(≧▽≦)o',
@@ -743,7 +752,6 @@ const translations = {
     'footer.privacy': 'Política de Privacidade',
     'footer.terms': 'Termos de Uso',
     'footer.rights': 'Todos os direitos reservados.',
-    'footer.by': 'Feito com ♡ por',
     'mobileSticky.text': 'Mayinab · Grátis e Offline-First',
     'mobileSticky.btnWeb': 'Abrir Web'
   }

@@ -8,19 +8,20 @@
 
   // ── State ───────────────────────────────────────────────────
   let currentLang = 'en';
-  let heroTheme = 'light';
+  let heroTheme = 'dark';
   let tourTab = 'chat';
   let tourDevice = (window.matchMedia && window.matchMedia('(max-width: 820px)').matches) ? 'mobile' : 'desktop';
   let tourTheme = 'light';
 
   const tourScreens = {
-    chat:     { desktop: '02_chat',           mobile: '02_chat' },
-    study:    { desktop: '03_study',          mobile: '03_study' },
-    ai:       { desktop: '04_ai_assistant',   mobile: '04_ai_assistant' },
-    scribble: { desktop: '05_scribble',       mobile: '05_scribble' },
-    search:   { desktop: '06_search_palette', mobile: '06_search' },
-    explore:  { desktop: '07_explore',        mobile: '07_explore' },
-    stats:    { desktop: '08_stats_drawer',   mobile: '08_stats_drawer' }
+    chat:     { desktop: '02_chat',            mobile: '02_chat' },
+    study:    { desktop: '03_study',           mobile: '03_study' },
+    ai:       { desktop: '04_ai_assistant',    mobile: '04_ai_assistant' },
+    stats:    { desktop: '09_stats_dashboard', mobile: '09_stats_dashboard' },
+    graph:    { desktop: '10_knowledge_graph', mobile: '10_knowledge_graph' },
+    scribble: { desktop: '05_scribble',        mobile: '05_scribble' },
+    explore:  { desktop: '07_explore',         mobile: '07_explore' },
+    search:   { desktop: '06_search_palette',  mobile: '06_search' }
   };
 
   function getShotPath(lang, theme, device, slug, ext) {
@@ -82,9 +83,9 @@
       desktopImg.dataset.full = getShotPath(currentLang, heroTheme, 'desktop', '01_home', 'png');
     }
     if (mobileSrc && mobileImg) {
-      mobileSrc.srcset = getShotPath(currentLang, heroTheme, 'mobile', '02_chat', 'webp');
-      mobileImg.src    = getShotPath(currentLang, heroTheme, 'mobile', '02_chat', 'png');
-      mobileImg.dataset.full = getShotPath(currentLang, heroTheme, 'mobile', '02_chat', 'png');
+      mobileSrc.srcset = getShotPath(currentLang, heroTheme, 'mobile', '03_study', 'webp');
+      mobileImg.src    = getShotPath(currentLang, heroTheme, 'mobile', '03_study', 'png');
+      mobileImg.dataset.full = getShotPath(currentLang, heroTheme, 'mobile', '03_study', 'png');
     }
 
     document.querySelectorAll('[data-hero-theme]').forEach(btn => {
@@ -145,6 +146,25 @@
       const active = btn.getAttribute('data-tour-theme') === tourTheme;
       btn.classList.toggle('active', active);
       btn.setAttribute('aria-pressed', String(active));
+    });
+  }
+
+  // ── Feature Bento & Web Hub Screenshot Updater ──────────────
+  function updateFeatureShots() {
+    document.querySelectorAll('[data-shot-slug]').forEach(box => {
+      const slug   = box.getAttribute('data-shot-slug');
+      const theme  = box.getAttribute('data-shot-theme') || 'dark';
+      const device = box.getAttribute('data-shot-device') || 'desktop';
+      if (!slug) return;
+      const srcEl = box.querySelector('source[type="image/webp"]');
+      const imgEl = box.querySelector('img');
+      const pngPath  = getShotPath(currentLang, theme, device, slug, 'png');
+      const webpPath = getShotPath(currentLang, theme, device, slug, 'webp');
+      if (srcEl) srcEl.srcset = webpPath;
+      if (imgEl) {
+        imgEl.src = pngPath;
+        imgEl.dataset.full = pngPath;
+      }
     });
   }
 
@@ -238,6 +258,7 @@
 
     updateHeroVisuals();
     updateTour();
+    updateFeatureShots();
 
     if (isManual) {
       saveManualLang(lang);
@@ -313,6 +334,14 @@
   bindActivate(tourFrameBtn, () => {
     const img = document.getElementById('tourImg');
     if (img) openLightbox(img.dataset.full || img.src, t(`tour.${tourTab}.title`));
+  });
+  document.querySelectorAll('.bento-shot').forEach(box => {
+    bindActivate(box, () => {
+      const img = box.querySelector('img');
+      const capKey = box.getAttribute('data-shot-caption-key');
+      const caption = (capKey && t(capKey)) || (img && img.alt) || 'Mayinab';
+      if (img) openLightbox(img.dataset.full || img.src, caption);
+    });
   });
 
   // ── Theme & Tour Event Listeners ────────────────────────────

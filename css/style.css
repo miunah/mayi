@@ -681,17 +681,21 @@ input:focus-visible,
 .desktop-window {
   background: #ffffff;
   border-radius: 18px;
-  border: 1px solid rgba(20, 33, 26, 0.12);
+  border: 1.5px solid rgba(20, 33, 26, 0.16);
   box-shadow:
-    0 30px 80px rgba(15, 28, 21, 0.16),
-    0 4px 16px rgba(15, 28, 21, 0.06);
+    0 32px 84px rgba(15, 28, 21, 0.18),
+    0 6px 20px rgba(15, 28, 21, 0.08);
   overflow: hidden;
-  transition: background var(--transition), border-color var(--transition);
+  transition: background var(--transition), border-color var(--transition), box-shadow var(--transition);
 }
 
 .desktop-window.is-dark {
-  background: #12171e;
-  border-color: rgba(255, 255, 255, 0.14);
+  background: #0d131a;
+  border-color: rgba(15, 23, 20, 0.55);
+  box-shadow:
+    0 36px 90px rgba(10, 18, 28, 0.34),
+    0 8px 24px rgba(10, 18, 28, 0.16),
+    0 0 0 1px rgba(255, 255, 255, 0.08) inset;
 }
 
 .window-chrome {
@@ -700,13 +704,13 @@ input:focus-visible,
   justify-content: space-between;
   gap: 8px;
   padding: 10px 16px;
-  background: #f5f6f8;
-  border-bottom: 1px solid rgba(20, 33, 26, 0.08);
+  background: #e9edf2;
+  border-bottom: 1px solid rgba(20, 33, 26, 0.12);
   transition: background var(--transition), border-color var(--transition);
 }
 
 .desktop-window.is-dark .window-chrome {
-  background: #1a212a;
+  background: #161d26;
   border-bottom-color: rgba(255, 255, 255, 0.08);
 }
 
@@ -851,7 +855,7 @@ input:focus-visible,
   border-radius: 25px;
   overflow: hidden;
   aspect-ratio: 1170 / 2532;
-  background: #ffffff;
+  background: #0d131a;
 }
 
 .hero-mobile-screen img {
@@ -1097,6 +1101,14 @@ input:focus-visible,
   flex-shrink: 0;
 }
 
+.showcase-cta {
+  margin-top: 10px;
+  width: fit-content;
+  padding: 11px 20px;
+  font-size: 0.9rem;
+  box-shadow: 0 10px 26px rgba(46, 111, 78, 0.36);
+}
+
 .showcase-frame-wrap {
   display: flex;
   justify-content: center;
@@ -1241,6 +1253,75 @@ input:focus-visible,
   flex-wrap: wrap;
   gap: 7px;
   margin-top: 6px;
+}
+
+/* Clickable Product Screenshot Previews inside Bento Cards */
+.bento-shot {
+  position: relative;
+  margin-top: auto;
+  padding-top: 12px;
+  cursor: zoom-in;
+}
+
+.bento-shot picture {
+  display: block;
+  border-radius: 14px;
+  padding: 4px;
+  overflow: hidden;
+  border: 1px solid rgba(15, 23, 20, 0.24);
+  background: #0d131a;
+  box-shadow:
+    0 14px 32px rgba(10, 18, 28, 0.22),
+    0 2px 8px rgba(10, 18, 28, 0.1);
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.bento-shot img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.bento-shot:hover picture {
+  border-color: var(--matcha-500);
+  box-shadow:
+    0 20px 44px rgba(10, 18, 28, 0.3),
+    0 0 0 1px rgba(110, 168, 126, 0.35);
+}
+
+.bento-shot:hover img {
+  transform: scale(1.02);
+}
+
+.bento-shot-zoom {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(15, 23, 20, 0.76);
+  backdrop-filter: blur(6px);
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 800;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  opacity: 0.82;
+  transition: opacity var(--transition), transform var(--transition), background var(--transition);
+  pointer-events: none;
+}
+
+.bento-shot:hover .bento-shot-zoom {
+  opacity: 1;
+  background: var(--matcha-600);
+  transform: scale(1.08);
 }
 
 .micro-chip {
@@ -1750,6 +1831,35 @@ input:focus-visible,
   color: #79d295;
 }
 
+.web-launch-preview {
+  display: block;
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #0d131a;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.web-launch-preview::after {
+  content: '';
+  position: absolute;
+  inset: 55% 0 0;
+  background: linear-gradient(to bottom, transparent, rgba(16, 25, 21, 0.75));
+  pointer-events: none;
+}
+
+.web-launch-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.web-launch-preview:hover img {
+  transform: scale(1.03);
+}
+
 .web-launch-body {
   padding: 26px 24px 22px;
   display: flex;
@@ -2118,9 +2228,9 @@ input:focus-visible,
   display: flex;
   flex-direction: column;
   gap: 8px;
-  padding-top: 16px;
+  padding-top: 14px;
   border-top: 1px solid var(--cream-200);
-  margin-bottom: 18px;
+  margin-bottom: 0;
 }
 
 .promises-list li {
