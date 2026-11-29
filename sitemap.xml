@@ -38,9 +38,15 @@
   </url>
   <url>
     <loc>https://mayinab.com/blog/</loc>
-    <lastmod>2026-02-15</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mayinab.com/blog/concurso-anpd.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mayinab.com/blog/mayinab-vs-anki-windows.html</loc>
