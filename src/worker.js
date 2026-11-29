@@ -230,6 +230,10 @@ export default {
     }
 
     const path = url.pathname;
+    if (path === "/explore" || path.startsWith("/explore/")) {
+      return Response.redirect(url.origin + "/#download", 302);
+    }
+
     const method = request.method === "HEAD" ? "HEAD" : "GET";
     const asset = (p) => env.ASSETS.fetch(new Request(new URL(p, url), { method }));
 

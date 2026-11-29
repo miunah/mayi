@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hamasaki.mayinab",
+      "sha256_cert_fingerprints": [
+        "33:35:E1:61:65:90:83:B6:1C:19:7A:E1:C3:3B:5E:47:23:6D:6B:4A:D3:3B:08:83:1F:8E:2F:20:96:B0:BC:B4"
+      ]
+    }
+  }
+]
